@@ -83,11 +83,13 @@ const catalogStart = home.indexOf('<details class="content-panel home-section al
 const aboutStart = home.indexOf('<details class="home-section trust-about about-disclosure" id="about"');
 const keywordStart = home.indexOf('<details class="keyword-search-disclosure" id="keyword-search-disclosure" open>');
 const heroStart = home.indexOf('<section class="home-hero"');
-const legalStart = home.indexOf('<details class="legal-alert" id="legal-alert"');
+const legalStart = home.indexOf('<details class="legal-alert footer-legal-alert" id="legal-alert" hidden>');
+const quickLinksStart = home.indexOf('<nav class="home-quick-links"');
+const footerStart = home.indexOf('<footer class="catalog-meta" id="catalog-meta"');
 const guideStart = home.indexOf('<details class="home-section evidence-reading-guide" id="evidence-reading-guide"');
 const alphabetStart = home.indexOf('id="alphabet-browse"');
 const filterStart = home.indexOf('id="filter-disclosure"');
-if (home && !(heroStart >= 0 && heroStart < keywordStart && keywordStart < legalStart && legalStart < catalogStart && catalogStart < topicStart && topicStart < guideStart && guideStart < aboutStart)) problems.push('HOME_SEARCH_AND_GUIDE_ORDER_INVALID');
+if (home && !(heroStart >= 0 && heroStart < quickLinksStart && quickLinksStart < keywordStart && keywordStart < catalogStart && catalogStart < topicStart && topicStart < guideStart && guideStart < aboutStart && aboutStart < footerStart && footerStart < legalStart)) problems.push('HOME_SEARCH_AND_GUIDE_ORDER_INVALID');
 if (home && !(catalogStart < alphabetStart && alphabetStart < filterStart && filterStart < topicStart)) problems.push('HOME_CATALOG_CONTROLS_POSITION_INVALID');
 if (home && (topicStart < 0 || catalogStart < 0 || aboutStart < 0 || !(catalogStart < topicStart && topicStart < aboutStart))) problems.push('HOME_TOPIC_SECTION_POSITION_INVALID');
 if (home && !home.includes('      </details>\n\n      ' + topicSection)) problems.push('HOME_TOPIC_NOT_SIBLING');
