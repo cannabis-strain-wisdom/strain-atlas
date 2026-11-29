@@ -85,6 +85,12 @@
     @media(max-width:380px){.detail-public-v1 .ucd-primary-nav-copy strong{font-size:16px!important}.detail-public-v1 .ucd-primary-nav [data-ucd-primary-tab="type"] .ucd-primary-nav-copy strong{font-size:15px!important}.detail-public-v1 .ucd-profile-nav>button>span{font-size:14.5px!important}}
   </style>
 
+  <style id="csw-home-quick-links-styles">
+    .home-quick-links{display:flex;flex-wrap:wrap;gap:5px 17px;margin:16px 2px 0;font-size:13px;line-height:1.8}
+    .home-quick-links a{color:#d8bd62;text-decoration:underline;text-decoration-color:rgba(216,189,98,.4);text-underline-offset:3px}
+    .home-quick-links a:hover,.home-quick-links a:focus-visible{color:#f1e2a9}
+    .footer-legal-alert[hidden]{display:none}
+  </style>
   <style id="csw-home-order-unification-v1-styles">
     .home-stance>span{max-width:620px}
     .home-visual>.keyword-search-disclosure{position:relative;z-index:1;margin:14px 0 0;padding:12px;border:1px solid rgba(217,182,93,.15);border-radius:17px;background:rgba(6,17,11,.78)}
@@ -211,6 +217,12 @@
         </div>
       </section>
 
+      <nav class="home-quick-links" aria-label="品種の探し方">
+        <a href="#latest-disclosure" data-open-home="latest-disclosure">新着の品種</a>
+        <a href="topics/">テーマ別まとめ</a>
+        <a href="#family-tree" data-open-family-tree>系統から探す</a>
+        <a href="#all-disclosure" data-open-home="all-disclosure">すべての品種</a>
+      </nav>
       <details class="keyword-search-disclosure" id="keyword-search-disclosure" open>
                 <summary><span class="keyword-search-summary-copy"><span>KEYWORD SEARCH</span><strong>キーワード検索</strong></span><span class="keyword-search-chevron" aria-hidden="true">⌄</span></summary>
                 <div class="keyword-search-panel">
@@ -220,7 +232,7 @@
               </details>
     </section>
 
-      <details class="legal-alert" id="legal-alert"><summary><span class="legal-alert-icon" aria-hidden="true">i</span><span class="legal-alert-copy"><strong>重要なお知らせ</strong><small>Cannabis Strain Wisdom は教育・資料目的の情報アーカイブです。違法な所持・施用・栽培・輸入・購入等を推奨しません。</small></span><span class="legal-alert-action">詳細を読む</span></summary><div class="legal-alert-body"><p class="legal-alert-lead">法規・製品基準は変更されることがあります。以下は2026年8月15日時点で公的情報を確認した要点です。</p><ul><li>2024年12月12日から、大麻等の不正な施用についても麻薬及び向精神薬取締法の禁止規定・罰則が適用されています。</li><li>製品等に残留するΔ9-THCには区分別の残留限度値があり、油脂・粉末は10ppm、水溶液は0.10ppm、その他は1ppmです。限度値を超える製品等は「麻薬」に該当します。</li><li>大麻を原料とする製品は、残留限度値を超えるΔ9-THCを含む場合、原則として輸入できません。CBD関連製品では、麻薬に該当しないことの確認手続きが必要になる場合があります。</li><li>厚生労働省は、市場流通するCBD製品から残留限度値を超えるΔ9-THCが検出された事例について継続して注意喚起しています。</li></ul><p class="legal-alert-note">本サイトは品種・歴史・系譜・香り・資料等を整理する情報アーカイブです。違法な所持・施用・栽培・輸入・購入を推奨するものではありません。未成年者を対象とした使用・入手等の推奨も目的としていません。年齢にかかわらず、日本国内の法令に反する行為を推奨しません。</p><div class="legal-alert-sources"><span>公式情報</span><a href="https://www.mhlw.go.jp/stf/newpage_43079.html" target="_blank" rel="noopener noreferrer">厚生労働省｜改正法・残留限度値</a><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/yakubuturanyou/" target="_blank" rel="noopener noreferrer">厚生労働省｜CBD製品等の注意喚起</a><a href="https://www.customs.go.jp/tetsuzuki/c-answer/kinseihin/2005_jr.htm" target="_blank" rel="noopener noreferrer">税関｜大麻を原料とする製品の輸入規制</a></div></div></details>
+
 
     <div class="home-content" id="home-content">
 
@@ -440,6 +452,7 @@
     </div>
 
     <footer class="catalog-meta" id="catalog-meta"></footer>
+    <details class="legal-alert footer-legal-alert" hidden id="legal-alert"><summary><span class="legal-alert-icon" aria-hidden="true">i</span><span class="legal-alert-copy"><strong>重要なお知らせ</strong><small>Cannabis Strain Wisdom は教育・資料目的の情報アーカイブです。違法な所持・施用・栽培・輸入・購入等を推奨しません。</small></span><span class="legal-alert-action">詳細を読む</span></summary><div class="legal-alert-body"><p class="legal-alert-lead">法規・製品基準は変更されることがあります。以下は2026年8月15日時点で公的情報を確認した要点です。</p><ul><li>2024年12月12日から、大麻等の不正な施用についても麻薬及び向精神薬取締法の禁止規定・罰則が適用されています。</li><li>製品等に残留するΔ9-THCには区分別の残留限度値があり、油脂・粉末は10ppm、水溶液は0.10ppm、その他は1ppmです。限度値を超える製品等は「麻薬」に該当します。</li><li>大麻を原料とする製品は、残留限度値を超えるΔ9-THCを含む場合、原則として輸入できません。CBD関連製品では、麻薬に該当しないことの確認手続きが必要になる場合があります。</li><li>厚生労働省は、市場流通するCBD製品から残留限度値を超えるΔ9-THCが検出された事例について継続して注意喚起しています。</li></ul><p class="legal-alert-note">本サイトは品種・歴史・系譜・香り・資料等を整理する情報アーカイブです。違法な所持・施用・栽培・輸入・購入を推奨するものではありません。未成年者を対象とした使用・入手等の推奨も目的としていません。年齢にかかわらず、日本国内の法令に反する行為を推奨しません。</p><div class="legal-alert-sources"><span>公式情報</span><a href="https://www.mhlw.go.jp/stf/newpage_43079.html" target="_blank" rel="noopener noreferrer">厚生労働省｜改正法・残留限度値</a><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/yakubuturanyou/" target="_blank" rel="noopener noreferrer">厚生労働省｜CBD製品等の注意喚起</a><a href="https://www.customs.go.jp/tetsuzuki/c-answer/kinseihin/2005_jr.htm" target="_blank" rel="noopener noreferrer">税関｜大麻を原料とする製品の輸入規制</a></div></div></details>
   </main>
   <dialog class="detail-dialog" id="detail-dialog"><div class="detail-shell" id="detail-shell"></div></dialog>
   <script>
@@ -1597,6 +1610,29 @@
   <script src="presentation-contract-v1.js?v=5" defer></script>
   <script src="app.min.js?v=6" defer></script>
 
+  <script id="csw-home-quick-links-script">
+  (() => {
+    document.querySelector('.home-quick-links')?.addEventListener('click', event => {
+      const link = event.target.closest('a');
+      if (!link) return;
+      const id = link.dataset.openHome;
+      if (id) document.getElementById(id).open = true;
+      if (link.hasAttribute('data-open-family-tree')) {
+        event.preventDefault();
+        document.querySelector('[data-family-tree-home-entry]')?.click();
+      }
+    });
+    document.addEventListener('click', event => {
+      const link = event.target.closest('a[href="#legal-alert"]');
+      if (!link) return;
+      event.preventDefault();
+      const legal = document.getElementById('legal-alert');
+      legal.hidden = false;
+      legal.open = true;
+      legal.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  })();
+  </script>
   <script id="csw-home-order-unification-v1-script">
   (() => {
     'use strict';
@@ -1605,17 +1641,17 @@
       const latest = document.getElementById('latest-disclosure');
       const all = document.getElementById('all-disclosure');
       const content = document.getElementById('home-content');
-      const legal = document.getElementById('legal-alert');
+      const links = document.querySelector('.home-quick-links');
       const hero = document.querySelector('.home-hero');
       const search = document.querySelector('.home-search');
       const guide = document.getElementById('evidence-reading-guide');
-      if (!(keyword && latest && all && content && legal && hero && search && guide)) {
+      if (!(keyword && latest && all && content && links && hero && search && guide)) {
         window.__CSWHomeOrderUnificationV1 = { status: 'FAIL_CLOSED', reason: 'REQUIRED_NODE_MISSING' };
         return;
       }
       const follows = (a, b) => Boolean(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
-      const pass = follows(hero, keyword) && follows(keyword, legal) && follows(legal, latest) && follows(latest, all) && all.contains(search) && follows(all, guide);
-      window.__CSWHomeOrderUnificationV1 = { status: pass ? 'PASS' : 'FAIL_CLOSED', order: pass ? 'hero>keyword>legal>latest>catalog>topics>guide' : 'ORDER_MISMATCH' };
+      const pass = follows(hero, links) && follows(links, keyword) && follows(keyword, latest) && follows(latest, all) && all.contains(search) && follows(all, guide);
+      window.__CSWHomeOrderUnificationV1 = { status: pass ? 'PASS' : 'FAIL_CLOSED', order: pass ? 'hero>links>keyword>latest>catalog>topics>guide' : 'ORDER_MISMATCH' };
       if (!pass) throw new Error('CSW_HOME_ORDER_UNIFICATION_V1_ORDER_MISMATCH');
     };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply, { once: true });
