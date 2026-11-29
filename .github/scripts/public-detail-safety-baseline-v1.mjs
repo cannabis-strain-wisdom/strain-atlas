@@ -85,7 +85,7 @@ let stderr = '';
 proc.stderr.on('data', data => { stderr += String(data); });
 
 async function main() {
-  const catalog = await getJson(new URL('runtime/catalog.json', baseUrl));
+  const catalog = await getJson(new URL('../runtime/catalog.json', baseUrl));
   const counts = catalog?.counts || {};
   if ((counts.cultivars || 0) < 74) throw new Error(`Cultivar count regressed below protected floor: ${counts.cultivars}`);
   if ((counts.sources || 0) < 143) throw new Error(`Source count regressed below protected floor: ${counts.sources}`);

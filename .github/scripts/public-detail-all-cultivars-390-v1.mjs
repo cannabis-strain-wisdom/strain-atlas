@@ -82,7 +82,7 @@ let stderr = '';
 proc.stderr.on('data', data => { stderr += String(data); });
 
 async function main() {
-  const catalog = await getJson(new URL('runtime/catalog.json', baseUrl));
+  const catalog = await getJson(new URL('../runtime/catalog.json', baseUrl));
   const cultivars = Array.isArray(catalog?.cultivars) ? catalog.cultivars : [];
   if (cultivars.length === 0) throw new Error('Expected at least one cultivar for the 390px detail sweep');
 

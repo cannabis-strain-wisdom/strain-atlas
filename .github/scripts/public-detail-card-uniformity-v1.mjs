@@ -55,7 +55,7 @@ async function main() {
     if (r.exceptionDetails) throw new Error(`Eval exception: ${r.exceptionDetails.text}`);
     return r.result.value;
   }
-  const catalog = await getJson(new URL('runtime/catalog.json', baseUrl));
+  const catalog = await getJson(new URL('../runtime/catalog.json', baseUrl));
   const ids = (catalog.cultivars || []).map(item => item.id);
   if (!ids.length) throw new Error('Expected at least one public cultivar');
   if (new Set(ids).size !== ids.length) throw new Error('Duplicate public cultivar IDs in catalog');
