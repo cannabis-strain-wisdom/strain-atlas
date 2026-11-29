@@ -343,9 +343,9 @@ if (fs.existsSync(homePath)) {
   if (home.split(anchor).length !== 2) throw new Error('home catalog anchor missing or duplicated');
   const homeLinks = cultivars.map(({ id, name }) => `<li><a href="cultivars/${escapeHtml(id)}/">${escapeHtml(name)}</a></li>`).join('');
   home = home.replace(anchor, `${anchor}\n          <nav aria-label="品種ごとの静的ページ"><details><summary>品種ページ一覧</summary><ul>${homeLinks}</ul></details></nav>`);
-  const topicAnchor = '      </details>\n\n      <details class="home-section trust-about about-disclosure" id="about"';
+  const topicAnchor = '      </details>\n\n      <!-- CSW_EVIDENCE_READING_GUIDE_V1_HOME_START -->';
   if (home.split(topicAnchor).length !== 2) throw new Error('home topic anchor missing or duplicated');
-  home = home.replace(topicAnchor, `      </details>\n\n      <details class="home-section trust-about about-disclosure topic-disclosure" id="topic-disclosure" aria-labelledby="topic-title">\n        <summary class="about-summary"><span class="about-summary-copy"><span class="section-kicker">TOPICS</span><strong id="topic-title">テーマ別まとめ｜香り・タイプ・ブリーダーから探す</strong></span><span class="about-summary-icon" aria-hidden="true">⌄</span></summary>\n        <div class="about-disclosure-body"><p><a href="topics/">香り・タイプ・ブリーダー別の品種一覧</a></p></div>\n      </details>\n\n      <details class="home-section trust-about about-disclosure" id="about"`);
+  home = home.replace(topicAnchor, `      </details>\n\n      <details class="home-section trust-about about-disclosure topic-disclosure" id="topic-disclosure" aria-labelledby="topic-title">\n        <summary class="about-summary"><span class="about-summary-copy"><span class="section-kicker">TOPICS</span><strong id="topic-title">テーマ別まとめ｜香り・タイプ・ブリーダーから探す</strong></span><span class="about-summary-icon" aria-hidden="true">⌄</span></summary>\n        <div class="about-disclosure-body"><p><a href="topics/">香り・タイプ・ブリーダー別の品種一覧</a></p></div>\n      </details>\n\n      <!-- CSW_EVIDENCE_READING_GUIDE_V1_HOME_START -->`);
   fs.writeFileSync(homePath, home);
 }
 
