@@ -806,6 +806,11 @@
       "strainId": "orange-bud",
       "state": "published",
       "publishedAt": "2026-11-29T10:46:08Z"
+    },
+    {
+      "strainId": "purple-haze-x-malawi",
+      "state": "published",
+      "publishedAt": "2026-11-29T16:03:25Z"
     }
   ]
 }

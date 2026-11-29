@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 164,
-    "sources": 309,
+    "cultivars": 165,
+    "sources": 310,
     "entities": 48
   },
   "explore": {
@@ -169,6 +169,7 @@
       "nepal-mist",
       "orange-bud",
       "panama-haze",
+      "purple-haze-x-malawi",
       "sour-stomper",
       "super-malawi-haze",
       "t-1000-s1",
@@ -41697,6 +41698,343 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "purple-haze-x-malawi",
+      "status": "review",
+      "name": "Purple Haze x Malawi",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "F1"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-purple-haze-x-malawi-20261125"
+        ],
+        "display": "Purple Haze #23 × Malawi Killer",
+        "parents": [
+          "Purple Haze #23",
+          "Malawi Killer"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Purple Haze x Malawiは、ACE Seedsの公式資料でPurple Haze #23 × Malawi Killerと説明されています。親レコードとの同一性は推測していません。"
+        }
+      },
+      "relations": [
+        {
+          "entityId": "ace-seeds",
+          "roles": [
+            "breeder",
+            "seedCompany"
+          ],
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "ace-seeds-purple-haze-x-malawi-20261125"
+          ]
+        }
+      ],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "ace-seeds-purple-haze-x-malawi-20261125"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "ブラックベリー酒",
+          "赤ワイン",
+          "スパイス",
+          "インセンス",
+          "ウッド",
+          "シトラス",
+          "オイリー",
+          "ファーメンテッド"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "ブラックベリー酒",
+            "赤ワイン",
+            "スパイス",
+            "インセンス",
+            "ウッド",
+            "シトラス",
+            "オイリー",
+            "ファーメンテッド"
+          ],
+          "details": [
+            {
+              "rawMatch": "blackberry liquor",
+              "reviewLabelJa": "ブラックベリー酒",
+              "plainMeaningJa": "ブラックベリーを使ったリキュールを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ブラックベリー",
+                "ベリー酒"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "red wine",
+              "reviewLabelJa": "赤ワイン",
+              "plainMeaningJa": "赤ワインを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ワイン",
+                "ブドウ"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "spices",
+              "reviewLabelJa": "スパイス",
+              "plainMeaningJa": "複数の香辛料を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "香辛料"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "incense",
+              "reviewLabelJa": "インセンス",
+              "plainMeaningJa": "お香のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "お香"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "wood",
+              "reviewLabelJa": "ウッド",
+              "plainMeaningJa": "木材そのものを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "木"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "citrus",
+              "reviewLabelJa": "シトラス",
+              "plainMeaningJa": "柑橘類を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "oily",
+              "reviewLabelJa": "オイリー",
+              "plainMeaningJa": "油のような重さを感じる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "油"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "fermented",
+              "reviewLabelJa": "ファーメンテッド",
+              "plainMeaningJa": "発酵したものを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "発酵"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "公式説明にはブラックベリー酒、赤ワイン、香辛料、インセンス、木、柑橘のほか、油や発酵を思わせる背景が記されています。"
+        }
+      },
+      "terpenes": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-purple-haze-x-malawi-20261125"
+        ],
+        "items": [
+          "beta-myrcene",
+          "alpha-pinene"
+        ],
+        "evidenceMode": "QUALITATIVE",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "qualitative-profile",
+          "items": [
+            {
+              "id": "beta-myrcene",
+              "labelJa": "β-ミルセン",
+              "qualitativeLevel": "high",
+              "levelJa": "多い",
+              "sourceValueText": "45%",
+              "visualRole": "lead-secondary",
+              "badge": "HIGH"
+            },
+            {
+              "id": "alpha-pinene",
+              "labelJa": "α-ピネン",
+              "qualitativeLevel": "high",
+              "levelJa": "多い",
+              "sourceValueText": "31%",
+              "visualRole": "lead-secondary",
+              "badge": "HIGH"
+            }
+          ],
+          "noteJa": "公式のテルペン欄はβミルセン45%、αピネン31%を主なモノテルペン比率として挙げています。分析図版の試料と検査条件は確認できておらず、絶対濃度とは扱いません。"
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "ace-seeds-purple-haze-x-malawi-20261125"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.2,
+              "unit": "%",
+              "valueText": "0.2%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-purple-haze-x-malawi-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBG",
+              "label": "CBG",
+              "valueKind": "exact",
+              "value": 0.3,
+              "unit": "%",
+              "valueText": "0.3%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-purple-haze-x-malawi-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 18,
+              "maxValue": 23,
+              "unit": "%",
+              "valueText": "18〜23%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-purple-haze-x-malawi-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "origin": {
+        "status": "unknown",
+        "sourceRefs": []
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-purple-haze-x-malawi-20261125",
+          "ace-seeds-about-2026"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "ACE Seedsは、Purple Haze #23とMalawi Killerを交配した系統を2015年に導入したと記しています。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-purple-haze-x-malawi-20261125"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "育成元は、背が高く細い構造、豊富な側枝、大きなトリコームを記載しています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Purple Haze x Malawiは、ACE Seedsの公式資料でPurple Haze #23 × Malawi Killerと説明されています。親レコードとの同一性は推測していません。",
+          "history": "ACE Seedsは、Purple Haze #23とMalawi Killerを交配した系統を2015年に導入したと記しています。",
+          "aromaNote": "公式説明にはブラックベリー酒、赤ワイン、香辛料、インセンス、木、柑橘のほか、油や発酵を思わせる背景が記されています。",
+          "terpeneNote": "公式のテルペン欄はβミルセン45%、αピネン31%を主なモノテルペン比率として挙げています。分析図版の試料と検査条件は確認できておらず、絶対濃度とは扱いません。",
+          "morphologyNote": "育成元は、背が高く細い構造、豊富な側枝、大きなトリコームを記載しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/purple-haze-x-malawi/primary.webp",
+          "alt": "Purple Haze x Malawiの公式形態記述に基づくAI生成参考画像の準備案",
+          "rights": "AI-generated original project reference; no ACE Seeds photograph reused.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-11-25",
+      "updatedAt": "2026-11-25",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -47508,6 +47846,27 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-11-26"
+    },
+    "ace-seeds-purple-haze-x-malawi-20261125": {
+      "schemaVersion": 1,
+      "id": "ace-seeds-purple-haze-x-malawi-20261125",
+      "publisher": "ACE Seeds",
+      "title": "Purple Haze x Malawi official cultivar page",
+      "url": "https://www.aceseeds.org/en/seeds/purple-hazexmalawi-regular-seeds/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "breeder",
+        "classification",
+        "cannabinoids",
+        "aromas",
+        "terpenes",
+        "visualMorphology",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-25"
     }
   },
   "entities": {
