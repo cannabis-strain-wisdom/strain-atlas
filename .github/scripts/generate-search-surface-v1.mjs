@@ -342,7 +342,7 @@ if (fs.existsSync(homePath)) {
   const anchor = '<section class="cultivar-grid" id="cultivar-grid" aria-live="polite"></section>';
   if (home.split(anchor).length !== 2) throw new Error('home catalog anchor missing or duplicated');
   const homeLinks = cultivars.map(({ id, name }) => `<li><a href="cultivars/${escapeHtml(id)}/">${escapeHtml(name)}</a></li>`).join('');
-  home = home.replace(anchor, `${anchor}\n          <nav aria-label="品種ごとの静的ページ"><details><summary>品種ページ一覧</summary><ul>${homeLinks}</ul></details></nav>\n          <nav aria-label="テーマ別まとめ"><details><summary>テーマ別まとめ</summary><a href="topics/">香り・タイプ・ブリーダー別の品種一覧</a></details></nav>`);
+  home = home.replace(anchor, `${anchor}\n          <nav aria-label="品種ごとの静的ページ"><details><summary>品種ページ一覧</summary><ul>${homeLinks}</ul></details></nav>\n          <nav aria-label="テーマ別まとめ"><details><summary>テーマ別まとめ｜香り・タイプ・ブリーダーから探す</summary><a href="topics/">香り・タイプ・ブリーダー別の品種一覧</a></details></nav>`);
   fs.writeFileSync(homePath, home);
 }
 
