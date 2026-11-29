@@ -77,7 +77,7 @@ for (const urlPath of topicPaths) {
 }
 const homePath = path.join(outDir, 'index.html');
 const home = fs.existsSync(homePath) ? fs.readFileSync(homePath, 'utf8') : '';
-if (home && !home.includes('<details><summary>テーマ別まとめ</summary><a href="topics/">')) problems.push('HOME_TOPIC_LINK_MISSING');
+if (home && !home.includes('<details><summary>テーマ別まとめ｜香り・タイプ・ブリーダーから探す</summary><a href="topics/">')) problems.push('HOME_TOPIC_LINK_MISSING');
 
 const expectedRobotsMeta = indexing === 'open'
   ? '<meta name="robots" content="index,follow,max-image-preview:large">'
