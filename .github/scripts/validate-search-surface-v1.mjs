@@ -50,8 +50,34 @@ else {
 const cultivarIndexPath = path.join(outDir, 'cultivars', 'index.html');
 if (!fs.existsSync(cultivarIndexPath)) problems.push('CULTIVAR_INDEX_MISSING');
 const cultivarIndex = fs.existsSync(cultivarIndexPath) ? fs.readFileSync(cultivarIndexPath, 'utf8') : '';
+const topicRoot = path.join(outDir, 'topics');
+const topicManifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf8')) : {};
+const topicPaths = topicManifest.outputPaths?.topicPaths || [];
+if (!Array.isArray(topicPaths) || !topicPaths.includes('topics/')) problems.push('TOPIC_MANIFEST_INVALID');
+const topicIndex = fs.existsSync(path.join(topicRoot, 'index.html')) ? fs.readFileSync(path.join(topicRoot, 'index.html'), 'utf8') : '';
+if (!topicIndex.includes('テーマ別まとめ')) problems.push('TOPIC_INDEX_MISSING');
+const topicUrlSet = new Set(topicPaths);
+if (topicUrlSet.size !== topicPaths.length || topicManifest.topicCount !== topicPaths.length) problems.push('TOPIC_COUNT_MISMATCH');
+const topicFiles = fs.existsSync(topicRoot) ? fs.readdirSync(topicRoot, {recursive:true, withFileTypes:true})
+  .filter(entry => entry.isFile() && entry.name === 'index.html').map(entry => path.join(entry.parentPath || entry.path, entry.name)) : [];
+if (topicFiles.length !== topicPaths.length) problems.push(`TOPIC_FILE_COUNT_MISMATCH:${topicFiles.length}->${topicPaths.length}`);
+for (const urlPath of topicPaths) {
+  if (!/^topics\/(?:$|(?:aromas|types|breeders)\/[a-z0-9-]+\/$)/.test(urlPath)) { problems.push(`TOPIC_PATH_INVALID:${urlPath}`); continue; }
+  const filename = path.join(outDir, urlPath, 'index.html');
+  if (!fs.existsSync(filename)) { problems.push(`TOPIC_PAGE_MISSING:${urlPath}`); continue; }
+  const html = fs.readFileSync(filename, 'utf8');
+  if (!html.includes('このページの品種は正式データの記録に基づく一覧です。推測で追加していません。')) problems.push(`TOPIC_NOTICE_MISSING:${urlPath}`);
+  if (!html.includes(`<link rel="canonical" href="${siteRoot}${urlPath}">`)) problems.push(`TOPIC_CANONICAL_MISMATCH:${urlPath}`);
+  if (!html.includes(indexing === 'open' ? 'content="index,follow"' : 'content="noindex,nofollow,noarchive"')) problems.push(`TOPIC_ROBOTS_MISMATCH:${urlPath}`);
+  if (urlPath !== 'topics/' && !topicIndex.includes(`href="${siteRoot}${urlPath}"`)) problems.push(`TOPIC_INDEX_LINK_MISSING:${urlPath}`);
+  const linkedIds = [...html.matchAll(/href="[^\"]*\/cultivars\/([a-z0-9-]+)\/"/g)].map(match => match[1]);
+  if (urlPath !== 'topics/' && !linkedIds.length) problems.push(`TOPIC_NO_CULTIVARS:${urlPath}`);
+  for (const id of linkedIds) if (!ids.includes(id)) problems.push(`TOPIC_UNKNOWN_CULTIVAR:${urlPath}:${id}`);
+  for (const key of forbidden) if (html.includes(key)) problems.push(`TOPIC_PRIVATE_FIELD_LEAK:${urlPath}:${key}`);
+}
 const homePath = path.join(outDir, 'index.html');
 const home = fs.existsSync(homePath) ? fs.readFileSync(homePath, 'utf8') : '';
+if (home && !home.includes('<details><summary>テーマ別まとめ</summary><a href="topics/">')) problems.push('HOME_TOPIC_LINK_MISSING');
 
 const expectedRobotsMeta = indexing === 'open'
   ? '<meta name="robots" content="index,follow,max-image-preview:large">'
@@ -116,7 +142,7 @@ if (!fs.existsSync(sitemapPath)) problems.push('SITEMAP_MISSING');
 else {
   const sitemap = fs.readFileSync(sitemapPath, 'utf8');
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-  const expected = new Set([siteRoot, `${siteRoot}cultivars/`, ...ids.map(id => `${siteRoot}cultivars/${id}/`)]);
+  const expected = new Set([siteRoot, `${siteRoot}cultivars/`, ...ids.map(id => `${siteRoot}cultivars/${id}/`), ...topicPaths.map(urlPath => `${siteRoot}${urlPath}`)]);
   if (locs.length !== expected.size) problems.push(`SITEMAP_COUNT_MISMATCH:${locs.length}->${expected.size}`);
   for (const url of expected) if (!locs.includes(url)) problems.push(`SITEMAP_URL_MISSING:${url}`);
 }
@@ -146,6 +172,7 @@ console.log(JSON.stringify({
   contract: 'PUBLIC_SEARCH_SURFACE_V1',
   indexing,
   cultivarCount: ids.length,
-  sitemapUrlCount: ids.length + 2,
+  sitemapUrlCount: ids.length + 2 + topicPaths.length,
+  topicCount: topicPaths.length,
   privateFieldLeakCount: 0
 }));

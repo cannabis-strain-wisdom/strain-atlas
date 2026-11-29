@@ -170,6 +170,7 @@ jobs:
           test -f _site/sitemap.xml
           test -f _site/search-surface-manifest.json
           test -f _site/cultivars/index.html
+          test -f _site/topics/index.html
           grep -Fq '<meta name="robots" content="index,follow,max-image-preview:large">' _site/index.html
           ! grep -Fq '<meta name="robots" content="noindex,nofollow,noarchive">' _site/index.html
           grep -Fxq 'User-agent: *' _site/robots.txt
@@ -210,7 +211,7 @@ jobs:
 
           while IFS= read -r file; do
             case "$file" in
-              _site/.nojekyll|_site/index.html|_site/app.min.js|_site/presentation-contract-v1.js|_site/name-relationships-v1.js|_site/family-tree-v1.js|_site/detail-interaction-v1.js|_site/detail-share-v2.js|_site/styles.min.css|_site/site-updates.json|_site/runtime/catalog.json|_site/production/publication.json|_site/robots.txt|_site/sitemap.xml|_site/search-surface-manifest.json|_site/cultivars/index.html|_site/cultivars/*/index.html|_site/assets/cultivars/*.webp|_site/assets/cultivars/*.svg|_site/assets/ogp/cannabis-strain-wisdom-v3.jpg) ;;
+              _site/.nojekyll|_site/index.html|_site/app.min.js|_site/presentation-contract-v1.js|_site/name-relationships-v1.js|_site/family-tree-v1.js|_site/detail-interaction-v1.js|_site/detail-share-v2.js|_site/styles.min.css|_site/site-updates.json|_site/runtime/catalog.json|_site/production/publication.json|_site/robots.txt|_site/sitemap.xml|_site/search-surface-manifest.json|_site/cultivars/index.html|_site/cultivars/*/index.html|_site/topics/index.html|_site/topics/aromas/*/index.html|_site/topics/types/*/index.html|_site/topics/breeders/*/index.html|_site/assets/cultivars/*.webp|_site/assets/cultivars/*.svg|_site/assets/ogp/cannabis-strain-wisdom-v3.jpg) ;;
               *) echo "Unexpected Pages artifact: $file" >&2; exit 1 ;;
             esac
           done < <(find _site -type f -print | sort)
@@ -378,7 +379,7 @@ jobs:
           test -n "$FIRST_CULTIVAR_ID" || { echo 'No cultivar available for search-surface live verification' >&2; exit 1; }
           EXPECTED_SEARCH="$RUNNER_TEMP/csw-expected-search"
           rm -rf "$EXPECTED_SEARCH"
-          mkdir -p "$LIVE_DIR/runtime" "$LIVE_DIR/production" "$LIVE_DIR/cultivars/$FIRST_CULTIVAR_ID"
+          mkdir -p "$LIVE_DIR/runtime" "$LIVE_DIR/production" "$LIVE_DIR/cultivars/$FIRST_CULTIVAR_ID" "$LIVE_DIR/topics/aromas/sweet" "$LIVE_DIR/topics/types/hybrid" "$LIVE_DIR/topics/breeders/ace-seeds"
           mkdir -p "$EXPECTED_SEARCH/assets"
           cp -a assets/cultivars "$EXPECTED_SEARCH/assets/"
           node .github/scripts/render-share-images-v1.mjs \
@@ -417,6 +418,9 @@ jobs:
             curl -fsSL "${BASE_URL}/sitemap.xml?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/sitemap.xml"
             curl -fsSL "${BASE_URL}/search-surface-manifest.json?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/search-surface-manifest.json"
             curl -fsSL "${BASE_URL}/cultivars/${FIRST_CULTIVAR_ID}/?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/cultivars/$FIRST_CULTIVAR_ID/index.html"
+            curl -fsSL "${BASE_URL}/topics/aromas/sweet/?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/topics/aromas/sweet/index.html"
+            curl -fsSL "${BASE_URL}/topics/types/hybrid/?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/topics/types/hybrid/index.html"
+            curl -fsSL "${BASE_URL}/topics/breeders/ace-seeds/?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/topics/breeders/ace-seeds/index.html"
           }
 
           exact_match() {
@@ -433,7 +437,10 @@ jobs:
             cmp -s "$EXPECTED_SEARCH/robots.txt" "$LIVE_DIR/robots.txt" &&
             cmp -s "$EXPECTED_SEARCH/sitemap.xml" "$LIVE_DIR/sitemap.xml" &&
             cmp -s "$EXPECTED_SEARCH/search-surface-manifest.json" "$LIVE_DIR/search-surface-manifest.json" &&
-            cmp -s "$EXPECTED_SEARCH/cultivars/$FIRST_CULTIVAR_ID/index.html" "$LIVE_DIR/cultivars/$FIRST_CULTIVAR_ID/index.html"
+            cmp -s "$EXPECTED_SEARCH/cultivars/$FIRST_CULTIVAR_ID/index.html" "$LIVE_DIR/cultivars/$FIRST_CULTIVAR_ID/index.html" &&
+            cmp -s "$EXPECTED_SEARCH/topics/aromas/sweet/index.html" "$LIVE_DIR/topics/aromas/sweet/index.html" &&
+            cmp -s "$EXPECTED_SEARCH/topics/types/hybrid/index.html" "$LIVE_DIR/topics/types/hybrid/index.html" &&
+            cmp -s "$EXPECTED_SEARCH/topics/breeders/ace-seeds/index.html" "$LIVE_DIR/topics/breeders/ace-seeds/index.html"
           }
 
           matched=0
@@ -448,6 +455,18 @@ jobs:
 
           fetch_live
           exact_match
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const root = process.env.RUNNER_TEMP + '/csw-live/topics/';
+          for (const category of ['aromas/sweet', 'types/hybrid', 'breeders/ace-seeds']) {
+            const html = fs.readFileSync(root + category + '/index.html', 'utf8');
+            const match = html.match(/href="https:\/\/cannabis-strain-wisdom\.github\.io\/strain-atlas\/cultivars\/([a-z0-9-]+)\/"/);
+            if (!match) throw new Error(`LIVE_TOPIC_CULTIVAR_LINK_MISSING:${category}`);
+            const response = await fetch(`https://cannabis-strain-wisdom.github.io/strain-atlas/cultivars/${match[1]}/?verify=${process.env.GITHUB_SHA}-${Date.now()}`);
+            if (!response.ok || !(await response.text()).includes(`cultivars/${match[1]}/`)) throw new Error(`LIVE_TOPIC_TARGET_MISSING:${category}:${match[1]}`);
+            console.log(`LIVE_TOPIC_LINK_PASS:${category}:${match[1]}`);
+          }
+          NODE
           grep -Fq 'UNIVERSAL_MORPHOLOGY_PRESENTATION_V1' "$LIVE_DIR/presentation-contract-v1.js"
           grep -Fq 'RAINBOW_BELTS_NAME_RELATIONSHIP_RAIL_V1' "$LIVE_DIR/name-relationships-v1.js"
           grep -Fq 'CSW_FAMILY_TREE_VIEW_V1' "$LIVE_DIR/family-tree-v1.js"

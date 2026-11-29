@@ -67,7 +67,53 @@ function aromaTerms(cultivar) {
       }
     }
   }
-  return [...new Set(terms)].slice(0, 8);
+  return [...new Set(terms)];
+}
+
+// Stable, readable paths for current terms; new official terms also get a
+// deterministic Unicode code-point slug without requiring a code change.
+const aromaSlugs = {
+  'スイート': 'sweet', 'アーシー': 'earthy', 'スパイシー': 'spicy',
+  'フローラル': 'floral', 'インセンス': 'incense', 'シトラス': 'citrus',
+  'フルーティー': 'fruity', 'ウッディ': 'woody', 'レモン': 'lemon',
+  'ガス': 'gas', 'パイン': 'pine', 'クリーミー': 'creamy'
+};
+const aromaSlug = term => aromaSlugs[term] || `u${[...term].map(char => char.codePointAt(0).toString(16)).join('-')}`;
+const typeGroup = value => value === 'sativa' || value === 'indica' ? value
+  : value === 'unknown' || !value ? 'unclassified'
+  : value === 'hybrid' || value === 'balanced-hybrid' || value === 'sativa-dominant-hybrid' || value === 'indica-dominant-hybrid' ? 'hybrid'
+  : null;
+const topicNotice = 'このページの品種は正式データの記録に基づく一覧です。推測で追加していません。';
+
+function topicPage(title, urlPath, rows, { index = false } = {}) {
+  const canonical = new URL(urlPath, siteRoot).href;
+  const robots = indexing === 'open' ? 'index,follow' : 'noindex,nofollow,noarchive';
+  const items = rows.map(row => index
+    ? `<li><a href="${escapeHtml(row.href)}">${escapeHtml(row.name)}</a>（${row.count}品種）</li>`
+    : `<li><a href="${escapeHtml(siteRoot)}cultivars/${escapeHtml(row.id)}/">${escapeHtml(row.name)}</a> <span>香り：${escapeHtml(aromaTerms(row.cultivar).join(' / ') || '記録なし')}｜タイプ：${escapeHtml(typeLabels[row.cultivar?.classification?.type] || '未分類')}</span></li>`
+  ).join('\n      ');
+  return `<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="${robots}">
+  <meta name="description" content="${escapeHtml(title)}。${escapeHtml(topicNotice)}">
+  <link rel="canonical" href="${escapeHtml(canonical)}">
+  <title>${escapeHtml(title)} | Cannabis Strain Wisdom</title>
+  <style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#06100c;color:#e7eee9;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}main{width:min(760px,calc(100% - 32px));margin:auto;padding:38px 0 54px}a{color:#e7cc78;overflow-wrap:anywhere}h1{color:#d8bd62;font-size:clamp(1.7rem,6vw,2.8rem)}li{padding:12px 0;border-bottom:1px solid #24352c}li span{display:block;color:#b9c8bc;font-size:.94rem}nav{margin-top:32px}p{color:#b9c8bc}</style>
+</head>
+<body>
+  <main>
+    <h1>${escapeHtml(title)}</h1>
+    <p>${topicNotice}</p>
+    <p>${rows.length}件${index ? 'のまとめページ' : 'の品種'}</p>
+    <ul>${items}</ul>
+    <nav><a href="${escapeHtml(siteRoot)}topics/">まとめ一覧へ</a> · <a href="${escapeHtml(siteRoot)}">ホームへ</a></nav>
+  </main>
+</body>
+</html>
+`;
 }
 
 function visualFor(cultivar) {
@@ -232,6 +278,57 @@ for (const { cultivar, id } of cultivars) {
   fs.writeFileSync(path.join(dir, 'index.html'), pageFor(cultivar));
 }
 
+const topicRoot = path.join(outDir, 'topics');
+fs.rmSync(topicRoot, { recursive: true, force: true });
+const topicLinks = [];
+const topicPaths = [];
+const writeTopic = (urlPath, title, rows, options) => {
+  const dir = path.join(outDir, urlPath);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), topicPage(title, urlPath, rows, options));
+  topicPaths.push(urlPath);
+  if (!options?.index) topicLinks.push({ href: `${siteRoot}${urlPath}`, name: title, count: rows.length });
+};
+
+const aromaGroups = new Map();
+const breederGroups = new Map();
+const typeGroups = new Map(['sativa', 'indica', 'hybrid', 'unclassified'].map(key => [key, []]));
+for (const row of cultivars) {
+  for (const term of new Set(aromaTerms(row.cultivar))) {
+    if (!aromaGroups.has(term)) aromaGroups.set(term, []);
+    aromaGroups.get(term).push(row);
+  }
+  const group = typeGroup(row.cultivar?.classification?.type);
+  if (!group) throw new Error(`unsupported classification type: ${row.id}:${row.cultivar.classification.type}`);
+  typeGroups.get(group).push(row);
+  for (const entityId of new Set((row.cultivar?.relations || [])
+    .filter(relation => relation?.roles?.includes('breeder'))
+    .map(relation => relation.entityId))) {
+    if (!/^[a-z0-9-]+$/.test(entityId) || !catalog.entities?.[entityId]?.name) throw new Error(`unknown breeder entity: ${row.id}:${entityId}`);
+    if (!breederGroups.has(entityId)) breederGroups.set(entityId, []);
+    breederGroups.get(entityId).push(row);
+  }
+}
+
+const sortedGroups = groups => [...groups].sort(([a], [b]) => a.localeCompare(b, 'ja'));
+const slugs = new Set();
+for (const [term, rows] of sortedGroups(aromaGroups)) {
+  if (rows.length < 8) continue;
+  const slug = aromaSlug(term);
+  if (slugs.has(slug)) throw new Error(`duplicate aroma slug: ${slug}`);
+  slugs.add(slug);
+  writeTopic(`topics/aromas/${slug}/`, `${term}の香りの品種`, rows);
+}
+for (const [group, rows] of typeGroups) {
+  const label = { sativa: 'サティバ', indica: 'インディカ', hybrid: 'ハイブリッド', unclassified: '未分類' }[group];
+  writeTopic(`topics/types/${group}/`, `${label}の品種`, rows);
+}
+for (const [entityId, rows] of sortedGroups(breederGroups)) {
+  if (rows.length < 5) continue;
+  writeTopic(`topics/breeders/${entityId}/`, `${cleanText(catalog.entities[entityId].name)}の品種`, rows);
+}
+writeTopic('topics/', 'テーマ別まとめ', topicLinks, { index: true });
+
 const indexRobots = indexing === 'open' ? 'index,follow' : 'noindex,nofollow,noarchive';
 const listItems = cultivars.map(({ id, name }) =>
   `<li><a href="./${escapeHtml(id)}/">${escapeHtml(name)}</a></li>`
@@ -245,7 +342,7 @@ if (fs.existsSync(homePath)) {
   const anchor = '<section class="cultivar-grid" id="cultivar-grid" aria-live="polite"></section>';
   if (home.split(anchor).length !== 2) throw new Error('home catalog anchor missing or duplicated');
   const homeLinks = cultivars.map(({ id, name }) => `<li><a href="cultivars/${escapeHtml(id)}/">${escapeHtml(name)}</a></li>`).join('');
-  home = home.replace(anchor, `${anchor}\n          <nav aria-label="品種ごとの静的ページ"><details><summary>品種ページ一覧</summary><ul>${homeLinks}</ul></details></nav>`);
+  home = home.replace(anchor, `${anchor}\n          <nav aria-label="品種ごとの静的ページ"><details><summary>品種ページ一覧</summary><ul>${homeLinks}</ul></details></nav>\n          <nav aria-label="テーマ別まとめ"><details><summary>テーマ別まとめ</summary><a href="topics/">香り・タイプ・ブリーダー別の品種一覧</a></details></nav>`);
   fs.writeFileSync(homePath, home);
 }
 
@@ -275,7 +372,8 @@ fs.writeFileSync(path.join(cultivarRoot, 'index.html'), `<!doctype html>
 const sitemapUrls = [
   siteRoot,
   `${siteRoot}cultivars/`,
-  ...cultivars.map(({ id }) => `${siteRoot}cultivars/${encodeURIComponent(id)}/`)
+  ...cultivars.map(({ id }) => `${siteRoot}cultivars/${encodeURIComponent(id)}/`),
+  ...topicPaths.map(urlPath => `${siteRoot}${urlPath}`)
 ];
 const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map(url => `  <url><loc>${escapeHtml(url)}</loc></url>`).join('\n')}\n</urlset>\n`;
 fs.writeFileSync(path.join(outDir, 'sitemap.xml'), xml);
@@ -292,9 +390,12 @@ const manifest = {
   indexing,
   siteRoot,
   cultivarCount: cultivars.length,
+  topicCount: topicPaths.length,
   sourceCatalog: path.basename(catalogPath),
   outputPaths: {
     cultivarIndex: 'cultivars/index.html',
+    topicIndex: 'topics/index.html',
+    topicPaths,
     sitemap: 'sitemap.xml',
     robots: 'robots.txt'
   }
@@ -306,5 +407,6 @@ console.log(JSON.stringify({
   contract: manifest.contract,
   indexing,
   cultivarCount: cultivars.length,
+  topicCount: topicPaths.length,
   outDir
 }));
