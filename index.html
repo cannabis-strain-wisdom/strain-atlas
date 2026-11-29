@@ -87,8 +87,9 @@
 
   <style id="csw-home-order-unification-v1-styles">
     .home-stance>span{max-width:620px}
-    #home-content>.home-search{position:relative;z-index:1;width:auto;margin:18px 0 0;padding:12px;border-radius:17px;box-shadow:0 12px 28px rgba(0,0,0,.14),inset 0 1px 0 rgba(255,255,255,.035)}
-    @media(min-width:700px){#home-content>.home-search{width:auto;margin:26px 0 0;padding:15px}}
+    .home-visual>.keyword-search-disclosure{position:relative;z-index:1;margin:14px 0 0;padding:12px;border:1px solid rgba(217,182,93,.15);border-radius:17px;background:rgba(6,17,11,.78)}
+    .all-body>.home-search{margin:0 0 12px;padding:12px}
+    @media(min-width:700px){.home-visual>.keyword-search-disclosure{margin-top:20px;padding:15px}}
   </style>
 
   <style id="csw-keyword-search-disclosure-v1-styles">
@@ -210,6 +211,53 @@
         </div>
       </section>
 
+      <details class="keyword-search-disclosure" id="keyword-search-disclosure" open>
+                <summary><span class="keyword-search-summary-copy"><span>KEYWORD SEARCH</span><strong>キーワード検索</strong></span><span class="keyword-search-chevron" aria-hidden="true">⌄</span></summary>
+                <div class="keyword-search-panel">
+                  <div class="search-wrap"><label class="sr-only" for="search">品種や情報を検索</label><input id="search" type="search" autocomplete="off" placeholder="例：Bubble Gum、Kush、Humboldt CSI"></div>
+                  <p class="home-search-help">品種名・別名・ブリーダー／関連組織・generation・系譜・香り・テルペンまで自由に探せます</p>
+                </div>
+              </details>
+    </section>
+
+      <details class="legal-alert" id="legal-alert"><summary><span class="legal-alert-icon" aria-hidden="true">i</span><span class="legal-alert-copy"><strong>重要なお知らせ</strong><small>Cannabis Strain Wisdom は教育・資料目的の情報アーカイブです。違法な所持・施用・栽培・輸入・購入等を推奨しません。</small></span><span class="legal-alert-action">詳細を読む</span></summary><div class="legal-alert-body"><p class="legal-alert-lead">法規・製品基準は変更されることがあります。以下は2026年8月15日時点で公的情報を確認した要点です。</p><ul><li>2024年12月12日から、大麻等の不正な施用についても麻薬及び向精神薬取締法の禁止規定・罰則が適用されています。</li><li>製品等に残留するΔ9-THCには区分別の残留限度値があり、油脂・粉末は10ppm、水溶液は0.10ppm、その他は1ppmです。限度値を超える製品等は「麻薬」に該当します。</li><li>大麻を原料とする製品は、残留限度値を超えるΔ9-THCを含む場合、原則として輸入できません。CBD関連製品では、麻薬に該当しないことの確認手続きが必要になる場合があります。</li><li>厚生労働省は、市場流通するCBD製品から残留限度値を超えるΔ9-THCが検出された事例について継続して注意喚起しています。</li></ul><p class="legal-alert-note">本サイトは品種・歴史・系譜・香り・資料等を整理する情報アーカイブです。違法な所持・施用・栽培・輸入・購入を推奨するものではありません。未成年者を対象とした使用・入手等の推奨も目的としていません。年齢にかかわらず、日本国内の法令に反する行為を推奨しません。</p><div class="legal-alert-sources"><span>公式情報</span><a href="https://www.mhlw.go.jp/stf/newpage_43079.html" target="_blank" rel="noopener noreferrer">厚生労働省｜改正法・残留限度値</a><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/yakubuturanyou/" target="_blank" rel="noopener noreferrer">厚生労働省｜CBD製品等の注意喚起</a><a href="https://www.customs.go.jp/tetsuzuki/c-answer/kinseihin/2005_jr.htm" target="_blank" rel="noopener noreferrer">税関｜大麻を原料とする製品の輸入規制</a></div></div></details>
+
+    <div class="home-content" id="home-content">
+
+
+      <details class="home-section latest-section latest-disclosure" id="latest-disclosure" aria-labelledby="latest-title">
+        <summary class="latest-summary">
+          <span class="latest-summary-copy"><span class="section-kicker">RECENTLY PUBLISHED</span><strong id="latest-title">新着の品種</strong><small>最近アーカイブに追加された品種</small></span>
+          <span class="section-count" id="latest-count">6件</span>
+          <span class="latest-summary-icon" aria-hidden="true">⌄</span>
+        </summary>
+        <div class="latest-body">
+          <section class="latest-date-archive" id="latest-date-archive" aria-labelledby="latest-date-archive-title">
+            <div class="latest-date-archive-head">
+              <span class="section-kicker">UPDATE ARCHIVE</span>
+              <strong id="latest-date-archive-title">更新日から見る</strong>
+              <small>月を選び、日付を押すとその日の品種を表示</small>
+            </div>
+            <div class="latest-date-list" id="latest-date-list" aria-label="更新日一覧"></div>
+            <div class="latest-date-result" id="latest-date-result" hidden>
+              <div class="latest-date-result-head">
+                <strong id="latest-date-result-title"></strong>
+                <span class="section-count" id="latest-date-result-count"></span>
+              </div>
+              <section class="cultivar-grid latest-date-grid" id="latest-date-grid" aria-live="polite"></section>
+            </div>
+          </section>
+          <div class="latest-state" id="latest-state">新着情報を確認しています</div>
+          <section class="cultivar-grid latest-grid" id="latest-grid" aria-live="polite"></section>
+        </div>
+      </details>
+      <details class="content-panel home-section all-cultivars-section all-disclosure" id="all-disclosure" data-content-panel="cultivars" aria-labelledby="all-cultivars-title">
+        <summary class="all-summary">
+          <span class="all-summary-copy"><span class="section-kicker">CATALOG</span><strong id="all-cultivars-title">すべての品種</strong><small class="catalog-total" id="catalog-total">収録数を読み込み中</small></span>
+          <span class="result-label" id="result-label">読み込み中</span>
+          <span class="all-summary-icon" aria-hidden="true">⌄</span>
+        </summary>
+        <div class="all-body">
       <section class="home-search" aria-labelledby="search-title">
         <div class="home-search-heading"><span>FIND A CULTIVAR</span><h2 id="search-title">品種を探す</h2></div>
         <button type="button" class="home-family-tree-entry" data-family-tree-home-entry="v1" aria-haspopup="dialog">
@@ -225,13 +273,6 @@
           
           <p class="alphabet-status" id="alphabet-status" aria-live="polite"></p>
         </section>
-        <details class="keyword-search-disclosure" id="keyword-search-disclosure" open>
-          <summary><span class="keyword-search-summary-copy"><span>KEYWORD SEARCH</span><strong>キーワード検索</strong></span><span class="keyword-search-chevron" aria-hidden="true">⌄</span></summary>
-          <div class="keyword-search-panel">
-            <div class="search-wrap"><label class="sr-only" for="search">品種や情報を検索</label><input id="search" type="search" autocomplete="off" placeholder="例：Bubble Gum、Kush、Humboldt CSI"></div>
-            <p class="home-search-help">品種名・別名・ブリーダー／関連組織・generation・系譜・香り・テルペンまで自由に探せます</p>
-          </div>
-        </details>
         <details class="filter-disclosure" id="filter-disclosure">
           <summary><span class="filter-summary-label">詳細フィルター</span><span class="filter-summary-count" id="filter-summary-count" hidden>0</span><span class="filter-chevron" aria-hidden="true">⌄</span></summary>
           <div class="filter-panel">
@@ -257,11 +298,13 @@
           </div>
         </details>
       </section>
-    </section>
 
-      <details class="legal-alert" id="legal-alert"><summary><span class="legal-alert-icon" aria-hidden="true">i</span><span class="legal-alert-copy"><strong>重要なお知らせ</strong><small>Cannabis Strain Wisdom は教育・資料目的の情報アーカイブです。違法な所持・施用・栽培・輸入・購入等を推奨しません。</small></span><span class="legal-alert-action">詳細を読む</span></summary><div class="legal-alert-body"><p class="legal-alert-lead">法規・製品基準は変更されることがあります。以下は2026年8月15日時点で公的情報を確認した要点です。</p><ul><li>2024年12月12日から、大麻等の不正な施用についても麻薬及び向精神薬取締法の禁止規定・罰則が適用されています。</li><li>製品等に残留するΔ9-THCには区分別の残留限度値があり、油脂・粉末は10ppm、水溶液は0.10ppm、その他は1ppmです。限度値を超える製品等は「麻薬」に該当します。</li><li>大麻を原料とする製品は、残留限度値を超えるΔ9-THCを含む場合、原則として輸入できません。CBD関連製品では、麻薬に該当しないことの確認手続きが必要になる場合があります。</li><li>厚生労働省は、市場流通するCBD製品から残留限度値を超えるΔ9-THCが検出された事例について継続して注意喚起しています。</li></ul><p class="legal-alert-note">本サイトは品種・歴史・系譜・香り・資料等を整理する情報アーカイブです。違法な所持・施用・栽培・輸入・購入を推奨するものではありません。未成年者を対象とした使用・入手等の推奨も目的としていません。年齢にかかわらず、日本国内の法令に反する行為を推奨しません。</p><div class="legal-alert-sources"><span>公式情報</span><a href="https://www.mhlw.go.jp/stf/newpage_43079.html" target="_blank" rel="noopener noreferrer">厚生労働省｜改正法・残留限度値</a><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/yakubuturanyou/" target="_blank" rel="noopener noreferrer">厚生労働省｜CBD製品等の注意喚起</a><a href="https://www.customs.go.jp/tetsuzuki/c-answer/kinseihin/2005_jr.htm" target="_blank" rel="noopener noreferrer">税関｜大麻を原料とする製品の輸入規制</a></div></div></details>
-
-    <div class="home-content" id="home-content">
+          <section class="control-panel" id="cultivars" aria-label="すべての品種を探す"></section>
+          <section class="cultivar-grid" id="cultivar-grid" aria-live="polite"></section>
+          <button class="filter-clear load-more-button" id="load-more" type="button" hidden>もっと見る</button>
+          <div class="empty" id="empty" hidden>該当する品種はありません。</div>
+        </div>
+      </details>
 
       <!-- CSW_EVIDENCE_READING_GUIDE_V1_HOME_START -->
       <details class="home-section evidence-reading-guide" id="evidence-reading-guide" data-csw-evidence-reading-guide-v1>
@@ -311,46 +354,6 @@
         </div>
       </details>
       <!-- CSW_EVIDENCE_READING_GUIDE_V1_HOME_END -->
-
-      <details class="home-section latest-section latest-disclosure" id="latest-disclosure" aria-labelledby="latest-title">
-        <summary class="latest-summary">
-          <span class="latest-summary-copy"><span class="section-kicker">RECENTLY PUBLISHED</span><strong id="latest-title">新着の品種</strong><small>最近アーカイブに追加された品種</small></span>
-          <span class="section-count" id="latest-count">6件</span>
-          <span class="latest-summary-icon" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="latest-body">
-          <section class="latest-date-archive" id="latest-date-archive" aria-labelledby="latest-date-archive-title">
-            <div class="latest-date-archive-head">
-              <span class="section-kicker">UPDATE ARCHIVE</span>
-              <strong id="latest-date-archive-title">更新日から見る</strong>
-              <small>月を選び、日付を押すとその日の品種を表示</small>
-            </div>
-            <div class="latest-date-list" id="latest-date-list" aria-label="更新日一覧"></div>
-            <div class="latest-date-result" id="latest-date-result" hidden>
-              <div class="latest-date-result-head">
-                <strong id="latest-date-result-title"></strong>
-                <span class="section-count" id="latest-date-result-count"></span>
-              </div>
-              <section class="cultivar-grid latest-date-grid" id="latest-date-grid" aria-live="polite"></section>
-            </div>
-          </section>
-          <div class="latest-state" id="latest-state">新着情報を確認しています</div>
-          <section class="cultivar-grid latest-grid" id="latest-grid" aria-live="polite"></section>
-        </div>
-      </details>
-      <details class="content-panel home-section all-cultivars-section all-disclosure" id="all-disclosure" data-content-panel="cultivars" aria-labelledby="all-cultivars-title">
-        <summary class="all-summary">
-          <span class="all-summary-copy"><span class="section-kicker">CATALOG</span><strong id="all-cultivars-title">すべての品種</strong><small class="catalog-total" id="catalog-total">収録数を読み込み中</small></span>
-          <span class="result-label" id="result-label">読み込み中</span>
-          <span class="all-summary-icon" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="all-body">
-          <section class="control-panel" id="cultivars" aria-label="すべての品種を探す"></section>
-          <section class="cultivar-grid" id="cultivar-grid" aria-live="polite"></section>
-          <button class="filter-clear load-more-button" id="load-more" type="button" hidden>もっと見る</button>
-          <div class="empty" id="empty" hidden>該当する品種はありません。</div>
-        </div>
-      </details>
 
       <details class="home-section trust-about about-disclosure" id="about" aria-labelledby="about-title">
         <summary class="about-summary">
@@ -1598,20 +1601,21 @@
   (() => {
     'use strict';
     const apply = () => {
-      const search = document.querySelector('.home-search');
+      const keyword = document.getElementById('keyword-search-disclosure');
       const latest = document.getElementById('latest-disclosure');
       const all = document.getElementById('all-disclosure');
       const content = document.getElementById('home-content');
       const legal = document.getElementById('legal-alert');
       const hero = document.querySelector('.home-hero');
-      if (!(search && latest && all && content && legal && hero)) {
+      const search = document.querySelector('.home-search');
+      const guide = document.getElementById('evidence-reading-guide');
+      if (!(keyword && latest && all && content && legal && hero && search && guide)) {
         window.__CSWHomeOrderUnificationV1 = { status: 'FAIL_CLOSED', reason: 'REQUIRED_NODE_MISSING' };
         return;
       }
-      if (search.parentElement !== content || latest.nextElementSibling !== search) latest.insertAdjacentElement('afterend', search);
       const follows = (a, b) => Boolean(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
-      const pass = follows(hero, legal) && follows(legal, latest) && follows(latest, search) && follows(search, all);
-      window.__CSWHomeOrderUnificationV1 = { status: pass ? 'PASS' : 'FAIL_CLOSED', order: pass ? 'hero>legal>latest>search>all' : 'ORDER_MISMATCH' };
+      const pass = follows(hero, keyword) && follows(keyword, legal) && follows(legal, latest) && follows(latest, all) && all.contains(search) && follows(all, guide);
+      window.__CSWHomeOrderUnificationV1 = { status: pass ? 'PASS' : 'FAIL_CLOSED', order: pass ? 'hero>keyword>legal>latest>catalog>topics>guide' : 'ORDER_MISMATCH' };
       if (!pass) throw new Error('CSW_HOME_ORDER_UNIFICATION_V1_ORDER_MISMATCH');
     };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply, { once: true });
