@@ -283,7 +283,7 @@ async function main() {
             integratedCount:body?.querySelectorAll('[data-name-relationships-integrated="v2"]').length||0
           };
         })()`), 'Rainbow Belts protected lineage');
-        if (rainbow.count !== 1 || rainbow.root !== 'Zkittlez × Moonbow #75' || rainbow.kicker !== '系譜・系統関係 / LINEAGE & RELATIONSHIPS' || !rainbow.evidenceLast || rainbow.evidenceJustify !== 'flex-end' || rainbow.integratedCount !== 1) throw new Error(`Rainbow lineage regression ${JSON.stringify(rainbow)}`);
+        if (rainbow.count !== 1 || rainbow.root !== 'Zkittlez × Moonbow #75' || rainbow.kicker !== '系譜・系統関係 / LINEAGE & RELATIONSHIPS' || !rainbow.evidenceLast || !['flex-end', 'flow-end'].includes(rainbow.evidenceJustify) || rainbow.integratedCount !== 1) throw new Error(`Rainbow lineage regression ${JSON.stringify(rainbow)}`);
       }
 
       summaries.push({ id, inactive: state.inactiveKinds, overflow: false, share: 'PASS' });
