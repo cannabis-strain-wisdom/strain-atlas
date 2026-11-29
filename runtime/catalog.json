@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 163,
-    "sources": 308,
+    "cultivars": 164,
+    "sources": 309,
     "entities": 48
   },
   "explore": {
@@ -167,6 +167,7 @@
       "malawi-x-panama",
       "mango-smile",
       "nepal-mist",
+      "orange-bud",
       "panama-haze",
       "sour-stomper",
       "super-malawi-haze",
@@ -41468,6 +41469,234 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "orange-bud",
+      "status": "review",
+      "name": "Orange Bud",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-orange-bud-20261126"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Dutch PassionはOrange Budを1980年代初頭のSkunk系統から選抜した品種と説明しています。特定の親株の組み合わせは示していません。"
+        }
+      },
+      "relations": [
+        {
+          "entityId": "dutch-passion",
+          "roles": [
+            "breeder",
+            "seedCompany"
+          ],
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "dutch-passion-orange-bud-20261126"
+          ]
+        }
+      ],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "dutch-passion-orange-bud-20261126"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "熟したオレンジ",
+          "ネクタリン",
+          "スイート",
+          "シトラス"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "熟したオレンジ",
+            "ネクタリン",
+            "スイート",
+            "シトラス"
+          ],
+          "details": [
+            {
+              "rawMatch": "ripe oranges",
+              "reviewLabelJa": "熟したオレンジ",
+              "plainMeaningJa": "熟したオレンジを思わせる柑橘香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "熟したオレンジ"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "nectarines",
+              "reviewLabelJa": "ネクタリン",
+              "plainMeaningJa": "ネクタリンを思わせる甘い果実香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ネクタリン"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "citrus",
+              "reviewLabelJa": "シトラス",
+              "plainMeaningJa": "柑橘類を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "公式は熟したオレンジやネクタリンを思わせる、甘い柑橘系の香りと説明しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "dutch-passion-orange-bud-20261126"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 15,
+              "maxValue": 20,
+              "unit": "%",
+              "valueText": "15〜20%",
+              "confidence": "B",
+              "sourceRefs": [
+                "dutch-passion-orange-bud-20261126"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "origin": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-orange-bud-20261126"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Dutch Passionが1980年代初頭のSkunk系統から選抜した品種です。"
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-orange-bud-20261126"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "公式資料ではオランダのコーヒーショップで親しまれた経緯と受賞歴が紹介されています。受賞年は対象ページから確認できないため記載しません。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-orange-bud-20261126"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "公式は樹脂に覆われた密な花とオレンジ色の雌しべを説明しています。花の形には細長いものと丸みを帯びたものがあるとしています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Dutch PassionはOrange Budを1980年代初頭のSkunk系統から選抜した品種と説明しています。特定の親株の組み合わせは示していません。",
+          "origin": "Dutch Passionが1980年代初頭のSkunk系統から選抜した品種です。",
+          "history": "公式資料ではオランダのコーヒーショップで親しまれた経緯と受賞歴が紹介されています。受賞年は対象ページから確認できないため記載しません。",
+          "aromaNote": "公式は熟したオレンジやネクタリンを思わせる、甘い柑橘系の香りと説明しています。",
+          "morphologyNote": "公式は樹脂に覆われた密な花とオレンジ色の雌しべを説明しています。花の形には細長いものと丸みを帯びたものがあるとしています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/orange-bud/primary.webp",
+          "alt": "Orange Budの公式形態記述に基づくAI生成植物参考画像",
+          "rights": "AI-generated original project reference; no breeder photograph reused.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-11-26",
+      "updatedAt": "2026-11-26",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -47251,6 +47480,28 @@
         "classification",
         "cannabinoids",
         "aroma",
+        "history",
+        "morphology",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-26"
+    },
+    "dutch-passion-orange-bud-20261126": {
+      "schemaVersion": 1,
+      "id": "dutch-passion-orange-bud-20261126",
+      "publisher": "Dutch Passion",
+      "title": "Orange Bud cannabis seeds",
+      "url": "https://dutch-passion.com/en/cannabis-seeds/orange-bud/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "breeder",
+        "classification",
+        "cannabinoids",
+        "aroma",
+        "flavor",
         "history",
         "morphology",
         "visual"

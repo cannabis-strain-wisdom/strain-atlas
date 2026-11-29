@@ -801,6 +801,11 @@
       "strainId": "nepal-mist",
       "state": "published",
       "publishedAt": "2026-11-26T06:38:07Z"
+    },
+    {
+      "strainId": "orange-bud",
+      "state": "published",
+      "publishedAt": "2026-11-29T10:46:08Z"
     }
   ]
 }
