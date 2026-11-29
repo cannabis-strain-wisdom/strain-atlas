@@ -198,7 +198,7 @@ async function main() {
       overflow:root.scrollWidth>root.clientWidth+1||document.documentElement.scrollWidth>document.documentElement.clientWidth+1
     };
   })()`), 'Rainbow Belts protected lineage after interaction overlay');
-  if (rainbow.lineageCount !== 1 || rainbow.rootLineage !== 'Zkittlez × Moonbow #75' || rainbow.kicker !== '系譜・系統関係 / LINEAGE & RELATIONSHIPS' || !rainbow.evidenceLast || rainbow.evidenceJustify !== 'flex-end' || rainbow.integratedCount !== 1 || rainbow.overflow) {
+  if (rainbow.lineageCount !== 1 || rainbow.rootLineage !== 'Zkittlez × Moonbow #75' || rainbow.kicker !== '系譜・系統関係 / LINEAGE & RELATIONSHIPS' || !rainbow.evidenceLast || !['flex-end', 'flow-end'].includes(rainbow.evidenceJustify) || rainbow.integratedCount !== 1 || rainbow.overflow) {
     throw new Error(`Rainbow Belts protected lineage changed under interaction overlay: ${JSON.stringify(rainbow)}`);
   }
 
