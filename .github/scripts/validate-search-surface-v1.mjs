@@ -77,7 +77,15 @@ for (const urlPath of topicPaths) {
 }
 const homePath = path.join(outDir, 'index.html');
 const home = fs.existsSync(homePath) ? fs.readFileSync(homePath, 'utf8') : '';
-if (home && !home.includes('<details><summary>テーマ別まとめ｜香り・タイプ・ブリーダーから探す</summary><a href="topics/">')) problems.push('HOME_TOPIC_LINK_MISSING');
+const topicSection = '<details class="home-section trust-about about-disclosure topic-disclosure" id="topic-disclosure" aria-labelledby="topic-title">';
+const topicStart = home.indexOf(topicSection);
+const catalogStart = home.indexOf('<details class="content-panel home-section all-cultivars-section all-disclosure" id="all-disclosure"');
+const aboutStart = home.indexOf('<details class="home-section trust-about about-disclosure" id="about"');
+if (home && (topicStart < 0 || catalogStart < 0 || aboutStart < 0 || !(catalogStart < topicStart && topicStart < aboutStart))) problems.push('HOME_TOPIC_SECTION_POSITION_INVALID');
+if (home && !home.includes('      </details>\n\n      ' + topicSection)) problems.push('HOME_TOPIC_NOT_SIBLING');
+if (home && !home.slice(topicStart, aboutStart).includes('<strong id="topic-title">テーマ別まとめ｜香り・タイプ・ブリーダーから探す</strong>')) problems.push('HOME_TOPIC_SUMMARY_MISSING');
+if (home && !home.slice(topicStart, aboutStart).includes('<a href="topics/">香り・タイプ・ブリーダー別の品種一覧</a>')) problems.push('HOME_TOPIC_LINK_MISSING');
+if (home && /<details[^>]*id="topic-disclosure"[^>]*\bopen(?:\s|=|>)/.test(home)) problems.push('HOME_TOPIC_OPEN_BY_DEFAULT');
 
 const expectedRobotsMeta = indexing === 'open'
   ? '<meta name="robots" content="index,follow,max-image-preview:large">'
