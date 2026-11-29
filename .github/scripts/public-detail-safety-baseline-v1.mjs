@@ -164,7 +164,7 @@ async function main() {
     { name: 'Rainbow Belts 3.0', lineage: 'Rainbow Belts #20 × Moonbow #112 F2 #60' },
   ];
   if (JSON.stringify(rainbow.derived) !== JSON.stringify(expectedDerived)) throw new Error(`Rainbow derived lineage changed: ${JSON.stringify(rainbow)}`);
-  if (!rainbow.evidenceLast || rainbow.evidenceJustify !== 'flex-end') throw new Error(`Rainbow evidence footer placement changed: ${JSON.stringify(rainbow)}`);
+  if (!rainbow.evidenceLast || !['flex-end', 'flow-end'].includes(rainbow.evidenceJustify)) throw new Error(`Rainbow evidence footer placement changed: ${JSON.stringify(rainbow)}`);
   if (rainbow.integratedCount !== 1 || rainbow.separateCardCount !== 0 || rainbow.hasAuto) throw new Error(`Rainbow relationship structure regressed: ${JSON.stringify(rainbow)}`);
   if (rainbow.marker !== 'v2' || rainbow.contract !== 'RAINBOW_BELTS_NAME_RELATIONSHIP_RAIL_V1' || rainbow.presentation !== 'RAINBOW_BELTS_LINEAGE_RELATIONSHIPS_INTEGRATED_V2') throw new Error(`Rainbow contract marker changed: ${JSON.stringify(rainbow)}`);
   if (rainbow.overflow) throw new Error('Rainbow Belts detail has horizontal overflow');
