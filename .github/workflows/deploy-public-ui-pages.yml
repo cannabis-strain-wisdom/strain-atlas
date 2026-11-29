@@ -42,7 +42,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p _site/runtime _site/production _site/assets
-          install -m 0644 index.html app.min.js presentation-contract-v1.js name-relationships-v1.js family-tree-v1.js detail-interaction-v1.js detail-share-v2.js styles.min.css site-updates.json .nojekyll _site/
+          install -m 0644 index.html home-search.js app.min.js presentation-contract-v1.js name-relationships-v1.js family-tree-v1.js detail-interaction-v1.js detail-share-v2.js styles.min.css site-updates.json .nojekyll _site/
           install -m 0644 runtime/catalog.json _site/runtime/catalog.json
           install -m 0644 production/publication.json _site/production/publication.json
           rsync -a assets/ _site/assets/
@@ -66,13 +66,14 @@ jobs:
           # Open indexing only in the deploy artifact; repository source remains fail-closed.
           python3 <<'PY'
           from pathlib import Path
-          path = Path("_site/index.html")
-          html = path.read_text(encoding="utf-8")
           old = '<meta name="robots" content="noindex,nofollow,noarchive">'
           new = '<meta name="robots" content="index,follow,max-image-preview:large">'
-          if html.count(old) != 1:
-              raise SystemExit(f"Expected exactly one closed root robots meta, found {html.count(old)}")
-          path.write_text(html.replace(old, new, 1), encoding="utf-8")
+          for name in ('index.html', 'latest/index.html', 'all/index.html'):
+              path = Path('_site') / name
+              html = path.read_text(encoding='utf-8')
+              if html.count(old) != 1:
+                  raise SystemExit(f"Expected exactly one closed robots meta in {name}, found {html.count(old)}")
+              path.write_text(html.replace(old, new, 1), encoding='utf-8')
           PY
 
           # Generate public update history into the staged artifact only.
@@ -90,72 +91,48 @@ jobs:
           # Generate content-based cache keys automatically so browsers/CDNs
           # cannot keep an older JS/CSS build after the file contents change.
           app_key="$(sha256sum _site/app.min.js | cut -c1-12)"
+          home_key="$(sha256sum _site/home-search.js | cut -c1-12)"
           presentation_key="$(sha256sum _site/presentation-contract-v1.js | cut -c1-12)"
           name_relationships_key="$(sha256sum _site/name-relationships-v1.js | cut -c1-12)"
           family_tree_key="$(sha256sum _site/family-tree-v1.js | cut -c1-12)"
           detail_interaction_key="$(sha256sum _site/detail-interaction-v1.js | cut -c1-12)"
           detail_share_key="$(sha256sum _site/detail-share-v2.js | cut -c1-12)"
           css_key="$(sha256sum _site/styles.min.css | cut -c1-12)"
-          APP_KEY="$app_key" PRESENTATION_KEY="$presentation_key" NAME_RELATIONSHIPS_KEY="$name_relationships_key" FAMILY_TREE_KEY="$family_tree_key" DETAIL_INTERACTION_KEY="$detail_interaction_key" DETAIL_SHARE_KEY="$detail_share_key" CSS_KEY="$css_key" python3 <<'PY'
+          APP_KEY="$app_key" HOME_KEY="$home_key" PRESENTATION_KEY="$presentation_key" NAME_RELATIONSHIPS_KEY="$name_relationships_key" FAMILY_TREE_KEY="$family_tree_key" DETAIL_INTERACTION_KEY="$detail_interaction_key" DETAIL_SHARE_KEY="$detail_share_key" CSS_KEY="$css_key" python3 <<'PY'
           import os
           import re
           from pathlib import Path
 
-          path = Path("_site/index.html")
-          html = path.read_text(encoding="utf-8")
-          html, app_count = re.subn(
-              r'app\.min\.js(?:\?v=[^"]*)?',
-              f'app.min.js?v={os.environ["APP_KEY"]}',
-              html,
-              count=1,
-          )
-          html, css_count = re.subn(
-              r'styles\.min\.css(?:\?v=[^"]*)?',
-              f'styles.min.css?v={os.environ["CSS_KEY"]}',
-              html,
-              count=1,
-          )
-          html, presentation_count = re.subn(
-              r'presentation-contract-v1\.js(?:\?v=[^"]*)?',
-              f'presentation-contract-v1.js?v={os.environ["PRESENTATION_KEY"]}',
-              html,
-              count=1,
-          )
-          if app_count != 1 or presentation_count != 1 or css_count != 1:
-              raise SystemExit(
-                  f"Cache-bust target mismatch: app={app_count} presentation={presentation_count} css={css_count}"
-              )
-
-          scripts = [
-              ('detail-share-v2.js', os.environ['DETAIL_SHARE_KEY']),
-              ('detail-interaction-v1.js', os.environ['DETAIL_INTERACTION_KEY']),
-              ('name-relationships-v1.js', os.environ['NAME_RELATIONSHIPS_KEY']),
-              ('family-tree-v1.js', os.environ['FAMILY_TREE_KEY']),
-          ]
-          pending = []
-          for filename, key in scripts:
-              src = f'{filename}?v={key}'
-              if filename in html:
-                  html, count = re.subn(
-                      rf'{re.escape(filename)}(?:\?v=[^"]*)?',
-                      src,
-                      html,
-                      count=1,
-                  )
+          keys = {
+              'app.min.js': os.environ['APP_KEY'],
+              'presentation-contract-v1.js': os.environ['PRESENTATION_KEY'],
+              'name-relationships-v1.js': os.environ['NAME_RELATIONSHIPS_KEY'],
+              'family-tree-v1.js': os.environ['FAMILY_TREE_KEY'],
+              'detail-interaction-v1.js': os.environ['DETAIL_INTERACTION_KEY'],
+              'detail-share-v2.js': os.environ['DETAIL_SHARE_KEY'],
+              'styles.min.css': os.environ['CSS_KEY'],
+          }
+          for route in ('all/index.html', 'latest/index.html'):
+              path = Path('_site') / route
+              html = path.read_text(encoding='utf-8')
+              for filename, key in keys.items():
+                  html, count = re.subn(rf'{re.escape(filename)}(?:\?v[^"]*)?', f'{filename}?v={key}', html, count=1)
                   if count != 1:
-                      raise SystemExit(f"{filename} cache-bust target mismatch: {count}")
-              else:
-                  pending.append(f'  <script defer src="{src}"></script>')
-
-          if pending:
-              if html.count('</body>') != 1:
-                  raise SystemExit('Expected exactly one closing body tag')
-              html = html.replace('</body>', '\n'.join(pending) + '\n</body>', 1)
-
-          path.write_text(html, encoding="utf-8")
+                      raise SystemExit(f"{route}: {filename} cache key target missing")
+              path.write_text(html, encoding='utf-8')
+          path = Path('_site/index.html')
+          html = path.read_text(encoding='utf-8')
+          html, count = re.subn(r'styles\.min\.css(?:\?v[^"]*)?', f'styles.min.css?v={os.environ["CSS_KEY"]}', html, count=1)
+          if count != 1: raise SystemExit('home CSS cache key target missing')
+          html, count = re.subn(r'home-search\.js(?:\?v[^"]*)?', f'home-search.js?v={os.environ["HOME_KEY"]}', html, count=1)
+          if count != 1: raise SystemExit('home search cache key target missing')
+          path.write_text(html, encoding='utf-8')
           PY
 
           test -f _site/index.html
+          test -f _site/latest/index.html
+          test -f _site/all/index.html
+          test -f _site/home-search.js
           test -f _site/app.min.js
           test -f _site/presentation-contract-v1.js
           test -f _site/name-relationships-v1.js
@@ -179,16 +156,17 @@ jobs:
           grep -q 'Cannabis Strain Wisdom' _site/index.html
           grep -q '新着の品種' _site/index.html
           grep -q 'すべての品種' _site/index.html
-          grep -Fq 'id="detail-dialog"' _site/index.html
+          grep -Fq 'id="detail-dialog"' _site/all/index.html
           grep -Fq 'showModal' _site/app.min.js
           grep -Fq 'data-strain-id' _site/app.min.js
-          grep -Fq "app.min.js?v=${app_key}" _site/index.html
-          grep -Fq "presentation-contract-v1.js?v=${presentation_key}" _site/index.html
-          grep -Fq "name-relationships-v1.js?v=${name_relationships_key}" _site/index.html
-          grep -Fq "family-tree-v1.js?v=${family_tree_key}" _site/index.html
-          grep -Fq "detail-interaction-v1.js?v=${detail_interaction_key}" _site/index.html
-          grep -Fq "detail-share-v2.js?v=${detail_share_key}" _site/index.html
+          grep -Fq "app.min.js?v=${app_key}" _site/all/index.html
+          grep -Fq "presentation-contract-v1.js?v=${presentation_key}" _site/all/index.html
+          grep -Fq "name-relationships-v1.js?v=${name_relationships_key}" _site/all/index.html
+          grep -Fq "family-tree-v1.js?v=${family_tree_key}" _site/all/index.html
+          grep -Fq "detail-interaction-v1.js?v=${detail_interaction_key}" _site/all/index.html
+          grep -Fq "detail-share-v2.js?v=${detail_share_key}" _site/all/index.html
           grep -Fq "styles.min.css?v=${css_key}" _site/index.html
+          grep -Fq "home-search.js?v=${home_key}" _site/index.html
           grep -Fq 'RAINBOW_BELTS_NAME_RELATIONSHIP_RAIL_V1' _site/name-relationships-v1.js
           grep -Fq 'CSW_FAMILY_TREE_VIEW_V1' _site/family-tree-v1.js
           grep -Fq 'CSW_DETAIL_INTERACTION_V1' _site/detail-interaction-v1.js
@@ -197,6 +175,7 @@ jobs:
           node --check .github/scripts/generate-search-surface-v1.mjs
           node --check .github/scripts/validate-search-surface-v1.mjs
           node --check _site/app.min.js
+          node --check _site/home-search.js
           node --check _site/presentation-contract-v1.js
           node --check _site/name-relationships-v1.js
           node --check _site/family-tree-v1.js
@@ -211,7 +190,7 @@ jobs:
 
           while IFS= read -r file; do
             case "$file" in
-              _site/.nojekyll|_site/index.html|_site/app.min.js|_site/presentation-contract-v1.js|_site/name-relationships-v1.js|_site/family-tree-v1.js|_site/detail-interaction-v1.js|_site/detail-share-v2.js|_site/styles.min.css|_site/site-updates.json|_site/runtime/catalog.json|_site/production/publication.json|_site/robots.txt|_site/sitemap.xml|_site/search-surface-manifest.json|_site/cultivars/index.html|_site/cultivars/*/index.html|_site/topics/index.html|_site/topics/aromas/*/index.html|_site/topics/types/*/index.html|_site/topics/breeders/*/index.html|_site/assets/cultivars/*.webp|_site/assets/cultivars/*.svg|_site/assets/ogp/cannabis-strain-wisdom-v3.jpg) ;;
+              _site/.nojekyll|_site/index.html|_site/latest/index.html|_site/all/index.html|_site/home-search.js|_site/app.min.js|_site/presentation-contract-v1.js|_site/name-relationships-v1.js|_site/family-tree-v1.js|_site/detail-interaction-v1.js|_site/detail-share-v2.js|_site/styles.min.css|_site/site-updates.json|_site/runtime/catalog.json|_site/production/publication.json|_site/robots.txt|_site/sitemap.xml|_site/search-surface-manifest.json|_site/cultivars/index.html|_site/cultivars/*/index.html|_site/topics/index.html|_site/topics/aromas/*/index.html|_site/topics/types/*/index.html|_site/topics/breeders/*/index.html|_site/assets/cultivars/*.webp|_site/assets/cultivars/*.svg|_site/assets/ogp/cannabis-strain-wisdom-v3.jpg) ;;
               *) echo "Unexpected Pages artifact: $file" >&2; exit 1 ;;
             esac
           done < <(find _site -type f -print | sort)
@@ -309,13 +288,13 @@ jobs:
             sleep 0.25
           done
           curl -fsS http://127.0.0.1:4173/runtime/catalog.json >/dev/null
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/' timeout --kill-after=10s 180s node .github/scripts/public-current-runtime-authority-v1.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/' timeout --kill-after=10s 180s node .github/scripts/public-frontend-browser-smoke-v2.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/' timeout --kill-after=10s 180s node .github/scripts/public-detail-safety-baseline-v1.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/' timeout --kill-after=10s 180s node .github/scripts/public-detail-interaction-v1.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/' timeout --kill-after=10s 180s node .github/scripts/public-detail-share-v1.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/' timeout --kill-after=10s 180s node .github/scripts/public-detail-all-cultivars-390-v1.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/' CSW_SCREENSHOT_DIR="$RUNNER_TEMP/csw-screenshots" timeout --kill-after=10s 180s node .github/scripts/public-detail-card-uniformity-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/all/' timeout --kill-after=10s 180s node .github/scripts/public-current-runtime-authority-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/all/' timeout --kill-after=10s 180s node .github/scripts/public-frontend-browser-smoke-v2.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/all/' timeout --kill-after=10s 180s node .github/scripts/public-detail-safety-baseline-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/all/' timeout --kill-after=10s 180s node .github/scripts/public-detail-interaction-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/all/' timeout --kill-after=10s 180s node .github/scripts/public-detail-share-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/all/' timeout --kill-after=10s 180s node .github/scripts/public-detail-all-cultivars-390-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='http://127.0.0.1:4173/all/' CSW_SCREENSHOT_DIR="$RUNNER_TEMP/csw-screenshots" timeout --kill-after=10s 180s node .github/scripts/public-detail-card-uniformity-v1.mjs
           echo "PUBLIC FRONTEND BROWSER SMOKE PASS"
 
       - name: Upload 390px grouped-detail QA screenshots
@@ -379,7 +358,7 @@ jobs:
           test -n "$FIRST_CULTIVAR_ID" || { echo 'No cultivar available for search-surface live verification' >&2; exit 1; }
           EXPECTED_SEARCH="$RUNNER_TEMP/csw-expected-search"
           rm -rf "$EXPECTED_SEARCH"
-          mkdir -p "$LIVE_DIR/runtime" "$LIVE_DIR/production" "$LIVE_DIR/cultivars/$FIRST_CULTIVAR_ID" "$LIVE_DIR/topics/aromas/sweet" "$LIVE_DIR/topics/types/hybrid" "$LIVE_DIR/topics/breeders/ace-seeds"
+          mkdir -p "$LIVE_DIR/all" "$LIVE_DIR/latest" "$LIVE_DIR/runtime" "$LIVE_DIR/production" "$LIVE_DIR/cultivars/$FIRST_CULTIVAR_ID" "$LIVE_DIR/topics/aromas/sweet" "$LIVE_DIR/topics/types/hybrid" "$LIVE_DIR/topics/breeders/ace-seeds"
           mkdir -p "$EXPECTED_SEARCH/assets"
           cp -a assets/cultivars "$EXPECTED_SEARCH/assets/"
           node .github/scripts/render-share-images-v1.mjs \
@@ -404,6 +383,8 @@ jobs:
           fetch_live() {
             nonce="$(date +%s%N)"
             curl -fsSL "${BASE_URL}/?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/index.html"
+            curl -fsSL "${BASE_URL}/all/?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/all/index.html"
+            curl -fsSL "${BASE_URL}/latest/?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/latest/index.html"
             curl -fsSL "${BASE_URL}/app.min.js?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/app.min.js"
             curl -fsSL "${BASE_URL}/presentation-contract-v1.js?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/presentation-contract-v1.js"
             curl -fsSL "${BASE_URL}/name-relationships-v1.js?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/name-relationships-v1.js"
@@ -436,6 +417,8 @@ jobs:
             cmp -s production/publication.json "$LIVE_DIR/production/publication.json" &&
             cmp -s "$EXPECTED_SEARCH/robots.txt" "$LIVE_DIR/robots.txt" &&
             cmp -s "$EXPECTED_SEARCH/sitemap.xml" "$LIVE_DIR/sitemap.xml" &&
+            cmp -s "$EXPECTED_SEARCH/all/index.html" "$LIVE_DIR/all/index.html" &&
+            cmp -s "$EXPECTED_SEARCH/latest/index.html" "$LIVE_DIR/latest/index.html" &&
             cmp -s "$EXPECTED_SEARCH/search-surface-manifest.json" "$LIVE_DIR/search-surface-manifest.json" &&
             cmp -s "$EXPECTED_SEARCH/cultivars/$FIRST_CULTIVAR_ID/index.html" "$LIVE_DIR/cultivars/$FIRST_CULTIVAR_ID/index.html" &&
             cmp -s "$EXPECTED_SEARCH/topics/aromas/sweet/index.html" "$LIVE_DIR/topics/aromas/sweet/index.html" &&
@@ -503,13 +486,13 @@ jobs:
           fi
           test -n "$CHROME_BIN" || { echo 'Chrome/Chromium not found on runner' >&2; exit 1; }
           "$CHROME_BIN" --version
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/' timeout --kill-after=10s 180s node .github/scripts/public-current-runtime-authority-v1.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/' timeout --kill-after=10s 180s node .github/scripts/public-frontend-browser-smoke-v2.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/' timeout --kill-after=10s 180s node .github/scripts/public-detail-safety-baseline-v1.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/' timeout --kill-after=10s 180s node .github/scripts/public-detail-interaction-v1.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/' timeout --kill-after=10s 180s node .github/scripts/public-detail-share-v1.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/' timeout --kill-after=10s 180s node .github/scripts/public-detail-all-cultivars-390-v1.mjs
-          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/' CSW_SCREENSHOT_DIR="$RUNNER_TEMP/csw-live-screenshots" timeout --kill-after=10s 180s node .github/scripts/public-detail-card-uniformity-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/all/' timeout --kill-after=10s 180s node .github/scripts/public-current-runtime-authority-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/all/' timeout --kill-after=10s 180s node .github/scripts/public-frontend-browser-smoke-v2.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/all/' timeout --kill-after=10s 180s node .github/scripts/public-detail-safety-baseline-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/all/' timeout --kill-after=10s 180s node .github/scripts/public-detail-interaction-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/all/' timeout --kill-after=10s 180s node .github/scripts/public-detail-share-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/all/' timeout --kill-after=10s 180s node .github/scripts/public-detail-all-cultivars-390-v1.mjs
+          CHROME_BIN="$CHROME_BIN" CSW_BASE_URL='https://cannabis-strain-wisdom.github.io/strain-atlas/all/' CSW_SCREENSHOT_DIR="$RUNNER_TEMP/csw-live-screenshots" timeout --kill-after=10s 180s node .github/scripts/public-detail-card-uniformity-v1.mjs
           echo "PUBLIC LIVE BROWSER SMOKE PASS"
 
       - name: Upload live 390px grouped-detail QA screenshots

@@ -132,6 +132,17 @@ async function main() {
     return result.result.value;
   }
 
+  await cdp.send('Page.navigate', { url: navigationUrl(new URL('../', baseUrl).href) });
+  await waitFor(() => evalv(`document.readyState==='complete' && /品種収録｜最新：/.test(document.getElementById('home-catalog-summary')?.textContent||'')`), 'home summary');
+  const homeLinks = await evalv(`Array.from(document.querySelectorAll('.home-quick-links a')).map(a=>a.getAttribute('href'))`);
+  if (JSON.stringify(homeLinks) !== JSON.stringify(['latest/', 'topics/', 'all/?family-tree=1', 'all/'])) throw new Error('Home links mismatch');
+  if (await evalv(`!!document.getElementById('latest-disclosure') || !!document.getElementById('all-disclosure')`)) throw new Error('Duplicate home sections');
+  await evalv(`(()=>{const e=document.getElementById('search');e.value='Bubble Gum';e.dispatchEvent(new Event('input',{bubbles:true}));return true})()`);
+  await waitFor(() => evalv(`!document.getElementById('home-search-results').hidden && document.querySelectorAll('#home-search-grid a').length>0`), 'in-place home search');
+  await cdp.send('Page.navigate', { url: navigationUrl(new URL('../latest/', baseUrl).href) });
+  await waitFor(() => evalv(`document.readyState==='complete' && document.querySelectorAll('#latest-grid [data-strain-id]').length>=1`), 'latest dedicated page');
+  await cdp.send('Page.navigate', { url: navigationUrl(baseUrl) });
+
   await waitFor(() => evalv(`document.readyState==='complete'`), 'document complete');
   await waitFor(() => evalv(`document.querySelectorAll('#latest-grid [data-strain-id]').length>=1 && document.querySelectorAll('#cultivar-grid [data-strain-id]').length>=1`), 'cultivar cards');
   const initial = await evalv(`({latest:document.querySelectorAll('#latest-grid [data-strain-id]').length,all:document.querySelectorAll('#cultivar-grid [data-strain-id]').length})`);
@@ -277,7 +288,7 @@ if (shamanMorphology.text.includes('tall open sativa structure') || shamanMorpho
 if (shamanMorphology.state?.status !== 'PASS' || shamanMorphology.state?.cultivarId !== 'shaman') throw new Error(`Shaman Morphology presentation state invalid: ${JSON.stringify(shamanMorphology.state)}`);
 if (shamanMorphology.horizontalOverflow) throw new Error('Shaman Morphology detail has horizontal overflow');
 
-  const flavorCatalog = await getJson(`${baseUrl}runtime/catalog.json`);
+  const flavorCatalog = await getJson(new URL("../runtime/catalog.json", baseUrl).href);
   const flavorTarget = (flavorCatalog.cultivars || []).find(cultivar =>
     ['confirmed','disputed'].includes(cultivar?.flavors?.status) &&
     Array.isArray(cultivar?.flavors?.items) && cultivar.flavors.items.length

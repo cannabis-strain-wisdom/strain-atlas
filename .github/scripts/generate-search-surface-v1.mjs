@@ -334,19 +334,33 @@ const listItems = cultivars.map(({ id, name }) =>
   `<li><a href="./${escapeHtml(id)}/">${escapeHtml(name)}</a></li>`
 ).join('\n      ');
 
-// The home catalog also exposes ordinary HTML links for crawlers and readers without JS.
-// Only the staged Pages artifact is changed; the interactive overlay remains untouched.
-const homePath = path.join(outDir, 'index.html');
-if (fs.existsSync(homePath)) {
-  let home = fs.readFileSync(homePath, 'utf8');
+// The interactive catalog retains the existing frontend shell on its own route.
+// Pages are generated from the current PUBLIC runtime on every deployment.
+const catalogShellPath = path.resolve('catalog-shell.html');
+if (!fs.existsSync(catalogShellPath)) throw new Error('catalog shell missing');
+const shell = fs.readFileSync(catalogShellPath, 'utf8');
+function routeShell(route, title, hiddenSection) {
+  let html = shell.replace('<head>', '<head>\n  <base href="../">')
+    .replace(/<link rel="canonical" href="[^"]+">/, `<link rel="canonical" href="${escapeHtml(siteRoot + route)}/">`)
+    .replace(/<meta property="og:url" content="[^"]+">/, `<meta property="og:url" content="${escapeHtml(siteRoot + route)}/">`)
+    .replace(/<title>[^<]+<\/title>/, `<title>${escapeHtml(title)} | Cannabis Strain Wisdom</title>`)
+    .replace('</head>', `<style>.home-content > ${hiddenSection}{display:none!important}</style>\n</head>`)
+    .replace('</body>', '<script defer src="name-relationships-v1.js?v=1"></script><script defer src="family-tree-v1.js?v=1"></script><script defer src="detail-interaction-v1.js?v=1"></script><script defer src="detail-share-v2.js?v=1"></script>\n</body>');
+  html = html.replace('id="latest-disclosure"', 'id="latest-disclosure" open')
+    .replace('id="all-disclosure" data-content-panel', 'id="all-disclosure" open data-content-panel');
+  const directory = path.join(outDir, route);
+  fs.mkdirSync(directory, { recursive: true });
+  fs.writeFileSync(path.join(directory, 'index.html'), html);
+  return html;
+}
+let catalogPage = routeShell('all', 'すべての品種', '.latest-section, .evidence-reading-guide, .about-disclosure:not(.topic-disclosure), .support-section');
+routeShell('latest', '新着の品種', '.all-cultivars-section, .evidence-reading-guide, .about-disclosure:not(.topic-disclosure), .support-section');
+{
   const anchor = '<section class="cultivar-grid" id="cultivar-grid" aria-live="polite"></section>';
-  if (home.split(anchor).length !== 2) throw new Error('home catalog anchor missing or duplicated');
+  if (catalogPage.split(anchor).length !== 2) throw new Error('catalog anchor missing or duplicated');
   const homeLinks = cultivars.map(({ id, name }) => `<li><a href="cultivars/${escapeHtml(id)}/">${escapeHtml(name)}</a></li>`).join('');
-  home = home.replace(anchor, `${anchor}\n          <nav aria-label="品種ごとの静的ページ"><details><summary>品種ページ一覧</summary><ul>${homeLinks}</ul></details></nav>`);
-  const topicAnchor = '      </details>\n\n      <!-- CSW_EVIDENCE_READING_GUIDE_V1_HOME_START -->';
-  if (home.split(topicAnchor).length !== 2) throw new Error('home topic anchor missing or duplicated');
-  home = home.replace(topicAnchor, `      </details>\n\n      <details class="home-section trust-about about-disclosure topic-disclosure" id="topic-disclosure" aria-labelledby="topic-title">\n        <summary class="about-summary"><span class="about-summary-copy"><span class="section-kicker">TOPICS</span><strong id="topic-title">テーマ別まとめ｜香り・タイプ・ブリーダーから探す</strong></span><span class="about-summary-icon" aria-hidden="true">⌄</span></summary>\n        <div class="about-disclosure-body"><p><a href="topics/">香り・タイプ・ブリーダー別の品種一覧</a></p></div>\n      </details>\n\n      <!-- CSW_EVIDENCE_READING_GUIDE_V1_HOME_START -->`);
-  fs.writeFileSync(homePath, home);
+  catalogPage = catalogPage.replace(anchor, `${anchor}\n          <nav aria-label="品種ごとの静的ページ"><details><summary>品種ページ一覧</summary><ul>${homeLinks}</ul></details></nav>`);
+  fs.writeFileSync(path.join(outDir, 'all/index.html'), catalogPage);
 }
 
 fs.writeFileSync(path.join(cultivarRoot, 'index.html'), `<!doctype html>
@@ -374,6 +388,8 @@ fs.writeFileSync(path.join(cultivarRoot, 'index.html'), `<!doctype html>
 
 const sitemapUrls = [
   siteRoot,
+  `${siteRoot}latest/`,
+  `${siteRoot}all/`,
   `${siteRoot}cultivars/`,
   ...cultivars.map(({ id }) => `${siteRoot}cultivars/${encodeURIComponent(id)}/`),
   ...topicPaths.map(urlPath => `${siteRoot}${urlPath}`)
@@ -396,6 +412,8 @@ const manifest = {
   topicCount: topicPaths.length,
   sourceCatalog: path.basename(catalogPath),
   outputPaths: {
+    latest: 'latest/index.html',
+    all: 'all/index.html',
     cultivarIndex: 'cultivars/index.html',
     topicIndex: 'topics/index.html',
     topicPaths,

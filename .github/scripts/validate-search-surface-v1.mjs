@@ -77,25 +77,18 @@ for (const urlPath of topicPaths) {
 }
 const homePath = path.join(outDir, 'index.html');
 const home = fs.existsSync(homePath) ? fs.readFileSync(homePath, 'utf8') : '';
-const topicSection = '<details class="home-section trust-about about-disclosure topic-disclosure" id="topic-disclosure" aria-labelledby="topic-title">';
-const topicStart = home.indexOf(topicSection);
-const catalogStart = home.indexOf('<details class="content-panel home-section all-cultivars-section all-disclosure" id="all-disclosure"');
-const aboutStart = home.indexOf('<details class="home-section trust-about about-disclosure" id="about"');
-const keywordStart = home.indexOf('<details class="keyword-search-disclosure" id="keyword-search-disclosure" open>');
-const heroStart = home.indexOf('<section class="home-hero"');
-const legalStart = home.indexOf('<details class="legal-alert footer-legal-alert" id="legal-alert" hidden>');
-const quickLinksStart = home.indexOf('<nav class="home-quick-links"');
-const footerStart = home.indexOf('<footer class="catalog-meta" id="catalog-meta"');
-const guideStart = home.indexOf('<details class="home-section evidence-reading-guide" id="evidence-reading-guide"');
-const alphabetStart = home.indexOf('id="alphabet-browse"');
-const filterStart = home.indexOf('id="filter-disclosure"');
-if (home && !(heroStart >= 0 && heroStart < quickLinksStart && quickLinksStart < keywordStart && keywordStart < catalogStart && catalogStart < topicStart && topicStart < guideStart && guideStart < aboutStart && aboutStart < footerStart && footerStart < legalStart)) problems.push('HOME_SEARCH_AND_GUIDE_ORDER_INVALID');
-if (home && !(catalogStart < alphabetStart && alphabetStart < filterStart && filterStart < topicStart)) problems.push('HOME_CATALOG_CONTROLS_POSITION_INVALID');
-if (home && (topicStart < 0 || catalogStart < 0 || aboutStart < 0 || !(catalogStart < topicStart && topicStart < aboutStart))) problems.push('HOME_TOPIC_SECTION_POSITION_INVALID');
-if (home && !home.includes('      </details>\n\n      ' + topicSection)) problems.push('HOME_TOPIC_NOT_SIBLING');
-if (home && !home.slice(topicStart, aboutStart).includes('<strong id="topic-title">テーマ別まとめ｜香り・タイプ・ブリーダーから探す</strong>')) problems.push('HOME_TOPIC_SUMMARY_MISSING');
-if (home && !home.slice(topicStart, aboutStart).includes('<a href="topics/">香り・タイプ・ブリーダー別の品種一覧</a>')) problems.push('HOME_TOPIC_LINK_MISSING');
-if (home && /<details[^>]*id="topic-disclosure"[^>]*\bopen(?:\s|=|>)/.test(home)) problems.push('HOME_TOPIC_OPEN_BY_DEFAULT');
+const allPath = path.join(outDir, 'all/index.html');
+const latestPath = path.join(outDir, 'latest/index.html');
+const all = fs.existsSync(allPath) ? fs.readFileSync(allPath, 'utf8') : '';
+const latest = fs.existsSync(latestPath) ? fs.readFileSync(latestPath, 'utf8') : '';
+if (!all.includes('id="alphabet-browse"') || !all.includes('id="filter-disclosure"') || !all.includes('data-family-tree-home-entry="v1"') || !all.includes('id="cultivar-grid"')) problems.push('ALL_CONTROLS_MISSING');
+if (!latest.includes('id="latest-grid"') || !latest.includes('id="latest-date-list"')) problems.push('LATEST_CONTENT_MISSING');
+if (home.includes('id="latest-disclosure"') || home.includes('id="all-disclosure"') || home.includes('id="cultivar-grid"')) problems.push('HOME_DUPLICATE_SECTIONS');
+if (!home.includes('id="home-search-results"') || !home.includes('id="home-catalog-summary"')) problems.push('HOME_SEARCH_AND_SUMMARY_MISSING');
+for (const destination of ['latest/', 'topics/', 'all/?family-tree=1', 'all/']) {
+  if (!home.includes(`href="${destination}"`)) problems.push(`HOME_LINK_MISSING:${destination}`);
+}
+if (!home.includes('id="evidence-reading-guide"') || !home.includes('id="about"') || !home.includes('data-support-ofuse')) problems.push('HOME_EXPLANATIONS_MISSING');
 
 const expectedRobotsMeta = indexing === 'open'
   ? '<meta name="robots" content="index,follow,max-image-preview:large">'
@@ -151,7 +144,7 @@ for (const id of ids) {
   }
   if (!html.includes(`?strain=${id}`)) problems.push(`INTERACTIVE_LINK_MISSING:${id}`);
   if (!cultivarIndex.includes(`href="./${id}/"`)) problems.push(`INDEX_LINK_MISSING:${id}`);
-  if (home && !home.includes(`href="cultivars/${id}/"`)) problems.push(`HOME_LINK_MISSING:${id}`);
+  if (all && !all.includes(`href="cultivars/${id}/"`)) problems.push(`CATALOG_LINK_MISSING:${id}`);
   for (const key of forbidden) if (html.includes(key)) problems.push(`PRIVATE_FIELD_LEAK:${id}:${key}`);
 }
 
@@ -160,7 +153,7 @@ if (!fs.existsSync(sitemapPath)) problems.push('SITEMAP_MISSING');
 else {
   const sitemap = fs.readFileSync(sitemapPath, 'utf8');
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-  const expected = new Set([siteRoot, `${siteRoot}cultivars/`, ...ids.map(id => `${siteRoot}cultivars/${id}/`), ...topicPaths.map(urlPath => `${siteRoot}${urlPath}`)]);
+  const expected = new Set([siteRoot, `${siteRoot}latest/`, `${siteRoot}all/`, `${siteRoot}cultivars/`, ...ids.map(id => `${siteRoot}cultivars/${id}/`), ...topicPaths.map(urlPath => `${siteRoot}${urlPath}`)]);
   if (locs.length !== expected.size) problems.push(`SITEMAP_COUNT_MISMATCH:${locs.length}->${expected.size}`);
   for (const url of expected) if (!locs.includes(url)) problems.push(`SITEMAP_URL_MISSING:${url}`);
 }
@@ -190,7 +183,7 @@ console.log(JSON.stringify({
   contract: 'PUBLIC_SEARCH_SURFACE_V1',
   indexing,
   cultivarCount: ids.length,
-  sitemapUrlCount: ids.length + 2 + topicPaths.length,
+  sitemapUrlCount: ids.length + 4 + topicPaths.length,
   topicCount: topicPaths.length,
   privateFieldLeakCount: 0
 }));
