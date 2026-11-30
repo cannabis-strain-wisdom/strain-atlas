@@ -114,6 +114,7 @@ for (const id of ids) {
 
   if (!html.includes(expectedRobotsMeta)) problems.push(`ROBOTS_META_MISMATCH:${id}`);
   if (!html.includes(`<link rel="canonical" href="${canonical}">`)) problems.push(`CANONICAL_MISMATCH:${id}`);
+  if (!html.includes(`href="${siteRoot}all/?strain=${id}"`)) problems.push(`INTERACTIVE_DETAIL_LINK_MISMATCH:${id}`);
   if (!html.includes(`<title>${name.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')} | Cannabis Strain Wisdom</title>`)) problems.push(`TITLE_MISMATCH:${id}`);
   if (!/<h1>[^<]+<\/h1>/.test(html)) problems.push(`H1_MISSING:${id}`);
   if (!html.includes('<meta name="description" content="') || !html.includes(`${name.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}：`)) problems.push(`DESCRIPTION_MISSING:${id}`);
