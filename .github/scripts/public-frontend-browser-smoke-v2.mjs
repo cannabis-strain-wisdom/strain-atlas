@@ -139,12 +139,26 @@ async function main() {
   if (await evalv(`!!document.getElementById('latest-disclosure') || !!document.getElementById('all-disclosure')`)) throw new Error('Duplicate home sections');
   await evalv(`(()=>{const e=document.getElementById('search');e.value='Bubble Gum';e.dispatchEvent(new Event('input',{bubbles:true}));return true})()`);
   await waitFor(() => evalv(`!document.getElementById('home-search-results').hidden && document.querySelectorAll('#home-search-grid a').length>0`), 'in-place home search');
+  if (!await evalv(`document.querySelector('#home-search-grid a[href$="cultivars/bubble-gum/"]')?.click(), true`)) throw new Error('Home result missing');
+  await waitFor(() => evalv(`location.pathname.endsWith('/cultivars/bubble-gum/') && document.querySelector('h1')?.textContent.trim()==='Bubble Gum'`), 'home result opens static detail');
+  await cdp.send('Page.navigate', { url: navigationUrl(new URL('../?strain=bubble-gum', baseUrl).href) });
+  await waitFor(() => evalv(`location.pathname.endsWith('/cultivars/bubble-gum/') && document.querySelector('h1')?.textContent.trim()==='Bubble Gum'`), 'old home detail link redirects');
   await cdp.send('Page.navigate', { url: navigationUrl(new URL('../latest/', baseUrl).href) });
   await waitFor(() => evalv(`document.readyState==='complete' && document.querySelectorAll('#latest-grid [data-strain-id]').length>=1`), 'latest dedicated page');
+  await evalv(`document.querySelector('#latest-grid [data-strain-id]').click(), true`);
+  await waitFor(() => evalv(`document.querySelector('#detail-dialog[open] #detail-shell h2')?.textContent.trim().length>0`), 'latest card opens detail');
+  await cdp.send('Page.navigate', { url: navigationUrl(new URL('../topics/aromas/sweet/', baseUrl).href) });
+  await waitFor(() => evalv(`document.querySelector('a[href$="cultivars/bubble-gum/"]')?.textContent.trim()==='Bubble Gum'`), 'topic cultivar link');
+  await evalv(`document.querySelector('a[href$="cultivars/bubble-gum/"]').click(), true`);
+  await waitFor(() => evalv(`location.pathname.endsWith('/cultivars/bubble-gum/') && document.querySelector('h1')?.textContent.trim()==='Bubble Gum'`), 'topic opens static detail');
   await cdp.send('Page.navigate', { url: navigationUrl(baseUrl) });
 
   await waitFor(() => evalv(`document.readyState==='complete'`), 'document complete');
   await waitFor(() => evalv(`document.querySelectorAll('#latest-grid [data-strain-id]').length>=1 && document.querySelectorAll('#cultivar-grid [data-strain-id]').length>=1`), 'cultivar cards');
+  await evalv(`document.querySelector('#cultivar-grid [data-strain-id]').click(), true`);
+  await waitFor(() => evalv(`document.querySelector('#detail-dialog[open] #detail-shell h2')?.textContent.trim().length>0`), 'all card opens detail');
+  await evalv(`document.querySelector('#detail-dialog .close-detail').click(), true`);
+  await waitFor(() => evalv(`!document.querySelector('#detail-dialog[open]')`), 'all detail closes');
   const initial = await evalv(`({latest:document.querySelectorAll('#latest-grid [data-strain-id]').length,all:document.querySelectorAll('#cultivar-grid [data-strain-id]').length})`);
 
   await waitFor(() => evalv(`!!document.querySelector('[data-family-tree-home-entry="v1"]')`), 'home family tree entry');
