@@ -1,5 +1,12 @@
 (() => {
   'use strict';
+  // Old detail links targeted the catalog dialog on the home route.
+  // Keep those bookmarked links useful after moving the catalog to /all/.
+  const legacyStrain = new URLSearchParams(location.search).get('strain');
+  if (legacyStrain && /^[a-z0-9-]+$/.test(legacyStrain)) {
+    location.replace(new URL(`cultivars/${legacyStrain}/`, location.href));
+    return;
+  }
   const search = document.getElementById('search');
   const summary = document.getElementById('home-catalog-summary');
   const results = document.getElementById('home-search-results');

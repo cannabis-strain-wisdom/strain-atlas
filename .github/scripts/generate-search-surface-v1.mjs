@@ -185,7 +185,7 @@ function pageFor(cultivar) {
 
   const jp = cleanText(cultivar?.jp);
   const canonical = `${siteRoot}cultivars/${encodeURIComponent(id)}/`;
-  const interactive = `${siteRoot}?strain=${encodeURIComponent(id)}`;
+  const interactive = `${siteRoot}all/?strain=${encodeURIComponent(id)}`;
   const prose = publicProse(cultivar);
   const description = `${name}：${(prose[0]?.[1] || `${name}の公開情報と出典を掲載しています。`).slice(0, 145)}`;
   const robots = indexing === 'open' ? 'index,follow,max-image-preview:large' : 'noindex,nofollow,noarchive';
