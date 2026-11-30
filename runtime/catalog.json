@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 165,
-    "sources": 310,
+    "cultivars": 166,
+    "sources": 311,
     "entities": 48
   },
   "explore": {
@@ -171,6 +171,7 @@
       "panama-haze",
       "purple-haze-x-malawi",
       "sour-stomper",
+      "strawberry-cough",
       "super-malawi-haze",
       "t-1000-s1",
       "think-fast",
@@ -42035,6 +42036,235 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "strawberry-cough",
+      "status": "review",
+      "name": "Strawberry Cough",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-strawberry-cough-20261126"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Dutch Passionは北米と欧州の系統が関わる品種として紹介しています。具体的な親株の組み合わせは示していません。"
+        }
+      },
+      "relations": [
+        {
+          "entityId": "dutch-passion",
+          "roles": [
+            "breeder",
+            "seedCompany"
+          ],
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "dutch-passion-strawberry-cough-20261126"
+          ]
+        }
+      ],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "dutch-passion-strawberry-cough-20261126"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "ストロベリー",
+          "キャンディ",
+          "ペッパリー",
+          "スパイシー"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "ストロベリー",
+            "キャンディ",
+            "ペッパリー",
+            "スパイシー"
+          ],
+          "details": [
+            {
+              "rawMatch": "strawberry",
+              "reviewLabelJa": "ストロベリー",
+              "plainMeaningJa": "いちごのような甘い果実香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "いちご"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "candy",
+              "reviewLabelJa": "キャンディ",
+              "plainMeaningJa": "キャンディのような甘い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "甘い香り"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "peppery",
+              "reviewLabelJa": "ペッパリー",
+              "plainMeaningJa": "胡椒を思わせるスパイス香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "胡椒",
+                "スパイス"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "spicy",
+              "reviewLabelJa": "スパイシー",
+              "plainMeaningJa": "香辛料のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "香辛料"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "公式は生のイチゴを思わせる香りを中心に、甘い菓子のような印象や、表現型によってスパイスを感じる場合があると説明しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "dutch-passion-strawberry-cough-20261126"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 15,
+              "maxValue": 20,
+              "unit": "%",
+              "valueText": "15〜20%",
+              "confidence": "B",
+              "sourceRefs": [
+                "dutch-passion-strawberry-cough-20261126"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "origin": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-strawberry-cough-20261126"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Dutch Passionが展開するStrawberry Coughの種子系統です。北米と欧州の系統が関わると説明しています。"
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-strawberry-cough-20261126"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Dutch Passionは導入から長い年月が経った現在も扱う品種として紹介しています。具体的な成立年は示していません。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-strawberry-cough-20261126"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "公式はトリコームに覆われた花と赤みを帯びた雌しべを説明し、一部の表現型では花や葉に紫やピンクの色合いが見られるとしています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Dutch Passionは北米と欧州の系統が関わる品種として紹介しています。具体的な親株の組み合わせは示していません。",
+          "origin": "Dutch Passionが展開するStrawberry Coughの種子系統です。北米と欧州の系統が関わると説明しています。",
+          "history": "Dutch Passionは導入から長い年月が経った現在も扱う品種として紹介しています。具体的な成立年は示していません。",
+          "aromaNote": "公式は生のイチゴを思わせる香りを中心に、甘い菓子のような印象や、表現型によってスパイスを感じる場合があると説明しています。",
+          "morphologyNote": "公式はトリコームに覆われた花と赤みを帯びた雌しべを説明し、一部の表現型では花や葉に紫やピンクの色合いが見られるとしています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/strawberry-cough/primary.webp",
+          "alt": "Strawberry Coughの公式形態記述に基づくAI生成植物参考画像",
+          "rights": "Original AI-generated project reference; no source photograph copied.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-11-26",
+      "updatedAt": "2026-11-26",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -47867,6 +48097,28 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-11-25"
+    },
+    "dutch-passion-strawberry-cough-20261126": {
+      "schemaVersion": 1,
+      "id": "dutch-passion-strawberry-cough-20261126",
+      "publisher": "Dutch Passion",
+      "title": "Strawberry Cough® feminised seeds",
+      "url": "https://dutch-passion.com/en/cannabis-seeds/strawberry-cough",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "breeder",
+        "classification",
+        "cannabinoids",
+        "aroma",
+        "flavor",
+        "history",
+        "morphology",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-26"
     }
   },
   "entities": {
