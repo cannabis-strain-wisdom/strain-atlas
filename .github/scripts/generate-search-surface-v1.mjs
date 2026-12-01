@@ -345,16 +345,15 @@ function routeShell(route, title, hiddenSection) {
     .replace(/<meta property="og:url" content="[^"]+">/, `<meta property="og:url" content="${escapeHtml(siteRoot + route)}/">`)
     .replace(/<title>[^<]+<\/title>/, `<title>${escapeHtml(title)} | Cannabis Strain Wisdom</title>`)
     .replace('</head>', `<style>.home-content > ${hiddenSection}{display:none!important}</style>\n</head>`)
-    .replace('</body>', '<script defer src="name-relationships-v1.js?v=1"></script><script defer src="family-tree-v1.js?v=1"></script><script defer src="detail-interaction-v1.js?v=1"></script><script defer src="detail-share-v2.js?v=1"></script>\n</body>');
-  html = html.replace('id="latest-disclosure"', 'id="latest-disclosure" open')
+    .replace('</body>', '<script defer src="name-relationships-v1.js?v=1"></script><script defer src="family-tree-v1.js?v=1"></script><script defer src="detail-interaction-v1.js?v=1"></script><script defer src="detail-share-v2.js?v=1"></script>\n</body>')
     .replace('id="all-disclosure" data-content-panel', 'id="all-disclosure" open data-content-panel');
   const directory = path.join(outDir, route);
   fs.mkdirSync(directory, { recursive: true });
   fs.writeFileSync(path.join(directory, 'index.html'), html);
   return html;
 }
-let catalogPage = routeShell('all', 'すべての品種', '.latest-section, .evidence-reading-guide, .about-disclosure:not(.topic-disclosure), .support-section');
-routeShell('latest', '新着の品種', '.all-cultivars-section, .evidence-reading-guide, .about-disclosure:not(.topic-disclosure), .support-section');
+let catalogPage = routeShell('all', 'すべての品種', '.latest-section');
+routeShell('latest', '新着の品種', '.all-cultivars-section');
 {
   const anchor = '<section class="cultivar-grid" id="cultivar-grid" aria-live="polite"></section>';
   if (catalogPage.split(anchor).length !== 2) throw new Error('catalog anchor missing or duplicated');
