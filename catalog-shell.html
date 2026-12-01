@@ -164,7 +164,6 @@
   <!-- CSW_EVIDENCE_READING_GUIDE_V1_END -->
 
   <style id="csw-latest-date-archive-v1-styles">
-    .latest-disclosure>.latest-summary{grid-template-columns:minmax(0,1fr) auto;border-radius:17px 17px 0 0;border-bottom-color:rgba(217,182,93,.08);cursor:default}
     .latest-date-archive{margin:15px 3px 2px;padding-top:14px;border-top:1px solid rgba(217,182,93,.13)}
     .latest-date-archive-head{display:grid;gap:3px}
     .latest-date-archive-head>.section-kicker{color:#d8bd62;font-size:9px;font-weight:900;letter-spacing:.13em;line-height:1.2}
@@ -238,11 +237,12 @@
     <div class="home-content" id="home-content">
 
 
-      <section class="home-section latest-section latest-disclosure" id="latest-disclosure" aria-labelledby="latest-title">
-        <header class="latest-summary">
+      <details class="home-section latest-section latest-disclosure" id="latest-disclosure" open aria-labelledby="latest-title">
+        <summary class="latest-summary">
           <span class="latest-summary-copy"><span class="section-kicker">RECENTLY PUBLISHED</span><strong id="latest-title">新着の品種</strong><small>最近アーカイブに追加された品種</small></span>
           <span class="section-count" id="latest-count">6件</span>
-        </header>
+          <span class="latest-summary-icon" aria-hidden="true">⌄</span>
+        </summary>
         <div class="latest-body">
           <section class="latest-date-archive" id="latest-date-archive" aria-labelledby="latest-date-archive-title">
             <div class="latest-date-archive-head">
@@ -262,7 +262,10 @@
           <div class="latest-state" id="latest-state">新着情報を確認しています</div>
           <section class="cultivar-grid latest-grid" id="latest-grid" aria-live="polite"></section>
         </div>
-      </section>
+      </details>
+      <script>
+        document.getElementById('latest-disclosure').open = true;
+      </script>
       <details class="content-panel home-section all-cultivars-section all-disclosure" id="all-disclosure" data-content-panel="cultivars" aria-labelledby="all-cultivars-title">
         <summary class="all-summary">
           <span class="all-summary-copy"><span class="section-kicker">CATALOG</span><strong id="all-cultivars-title">すべての品種</strong><small class="catalog-total" id="catalog-total">収録数を読み込み中</small></span>
