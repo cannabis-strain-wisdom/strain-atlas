@@ -68,7 +68,7 @@ jobs:
           from pathlib import Path
           old = '<meta name="robots" content="noindex,nofollow,noarchive">'
           new = '<meta name="robots" content="index,follow,max-image-preview:large">'
-          for name in ('index.html', 'latest/index.html', 'all/index.html'):
+          for name in ('index.html', 'latest/index.html', 'all/index.html', 'family-tree/index.html'):
               path = Path('_site') / name
               html = path.read_text(encoding='utf-8')
               if html.count(old) != 1:
@@ -112,7 +112,7 @@ jobs:
               'detail-share-v2.js': os.environ['DETAIL_SHARE_KEY'],
               'styles.min.css': os.environ['CSS_KEY'],
           }
-          for route in ('all/index.html', 'latest/index.html'):
+          for route in ('all/index.html', 'latest/index.html', 'family-tree/index.html'):
               path = Path('_site') / route
               html = path.read_text(encoding='utf-8')
               for filename, key in keys.items():
@@ -132,6 +132,7 @@ jobs:
           test -f _site/index.html
           test -f _site/latest/index.html
           test -f _site/all/index.html
+          test -f _site/family-tree/index.html
           test -f _site/home-search.js
           test -f _site/app.min.js
           test -f _site/presentation-contract-v1.js
@@ -149,6 +150,7 @@ jobs:
           test -f _site/cultivars/index.html
           test -f _site/topics/index.html
           grep -Fq '<meta name="robots" content="index,follow,max-image-preview:large">' _site/index.html
+          grep -Fq '<meta name="robots" content="index,follow,max-image-preview:large">' _site/family-tree/index.html
           ! grep -Fq '<meta name="robots" content="noindex,nofollow,noarchive">' _site/index.html
           grep -Fxq 'User-agent: *' _site/robots.txt
           grep -Fxq 'Allow: /' _site/robots.txt
@@ -163,6 +165,7 @@ jobs:
           grep -Fq "presentation-contract-v1.js?v=${presentation_key}" _site/all/index.html
           grep -Fq "name-relationships-v1.js?v=${name_relationships_key}" _site/all/index.html
           grep -Fq "family-tree-v1.js?v=${family_tree_key}" _site/all/index.html
+          grep -Fq "family-tree-v1.js?v=${family_tree_key}" _site/family-tree/index.html
           grep -Fq "detail-interaction-v1.js?v=${detail_interaction_key}" _site/all/index.html
           grep -Fq "detail-share-v2.js?v=${detail_share_key}" _site/all/index.html
           grep -Fq "styles.min.css?v=${css_key}" _site/index.html
@@ -190,7 +193,7 @@ jobs:
 
           while IFS= read -r file; do
             case "$file" in
-              _site/.nojekyll|_site/index.html|_site/latest/index.html|_site/all/index.html|_site/home-search.js|_site/app.min.js|_site/presentation-contract-v1.js|_site/name-relationships-v1.js|_site/family-tree-v1.js|_site/detail-interaction-v1.js|_site/detail-share-v2.js|_site/styles.min.css|_site/site-updates.json|_site/runtime/catalog.json|_site/production/publication.json|_site/robots.txt|_site/sitemap.xml|_site/search-surface-manifest.json|_site/cultivars/index.html|_site/cultivars/*/index.html|_site/topics/index.html|_site/topics/aromas/*/index.html|_site/topics/types/*/index.html|_site/topics/breeders/*/index.html|_site/assets/cultivars/*.webp|_site/assets/cultivars/*.svg|_site/assets/ogp/cannabis-strain-wisdom-v3.jpg) ;;
+              _site/.nojekyll|_site/index.html|_site/latest/index.html|_site/all/index.html|_site/family-tree/index.html|_site/home-search.js|_site/app.min.js|_site/presentation-contract-v1.js|_site/name-relationships-v1.js|_site/family-tree-v1.js|_site/detail-interaction-v1.js|_site/detail-share-v2.js|_site/styles.min.css|_site/site-updates.json|_site/runtime/catalog.json|_site/production/publication.json|_site/robots.txt|_site/sitemap.xml|_site/search-surface-manifest.json|_site/cultivars/index.html|_site/cultivars/*/index.html|_site/topics/index.html|_site/topics/aromas/*/index.html|_site/topics/types/*/index.html|_site/topics/breeders/*/index.html|_site/assets/cultivars/*.webp|_site/assets/cultivars/*.svg|_site/assets/ogp/cannabis-strain-wisdom-v3.jpg) ;;
               *) echo "Unexpected Pages artifact: $file" >&2; exit 1 ;;
             esac
           done < <(find _site -type f -print | sort)
@@ -358,7 +361,7 @@ jobs:
           test -n "$FIRST_CULTIVAR_ID" || { echo 'No cultivar available for search-surface live verification' >&2; exit 1; }
           EXPECTED_SEARCH="$RUNNER_TEMP/csw-expected-search"
           rm -rf "$EXPECTED_SEARCH"
-          mkdir -p "$LIVE_DIR/all" "$LIVE_DIR/latest" "$LIVE_DIR/runtime" "$LIVE_DIR/production" "$LIVE_DIR/cultivars/$FIRST_CULTIVAR_ID" "$LIVE_DIR/topics/aromas/sweet" "$LIVE_DIR/topics/types/hybrid" "$LIVE_DIR/topics/breeders/ace-seeds"
+          mkdir -p "$LIVE_DIR/all" "$LIVE_DIR/latest" "$LIVE_DIR/family-tree" "$LIVE_DIR/runtime" "$LIVE_DIR/production" "$LIVE_DIR/cultivars/$FIRST_CULTIVAR_ID" "$LIVE_DIR/topics/aromas/sweet" "$LIVE_DIR/topics/types/hybrid" "$LIVE_DIR/topics/breeders/ace-seeds"
           mkdir -p "$EXPECTED_SEARCH/assets"
           cp index.html "$EXPECTED_SEARCH/index.html"
           cp -a assets/cultivars "$EXPECTED_SEARCH/assets/"
@@ -385,6 +388,7 @@ jobs:
             nonce="$(date +%s%N)"
             curl -fsSL "${BASE_URL}/?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/index.html"
             curl -fsSL "${BASE_URL}/all/?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/all/index.html"
+            curl -fsSL "${BASE_URL}/family-tree/?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/family-tree/index.html"
             curl -fsSL "${BASE_URL}/latest/?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/latest/index.html"
             curl -fsSL "${BASE_URL}/app.min.js?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/app.min.js"
             curl -fsSL "${BASE_URL}/presentation-contract-v1.js?verify=${GITHUB_SHA}-${nonce}" -o "$LIVE_DIR/presentation-contract-v1.js"
@@ -420,7 +424,11 @@ jobs:
             cmp -s "$EXPECTED_SEARCH/sitemap.xml" "$LIVE_DIR/sitemap.xml" &&
             grep -Fq 'id="all-disclosure"' "$LIVE_DIR/all/index.html" &&
             grep -Fq 'id="latest-disclosure"' "$LIVE_DIR/latest/index.html" &&
-            grep -Fq 'href="all/?family-tree=1"' "$LIVE_DIR/index.html" &&
+            grep -Fq '<a class="home-family-tree-entry" href="family-tree/">' "$LIVE_DIR/all/index.html" &&
+            grep -Fq 'id="csw-route-family-entry"' "$LIVE_DIR/all/index.html" &&
+            grep -Fq 'id="family-tree-explorer"' "$LIVE_DIR/family-tree/index.html" &&
+            grep -Fq "family-tree-v1.js?v=$(sha256sum family-tree-v1.js | cut -c1-12)" "$LIVE_DIR/family-tree/index.html" &&
+            grep -Fq '<a href="family-tree/">系統から探す</a>' "$LIVE_DIR/index.html" &&
             cmp -s "$EXPECTED_SEARCH/search-surface-manifest.json" "$LIVE_DIR/search-surface-manifest.json" &&
             cmp -s "$EXPECTED_SEARCH/cultivars/$FIRST_CULTIVAR_ID/index.html" "$LIVE_DIR/cultivars/$FIRST_CULTIVAR_ID/index.html" &&
             cmp -s "$EXPECTED_SEARCH/topics/aromas/sweet/index.html" "$LIVE_DIR/topics/aromas/sweet/index.html" &&

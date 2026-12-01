@@ -43,6 +43,7 @@ if (!fs.existsSync(manifestPath)) problems.push('MANIFEST_MISSING');
 else {
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
   if (manifest.contract !== 'PUBLIC_SEARCH_SURFACE_V1') problems.push('MANIFEST_CONTRACT_INVALID');
+  if (manifest.outputPaths?.familyTree !== 'family-tree/index.html') problems.push('FAMILY_TREE_MANIFEST_MISMATCH');
   if (manifest.indexing !== indexing) problems.push(`MANIFEST_INDEXING_MISMATCH:${manifest.indexing}`);
   if (manifest.cultivarCount !== ids.length) problems.push(`MANIFEST_COUNT_MISMATCH:${manifest.cultivarCount}->${ids.length}`);
 }
@@ -78,16 +79,25 @@ for (const urlPath of topicPaths) {
 const homePath = path.join(outDir, 'index.html');
 const home = fs.existsSync(homePath) ? fs.readFileSync(homePath, 'utf8') : '';
 const allPath = path.join(outDir, 'all/index.html');
+const familyTreePath = path.join(outDir, 'family-tree/index.html');
+const familyTree = fs.existsSync(familyTreePath) ? fs.readFileSync(familyTreePath, 'utf8') : '';
 const latestPath = path.join(outDir, 'latest/index.html');
 const all = fs.existsSync(allPath) ? fs.readFileSync(allPath, 'utf8') : '';
 const latest = fs.existsSync(latestPath) ? fs.readFileSync(latestPath, 'utf8') : '';
-if (!all.includes('id="alphabet-browse"') || !all.includes('id="filter-disclosure"') || !all.includes('data-family-tree-home-entry="v1"') || !all.includes('id="cultivar-grid"')) problems.push('ALL_CONTROLS_MISSING');
+if (!all.includes('id="alphabet-browse"') || !all.includes('id="filter-disclosure"') || !all.includes('<a class="home-family-tree-entry" href="family-tree/">') || !all.includes('id="cultivar-grid"')) problems.push('ALL_CONTROLS_MISSING');
 if (!latest.includes('id="latest-grid"') || !latest.includes('id="latest-date-list"')) problems.push('LATEST_CONTENT_MISSING');
 if (home.includes('id="latest-disclosure"') || home.includes('id="all-disclosure"') || home.includes('id="cultivar-grid"')) problems.push('HOME_DUPLICATE_SECTIONS');
 if (!home.includes('id="home-search-results"') || !home.includes('id="home-catalog-summary"')) problems.push('HOME_SEARCH_AND_SUMMARY_MISSING');
-for (const destination of ['latest/', 'topics/', 'all/?family-tree=1', 'all/']) {
+for (const destination of ['latest/', 'topics/', 'family-tree/', 'all/']) {
   if (!home.includes(`href="${destination}"`)) problems.push(`HOME_LINK_MISSING:${destination}`);
 }
+for (const [route, html] of [['home', home], ['all', all], ['latest', latest]]) {
+  const quickLinkRow = html.match(/<nav class="home-quick-links"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+  if (!quickLinkRow?.includes('<a href="family-tree/">系統から探す</a>')) problems.push(`FAMILY_TREE_QUICK_LINK_MISMATCH:${route}`);
+}
+if (!familyTree.includes('id="family-tree-explorer"') || !familyTree.includes('<h1>系統から探す</h1>') || !familyTree.includes('<script defer src="family-tree-v1.js?')) problems.push('FAMILY_TREE_PAGE_MISSING');
+if (!familyTree.includes(`<link rel="canonical" href="${siteRoot}family-tree/">`)) problems.push('FAMILY_TREE_CANONICAL_MISMATCH');
+if (!/<script id="csw-route-family-entry">[^<]*searchParams\.get\('family-tree'\)[^<]*new URL\('family-tree\/', document\.baseURI\)[^<]*location\.replace\(target\)/.test(all)) problems.push('FAMILY_TREE_LEGACY_REDIRECT_MISSING');
 if (!home.includes('id="evidence-reading-guide"') || !home.includes('id="about"') || !home.includes('data-support-ofuse')) problems.push('HOME_EXPLANATIONS_MISSING');
 
 const expectedRobotsMeta = indexing === 'open'
@@ -154,7 +164,7 @@ if (!fs.existsSync(sitemapPath)) problems.push('SITEMAP_MISSING');
 else {
   const sitemap = fs.readFileSync(sitemapPath, 'utf8');
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-  const expected = new Set([siteRoot, `${siteRoot}latest/`, `${siteRoot}all/`, `${siteRoot}cultivars/`, ...ids.map(id => `${siteRoot}cultivars/${id}/`), ...topicPaths.map(urlPath => `${siteRoot}${urlPath}`)]);
+  const expected = new Set([siteRoot, `${siteRoot}latest/`, `${siteRoot}all/`, `${siteRoot}family-tree/`, `${siteRoot}cultivars/`, ...ids.map(id => `${siteRoot}cultivars/${id}/`), ...topicPaths.map(urlPath => `${siteRoot}${urlPath}`)]);
   if (locs.length !== expected.size) problems.push(`SITEMAP_COUNT_MISMATCH:${locs.length}->${expected.size}`);
   for (const url of expected) if (!locs.includes(url)) problems.push(`SITEMAP_URL_MISSING:${url}`);
 }
@@ -184,7 +194,7 @@ console.log(JSON.stringify({
   contract: 'PUBLIC_SEARCH_SURFACE_V1',
   indexing,
   cultivarCount: ids.length,
-  sitemapUrlCount: ids.length + 4 + topicPaths.length,
+  sitemapUrlCount: ids.length + 5 + topicPaths.length,
   topicCount: topicPaths.length,
   privateFieldLeakCount: 0
 }));
