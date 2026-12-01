@@ -220,7 +220,7 @@
       <nav class="home-quick-links" aria-label="品種の探し方">
         <a href="latest/">新着の品種</a>
         <a href="topics/">テーマ別まとめ</a>
-        <a href="all/?family-tree=1">系統から探す</a>
+        <a href="family-tree/">系統から探す</a>
         <a href="all/">すべての品種</a>
       </nav>
       <details class="keyword-search-disclosure" id="keyword-search-disclosure" open>
@@ -275,10 +275,10 @@
         <div class="all-body">
       <section class="home-search" aria-labelledby="search-title">
         <div class="home-search-heading"><span>FIND A CULTIVAR</span><h2 id="search-title">品種を探す</h2></div>
-        <button type="button" class="home-family-tree-entry" data-family-tree-home-entry="v1" aria-haspopup="dialog">
+        <a class="home-family-tree-entry" href="family-tree/">
           <span class="home-family-tree-copy"><span>FAMILY TREE</span><strong>系譜から探す</strong><small>OG / Cookies / Gelato など、掲載情報から系譜を探す</small></span>
           <span class="home-family-tree-arrow" aria-hidden="true">›</span>
-        </button>
+        </a>
         <section class="alphabet-browse" aria-label="品種名の頭文字から探す">
           <div class="alphabet-browse-heading"><span>A-Z BROWSE</span></div>
           <div class="alphabet-grid" id="alphabet-browse" aria-label="品種名の頭文字から探す">
@@ -1620,10 +1620,6 @@
       if (!link) return;
       const id = link.dataset.openHome;
       if (id) document.getElementById(id).open = true;
-      if (link.hasAttribute('data-open-family-tree')) {
-        event.preventDefault();
-        document.querySelector('[data-family-tree-home-entry]')?.click();
-      }
     });
     document.addEventListener('click', event => {
       const link = event.target.closest('a[href="#legal-alert"]');
@@ -1978,5 +1974,4 @@
     update();
   })();
   </script>
-  <script id="csw-route-family-entry">window.addEventListener('load',()=>{if(new URL(location.href).searchParams.get('family-tree')==='1'){document.getElementById('all-disclosure').open=true;document.querySelector('[data-family-tree-home-entry]')?.click()}});</script>
 </body></html>

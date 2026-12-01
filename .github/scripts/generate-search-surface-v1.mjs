@@ -354,6 +354,34 @@ function routeShell(route, title, hiddenSection) {
 }
 let catalogPage = routeShell('all', 'すべての品種', '.latest-section');
 routeShell('latest', '新着の品種', '.all-cultivars-section');
+const familyPage = routeShell('family-tree', '系統から探す', '.all-cultivars-section')
+  .replace('<main class="shell">', `<main class="shell" id="family-tree-page">
+    <nav aria-label="品種を探す"><a href="./">ホーム</a> · <a href="all/">すべての品種</a></nav>
+    <h1>系統から探す</h1>
+    <section id="family-tree-explorer" aria-label="系統一覧">
+      <header class="csw-fx-header">
+        <button type="button" class="csw-fx-back" aria-label="系統一覧へ戻る" hidden>←</button>
+        <div><strong class="csw-fx-title"></strong><span class="csw-fx-subtitle"></span></div>
+      </header>
+      <div class="csw-fx-body"><p role="status">系統を読み込み中…</p></div>
+      <footer class="csw-fx-footer">系統一覧は掲載情報をもとにした探索入口です。正式根拠の接続状態は系譜図で区別します。</footer>
+    </section>
+  </main>
+  <main class="shell" hidden style="display:none!important">`);
+fs.writeFileSync(path.join(outDir, 'family-tree/index.html'), familyPage);
+
+catalogPage = catalogPage.replace('</head>', `<script id="csw-route-family-entry">
+  (() => {
+    const source = new URL(location.href);
+    if (source.searchParams.get('family-tree') !== '1') return;
+    const target = new URL('family-tree/', document.baseURI);
+    source.searchParams.delete('family-tree');
+    target.search = source.search;
+    target.hash = source.hash;
+    location.replace(target);
+  })();
+  </script>
+</head>`);
 {
   const anchor = '<section class="cultivar-grid" id="cultivar-grid" aria-live="polite"></section>';
   if (catalogPage.split(anchor).length !== 2) throw new Error('catalog anchor missing or duplicated');
@@ -389,6 +417,7 @@ const sitemapUrls = [
   siteRoot,
   `${siteRoot}latest/`,
   `${siteRoot}all/`,
+  `${siteRoot}family-tree/`,
   `${siteRoot}cultivars/`,
   ...cultivars.map(({ id }) => `${siteRoot}cultivars/${encodeURIComponent(id)}/`),
   ...topicPaths.map(urlPath => `${siteRoot}${urlPath}`)
@@ -413,6 +442,7 @@ const manifest = {
   outputPaths: {
     latest: 'latest/index.html',
     all: 'all/index.html',
+    familyTree: 'family-tree/index.html',
     cultivarIndex: 'cultivars/index.html',
     topicIndex: 'topics/index.html',
     topicPaths,

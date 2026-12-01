@@ -135,7 +135,7 @@ async function main() {
   await cdp.send('Page.navigate', { url: navigationUrl(new URL('../', baseUrl).href) });
   await waitFor(() => evalv(`document.readyState==='complete' && /品種収録｜最新：/.test(document.getElementById('home-catalog-summary')?.textContent||'')`), 'home summary');
   const homeLinks = await evalv(`Array.from(document.querySelectorAll('.home-quick-links a')).map(a=>a.getAttribute('href'))`);
-  if (JSON.stringify(homeLinks) !== JSON.stringify(['latest/', 'topics/', 'all/?family-tree=1', 'all/'])) throw new Error('Home links mismatch');
+  if (JSON.stringify(homeLinks) !== JSON.stringify(['latest/', 'topics/', 'family-tree/', 'all/'])) throw new Error('Home links mismatch');
   if (await evalv(`!!document.getElementById('latest-disclosure') || !!document.getElementById('all-disclosure')`)) throw new Error('Duplicate home sections');
   await evalv(`(()=>{const e=document.getElementById('search');e.value='Bubble Gum';e.dispatchEvent(new Event('input',{bubbles:true}));return true})()`);
   await waitFor(() => evalv(`!document.getElementById('home-search-results').hidden && document.querySelectorAll('#home-search-grid a').length>0`), 'in-place home search');
@@ -161,9 +161,11 @@ async function main() {
   await waitFor(() => evalv(`!document.querySelector('#detail-dialog[open]')`), 'all detail closes');
   const initial = await evalv(`({latest:document.querySelectorAll('#latest-grid [data-strain-id]').length,all:document.querySelectorAll('#cultivar-grid [data-strain-id]').length})`);
 
-  await waitFor(() => evalv(`!!document.querySelector('[data-family-tree-home-entry="v1"]')`), 'home family tree entry');
-  await evalv(`document.querySelector('[data-family-tree-home-entry="v1"]').click();true`);
-  await waitFor(() => evalv(`document.querySelector('.csw-family-explorer-v1')?.open===true && window.__CSWFamilyExplorerV1?.mode==='families'`), 'home family explorer open');
+  const familyExplorerVisible = `location.pathname.endsWith('/family-tree/') && document.querySelector('#family-tree-page').getBoundingClientRect().height>0 && !!document.querySelector('#family-tree-explorer [data-ft-family-anchor="og-kush"]')?.getBoundingClientRect().height && window.__CSWFamilyExplorerV1?.mode==='families'`;
+  const allFamilyLink = '.home-family-tree-entry[href="family-tree/"]';
+  await waitFor(() => evalv(`document.querySelector('a${allFamilyLink}')?.getBoundingClientRect().height>0`), 'all family tree entry is a visible link');
+  await evalv(`document.querySelector('a${allFamilyLink}').click();true`);
+  await waitFor(() => evalv(familyExplorerVisible), 'family explorer on dedicated page via all entry');
   const homeFamilyExplorer = await evalv(`(()=>({familyCount:window.__CSWFamilyExplorerV1?.familyCount||0,anchors:[...document.querySelectorAll('[data-ft-family-anchor]')].map(n=>n.dataset.ftFamilyAnchor)}))()`);
   for (const required of ['og-kush','girl-scout-cookies','gelato-33']) {
     if (!homeFamilyExplorer.anchors.includes(required)) throw new Error('Home Family Tree anchor missing: ' + required);
@@ -178,11 +180,17 @@ async function main() {
   await evalv(`document.querySelector('[data-ft-family-member="og-kush"]').click();true`);
   await waitFor(() => evalv(`document.querySelector('.csw-family-tree-v1')?.open===true && window.__CSWFamilyTreeViewV1?.centerId==='og-kush'`), 'OG family tree from home');
   await evalv(`document.querySelector('.csw-ft-close').click();true`);
-  await waitFor(() => evalv(`document.querySelector('.csw-family-tree-v1')?.open!==true && document.querySelector('.csw-family-explorer-v1')?.open===true && window.__CSWFamilyExplorerV1?.mode==='members' && window.__CSWFamilyExplorerV1?.familyId==='og-kush' && !new URL(location.href).searchParams.has('strain')`), 'home family tree returns to OG member list');
+  await waitFor(() => evalv(`document.querySelector('.csw-family-tree-v1')?.open!==true && window.__CSWFamilyExplorerV1?.mode==='members' && window.__CSWFamilyExplorerV1?.familyId==='og-kush' && !new URL(location.href).searchParams.has('strain')`), 'home family tree returns to OG member list');
   await evalv(`document.querySelector('.csw-fx-back').click();true`);
   await waitFor(() => evalv(`window.__CSWFamilyExplorerV1?.mode==='families'`), 'home family explorer returns to family list');
-  await evalv(`document.querySelector('.csw-fx-back').click();true`);
-  await waitFor(() => evalv(`document.querySelector('.csw-family-explorer-v1')?.open!==true`), 'home family explorer close');
+  await cdp.send('Page.navigate', { url: navigationUrl(new URL('../', baseUrl).href) });
+  await waitFor(() => evalv(`document.querySelector('.home-quick-links a[href="family-tree/"]')?.textContent.trim()==='系統から探す'`), 'home family tree quick link');
+  await evalv(`document.querySelector('.home-quick-links a[href="family-tree/"]').click();true`);
+  await waitFor(() => evalv(familyExplorerVisible), 'family explorer on dedicated page via home quick link');
+  await cdp.send('Page.navigate', { url: navigationUrl(new URL('?family-tree=1', baseUrl).href) });
+  await waitFor(() => evalv(`${familyExplorerVisible} && !new URL(location.href).searchParams.has('family-tree')`), 'legacy family tree URL redirects to dedicated page');
+  await cdp.send('Page.navigate', { url: navigationUrl(baseUrl) });
+  await waitFor(() => evalv(`location.pathname.endsWith('/all/') && document.querySelectorAll('#cultivar-grid [data-strain-id]').length>=1`), 'returns to all cultivar cards');
 
   await evalv(`(()=>{const e=document.getElementById('search');e.value='Bubble Gum';e.dispatchEvent(new Event('input',{bubbles:true}));return true})()`);
   await waitFor(() => evalv(`document.querySelectorAll('#cultivar-grid [data-strain-id]').length>=1`), 'search results');
