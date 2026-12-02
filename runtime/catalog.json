@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 166,
-    "sources": 311,
+    "cultivars": 167,
+    "sources": 312,
     "entities": 48
   },
   "explore": {
@@ -167,6 +167,7 @@
       "malawi-x-panama",
       "mango-smile",
       "nepal-mist",
+      "oldtimers-haze",
       "orange-bud",
       "panama-haze",
       "purple-haze-x-malawi",
@@ -42265,6 +42266,268 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "oldtimers-haze",
+      "status": "review",
+      "name": "Oldtimer's Haze",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "other"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-oldtimers-haze-20261125"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "ACE SeedsはOldtimer's Hazeを、1960～1970年代の熱帯サティバを主体とし、古いコロンビア系サティバを主に含む安定化された集団と説明しています。単一の親株の組み合わせは推測しません。"
+        }
+      },
+      "relations": [
+        {
+          "entityId": "ace-seeds",
+          "roles": [
+            "breeder",
+            "seedCompany"
+          ],
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "ace-seeds-oldtimers-haze-20261125"
+          ]
+        }
+      ],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "ace-seeds-oldtimers-haze-20261125"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "ウッド",
+          "スパイス",
+          "インセンス"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "ウッド",
+            "スパイス",
+            "インセンス"
+          ],
+          "details": [
+            {
+              "rawMatch": "wood",
+              "reviewLabelJa": "ウッド",
+              "plainMeaningJa": "木材そのものを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "木"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "spice",
+              "reviewLabelJa": "スパイス",
+              "plainMeaningJa": "香辛料を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "香辛料"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "incense",
+              "reviewLabelJa": "インセンス",
+              "plainMeaningJa": "お香のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "お香"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "木、香辛料、インセンスの記載に加え、Green系の熱帯果実とPurple系のベリー・黒い酒の香りを表現型ごとに区別します。"
+        }
+      },
+      "terpenes": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-oldtimers-haze-20261125"
+        ],
+        "items": [
+          "beta-myrcene"
+        ],
+        "evidenceMode": "QUALITATIVE",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "qualitative-profile",
+          "items": [
+            {
+              "id": "beta-myrcene",
+              "labelJa": "β-ミルセン",
+              "qualitativeLevel": "high",
+              "levelJa": "多い",
+              "visualRole": "lead-secondary",
+              "badge": "HIGH"
+            }
+          ],
+          "noteJa": "公式欄はβミルセンを多く含むと説明します。GreenとPurpleでセスキテルペンの記載が異なり、図版の別試料値を単一値に統合しません。"
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "ace-seeds-oldtimers-haze-20261125"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "less-than",
+              "boundaryValue": 0.05,
+              "unit": "%",
+              "valueText": "0.05%未満",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-oldtimers-haze-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 8,
+              "maxValue": 12,
+              "unit": "%",
+              "valueText": "8〜12%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-oldtimers-haze-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBG",
+              "label": "CBG",
+              "valueKind": "range",
+              "minValue": 0.16,
+              "maxValue": 0.23,
+              "unit": "%",
+              "valueText": "0.16〜0.23%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-oldtimers-haze-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "origin": {
+        "status": "unknown",
+        "sourceRefs": []
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-oldtimers-haze-20261125",
+          "ace-seeds-about-2026"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Oldtimerが保存したHaze集団をACE Seedsが複数の親株で繁殖したと説明しています。単一の親ペアを設定せず、ACEの沿革にある2007年の導入を記録します。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-oldtimers-haze-20261125"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "公式には細い淡緑色の葉としなやかな茎が記され、GreenとPurpleの表現型が区別されています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "ACE SeedsはOldtimer's Hazeを、1960～1970年代の熱帯サティバを主体とし、古いコロンビア系サティバを主に含む安定化された集団と説明しています。単一の親株の組み合わせは推測しません。",
+          "history": "Oldtimerが保存したHaze集団をACE Seedsが複数の親株で繁殖したと説明しています。単一の親ペアを設定せず、ACEの沿革にある2007年の導入を記録します。",
+          "aromaNote": "木、香辛料、インセンスの記載に加え、Green系の熱帯果実とPurple系のベリー・黒い酒の香りを表現型ごとに区別します。",
+          "terpeneNote": "公式欄はβミルセンを多く含むと説明します。GreenとPurpleでセスキテルペンの記載が異なり、図版の別試料値を単一値に統合しません。",
+          "morphologyNote": "公式には細い淡緑色の葉としなやかな茎が記され、GreenとPurpleの表現型が区別されています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/oldtimers-haze/primary.webp",
+          "alt": "Oldtimer's Hazeの公式形態記述に基づくAI生成参考画像の準備案",
+          "rights": "AI-generated original project reference; no ACE Seeds photograph reused.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-11-25",
+      "updatedAt": "2026-11-25",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -48119,6 +48382,27 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-11-26"
+    },
+    "ace-seeds-oldtimers-haze-20261125": {
+      "schemaVersion": 1,
+      "id": "ace-seeds-oldtimers-haze-20261125",
+      "publisher": "ACE Seeds",
+      "title": "Oldtimer's Haze official cultivar page",
+      "url": "https://www.aceseeds.org/en/seeds/oldtimers-haze-regular-seeds/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "breeder",
+        "classification",
+        "cannabinoids",
+        "aromas",
+        "terpenes",
+        "visualMorphology",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-25"
     }
   },
   "entities": {

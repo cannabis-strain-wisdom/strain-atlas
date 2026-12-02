@@ -816,6 +816,11 @@
       "strainId": "strawberry-cough",
       "state": "published",
       "publishedAt": "2026-11-30T10:44:27Z"
+    },
+    {
+      "strainId": "oldtimers-haze",
+      "state": "published",
+      "publishedAt": "2026-12-02T16:52:26Z"
     }
   ]
 }
