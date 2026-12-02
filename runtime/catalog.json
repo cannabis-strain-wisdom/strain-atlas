@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 167,
-    "sources": 312,
+    "cultivars": 168,
+    "sources": 313,
     "entities": 48
   },
   "explore": {
@@ -169,6 +169,7 @@
       "nepal-mist",
       "oldtimers-haze",
       "orange-bud",
+      "pakistan-chitral-kush",
       "panama-haze",
       "purple-haze-x-malawi",
       "sour-stomper",
@@ -42528,6 +42529,333 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "pakistan-chitral-kush",
+      "status": "review",
+      "name": "Pakistan Chitral Kush",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "other"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-pakistan-chitral-kush-20261125"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "ACE Seedsは、パキスタンのヒンドゥークシュ山脈チトラル地方に由来する在来インディカ系統と説明しています。親株の個体同一性は推測しません。"
+        }
+      },
+      "relations": [
+        {
+          "entityId": "ace-seeds",
+          "roles": [
+            "breeder",
+            "seedCompany"
+          ],
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "ace-seeds-pakistan-chitral-kush-20261125"
+          ]
+        }
+      ],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "ace-seeds-pakistan-chitral-kush-20261125"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "コーヒー",
+          "キャラメル",
+          "シトラス",
+          "チェリー",
+          "グレープ",
+          "ストロベリー",
+          "ブラックベリー"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "コーヒー",
+            "キャラメル",
+            "シトラス",
+            "チェリー",
+            "グレープ",
+            "ストロベリー",
+            "ブラックベリー"
+          ],
+          "details": [
+            {
+              "rawMatch": "coffee",
+              "reviewLabelJa": "コーヒー",
+              "plainMeaningJa": "焙煎したコーヒー豆のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "焙煎"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "Caramel",
+              "reviewLabelJa": "キャラメル",
+              "plainMeaningJa": "キャラメル菓子を思わせる甘く香ばしい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "キャラメル",
+                "甘い香り"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "citrus",
+              "reviewLabelJa": "シトラス",
+              "plainMeaningJa": "柑橘類を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "cherry",
+              "reviewLabelJa": "チェリー",
+              "plainMeaningJa": "チェリーを思わせる果実の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "チェリー"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "grape",
+              "reviewLabelJa": "グレープ",
+              "plainMeaningJa": "ぶどうのような果実香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ぶどう"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "strawberry",
+              "reviewLabelJa": "ストロベリー",
+              "plainMeaningJa": "いちごのような甘い果実香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "いちご"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "blackberry",
+              "reviewLabelJa": "ブラックベリー",
+              "plainMeaningJa": "ブラックベリーのような甘酸っぱい果実香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ベリー"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "公式にはコーヒー、キャラメル、柑橘、サクランボ、ブドウ、イチゴ、ブラックベリーなど多様な香りが記されています。"
+        }
+      },
+      "terpenes": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-pakistan-chitral-kush-20261125"
+        ],
+        "items": [
+          "geraniol",
+          "terpinolene",
+          "alpha-humulene"
+        ],
+        "evidenceMode": "QUALITATIVE",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "qualitative-profile",
+          "items": [
+            {
+              "id": "geraniol",
+              "labelJa": "ゲラニオール",
+              "qualitativeLevel": "very-high",
+              "levelJa": "非常に多い",
+              "visualRole": "lead-primary",
+              "badge": "MAIN"
+            },
+            {
+              "id": "alpha-humulene",
+              "labelJa": "α-フムレン",
+              "qualitativeLevel": "very-high",
+              "levelJa": "非常に多い",
+              "visualRole": "lead-primary",
+              "badge": "MAIN"
+            },
+            {
+              "id": "terpinolene",
+              "labelJa": "テルピノレン",
+              "qualitativeLevel": "moderate",
+              "levelJa": "中程度",
+              "visualRole": "support"
+            }
+          ],
+          "noteJa": "公式のテルペン欄はゲラニオールとαフムレンを非常に多い成分、テルピノレンを中程度として挙げています。PCK図版の試料帰属は未検証です。"
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "ace-seeds-pakistan-chitral-kush-20261125"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.07,
+              "unit": "%",
+              "valueText": "0.07%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-pakistan-chitral-kush-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBG",
+              "label": "CBG",
+              "valueKind": "exact",
+              "value": 0.16,
+              "unit": "%",
+              "valueText": "0.16%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-pakistan-chitral-kush-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 15,
+              "maxValue": 18,
+              "unit": "%",
+              "valueText": "15〜18%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-pakistan-chitral-kush-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "origin": {
+        "status": "unknown",
+        "sourceRefs": []
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-pakistan-chitral-kush-20261125",
+          "ace-seeds-about-2026"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "ACE Seedsは1990年代半ばに採集されたChitralの系統を保存・提供し、2007年に導入したと説明しています。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-pakistan-chitral-kush-20261125"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "公式説明には短めの節間、広葉、柱状の生長があり、緑と色彩の豊かな表現型を区別しています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "ACE Seedsは、パキスタンのヒンドゥークシュ山脈チトラル地方に由来する在来インディカ系統と説明しています。親株の個体同一性は推測しません。",
+          "history": "ACE Seedsは1990年代半ばに採集されたChitralの系統を保存・提供し、2007年に導入したと説明しています。",
+          "aromaNote": "公式にはコーヒー、キャラメル、柑橘、サクランボ、ブドウ、イチゴ、ブラックベリーなど多様な香りが記されています。",
+          "terpeneNote": "公式のテルペン欄はゲラニオールとαフムレンを非常に多い成分、テルピノレンを中程度として挙げています。PCK図版の試料帰属は未検証です。",
+          "morphologyNote": "公式説明には短めの節間、広葉、柱状の生長があり、緑と色彩の豊かな表現型を区別しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/pakistan-chitral-kush/primary.webp",
+          "alt": "Pakistan Chitral Kushの公式形態記述に基づくAI生成参考画像の準備案",
+          "rights": "AI-generated original project reference; no ACE Seeds photograph reused.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-11-25",
+      "updatedAt": "2026-11-25",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -48389,6 +48717,27 @@
       "publisher": "ACE Seeds",
       "title": "Oldtimer's Haze official cultivar page",
       "url": "https://www.aceseeds.org/en/seeds/oldtimers-haze-regular-seeds/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "breeder",
+        "classification",
+        "cannabinoids",
+        "aromas",
+        "terpenes",
+        "visualMorphology",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-25"
+    },
+    "ace-seeds-pakistan-chitral-kush-20261125": {
+      "schemaVersion": 1,
+      "id": "ace-seeds-pakistan-chitral-kush-20261125",
+      "publisher": "ACE Seeds",
+      "title": "Pakistan Chitral Kush official cultivar page",
+      "url": "https://www.aceseeds.org/en/seeds/pakistan-chitral-kush-regular-seeds/",
       "sourceType": "breederOfficial",
       "supports": [
         "identity",
