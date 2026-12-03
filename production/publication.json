@@ -851,6 +851,11 @@
       "strainId": "euforia",
       "state": "published",
       "publishedAt": "2026-12-03T09:01:17Z"
+    },
+    {
+      "strainId": "amnesia-lemon",
+      "state": "published",
+      "publishedAt": "2026-12-03T21:03:05Z"
     }
   ]
 }

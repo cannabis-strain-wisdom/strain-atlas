@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 173,
-    "sources": 321,
+    "cultivars": 174,
+    "sources": 323,
     "entities": 49
   },
   "explore": {
@@ -146,6 +146,7 @@
       "zoap"
     ],
     "unclassified": [
+      "amnesia-lemon",
       "big-bud",
       "bubba-kush-s1",
       "bubblegum-s1",
@@ -44297,6 +44298,217 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "amnesia-lemon",
+      "status": "review",
+      "name": "Amnesia Lemon",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "barneys-farm-amnesia-lemon-31-catalogue-glob",
+            "barneys-farm-amnesia-lemon-31-catalogue-usa"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 60,
+            "indica": 40,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 60,
+              "indica": 40,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-amnesia-lemon-31-catalogue-glob"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元は、Somaから提供された Amnesia Haze の選抜個体と Lemon Skunk の交配と記載しています。個体IDは未確認です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "barneys-farm-amnesia-lemon-31-catalogue-glob"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "エキゾチック",
+          "アーシー",
+          "シトラス",
+          "強いレモン香"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "エキゾチック",
+            "アーシー",
+            "シトラス",
+            "強いレモン香"
+          ],
+          "details": [
+            {
+              "rawMatch": "exotic",
+              "reviewLabelJa": "エキゾチック",
+              "plainMeaningJa": "具体的な香りを特定しない、育種元による個性的な香りの形容",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "earthy",
+              "reviewLabelJa": "アーシー",
+              "plainMeaningJa": "土っぽい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "土"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "citrus",
+              "reviewLabelJa": "シトラス",
+              "plainMeaningJa": "柑橘類を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "strong lemon",
+              "reviewLabelJa": "強いレモン香",
+              "plainMeaningJa": "はっきりとしたレモンを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "レモン"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は強いレモン香と土を思わせる香りを記載しています。香り欄にある「exotic」は具体的な香料を特定する語ではありません。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "barneys-farm-amnesia-lemon-31-catalogue-glob"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 26,
+              "unit": "%",
+              "valueText": "26%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-amnesia-lemon-31-catalogue-glob"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-amnesia-lemon-31-catalogue-glob"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元は、Somaから提供された Amnesia Haze の選抜個体と Lemon Skunk の交配と記載しています。個体IDは未確認です。",
+          "aromaNote": "育種元は強いレモン香と土を思わせる香りを記載しています。香り欄にある「exotic」は具体的な香料を特定する語ではありません。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/amnesia-lemon/primary.webp",
+          "alt": "Amnesia Lemonの育種元資料をもとにしたAI参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -50355,6 +50567,45 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-11-26"
+    },
+    "barneys-farm-amnesia-lemon-31-catalogue-glob": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-amnesia-lemon-31-catalogue-glob",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm Global official page, Amnesia Lemon 31, strain profile",
+      "url": "https://www.barneysfarm.com/amnesia-lemon-31",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "aroma",
+        "morphology",
+        "visual",
+        "cannabinoids",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-amnesia-lemon-31-catalogue-usa": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-amnesia-lemon-31-catalogue-usa",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm USA official page, Amnesia Lemon 31, strain profile",
+      "url": "https://www.barneysfarm.com/us/amnesia-lemon-weed-strain-31",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "classification",
+        "ratio",
+        "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
     }
   },
   "entities": {
