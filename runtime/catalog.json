@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 171,
-    "sources": 317,
+    "cultivars": 172,
+    "sources": 320,
     "entities": 49
   },
   "explore": {
@@ -165,6 +165,7 @@
       "jack-47",
       "jager-s1",
       "jelly-donutz",
+      "liberty-haze",
       "malawi-x-panama",
       "mango-smile",
       "nepal-mist",
@@ -43690,6 +43691,327 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "liberty-haze",
+      "status": "review",
+      "name": "Liberty Haze",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "barneys-farm-liberty-haze-catalogue-p32-20261126"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 60,
+            "indica": 40,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 60,
+              "indica": 40,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-liberty-haze-product-20261126",
+          "barneys-farm-liberty-haze-catalogue-p32-20261126"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Barney's FarmはG13とChemDawg 91の交配として紹介しています。"
+        }
+      },
+      "relations": [
+        {
+          "entityId": "barneys-farm",
+          "roles": [
+            "breeder",
+            "seedCompany"
+          ],
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "barneys-farm-liberty-haze-product-20261126"
+          ]
+        }
+      ],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "barneys-farm-liberty-haze-product-20261126"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "ライム",
+          "アーシー",
+          "スパイシー",
+          "ムスキー",
+          "スカンク系"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "ライム",
+            "アーシー",
+            "スパイシー",
+            "ムスキー",
+            "スカンク系"
+          ],
+          "details": [
+            {
+              "rawMatch": "lime",
+              "reviewLabelJa": "ライム",
+              "plainMeaningJa": "ライムのような柑橘香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "earthy",
+              "reviewLabelJa": "アーシー",
+              "plainMeaningJa": "土っぽい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "土"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "spicy",
+              "reviewLabelJa": "スパイシー",
+              "plainMeaningJa": "香辛料のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "香辛料"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "musky",
+              "reviewLabelJa": "ムスキー",
+              "plainMeaningJa": "ムスクのような重く甘い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "麝香"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "skunky",
+              "reviewLabelJa": "スカンク系",
+              "plainMeaningJa": "原資料がスカンク系と表現する強い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "スカンク系"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "公式はライム、土、スパイス、ムスク、スカンク系を思わせる香りを挙げています。"
+        }
+      },
+      "flavors": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-liberty-haze-product-20261126",
+          "barneys-farm-liberty-haze-catalogue-p32-20261126"
+        ],
+        "items": [
+          "パイン",
+          "ライム",
+          "ハーバル"
+        ]
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "barneys-farm-liberty-haze-product-20261126",
+          "barneys-farm-liberty-haze-catalogue-p32-20261126"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 26,
+              "maxValue": 26,
+              "unit": "%",
+              "valueText": "26〜26%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-liberty-haze-product-20261126"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 25,
+              "maxValue": 25,
+              "unit": "%",
+              "valueText": "25〜25%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-liberty-haze-catalogue-p32-20261126"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "range",
+              "minValue": 1.3,
+              "maxValue": 1.3,
+              "unit": "%",
+              "valueText": "1.3〜1.3%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-liberty-haze-catalogue-p32-20261126"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "origin": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-liberty-haze-product-20261126"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Barney's Farmが展開するLiberty Hazeの種子系統です。"
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-liberty-haze-history-20261126"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Barney's Farmは2011年の総合1位受賞品種として紹介しています。受賞について独立した記録はこの調査では確認していません。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-liberty-haze-product-20261126",
+          "barneys-farm-liberty-haze-catalogue-p32-20261126"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "公式は中程度の草丈と厚みのある株、開花後半に膨らむ密な花穂、赤や紫の萼を説明しています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Barney's FarmはG13とChemDawg 91の交配として紹介しています。",
+          "origin": "Barney's Farmが展開するLiberty Hazeの種子系統です。",
+          "history": "Barney's Farmは2011年の総合1位受賞品種として紹介しています。受賞について独立した記録はこの調査では確認していません。",
+          "aromaNote": "公式はライム、土、スパイス、ムスク、スカンク系を思わせる香りを挙げています。",
+          "morphologyNote": "公式は中程度の草丈と厚みのある株、開花後半に膨らむ密な花穂、赤や紫の萼を説明しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/liberty-haze/primary.webp",
+          "alt": "Liberty Hazeの公式形態記述に基づくAI生成植物参考画像",
+          "rights": "Original AI-generated project reference; no breeder photograph copied.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-11-26",
+      "updatedAt": "2026-11-26",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -49667,6 +49989,62 @@
         "morphology",
         "history",
         "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-26"
+    },
+    "barneys-farm-liberty-haze-catalogue-p32-20261126": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-liberty-haze-catalogue-p32-20261126",
+      "publisher": "Barney's Farm",
+      "title": "UK catalogue — Liberty Haze entry, printed page 32",
+      "url": "https://www.barneysfarm.com/brochures/uk-catalogue.pdf#search=Liberty%20Haze",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "classification",
+        "cannabinoids",
+        "aroma",
+        "flavor",
+        "morphology",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-26"
+    },
+    "barneys-farm-liberty-haze-product-20261126": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-liberty-haze-product-20261126",
+      "publisher": "Barney's Farm",
+      "title": "Liberty Haze strain — originator product",
+      "url": "https://www.barneysfarm.com/liberty-haze-9",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "cannabinoids",
+        "aroma",
+        "flavor",
+        "morphology",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-26"
+    },
+    "barneys-farm-liberty-haze-history-20261126": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-liberty-haze-history-20261126",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm history — Liberty Haze 2011",
+      "url": "https://www.barneysfarm.com/us/about",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "history",
+        "awards",
+        "identity"
       ],
       "publishedAt": null,
       "checkedAt": "2026-11-26"
