@@ -203,35 +203,59 @@
 .csw-latest-month-days>.latest-date-button{width:100%}
 </style>
 <style>.home-catalog-summary{color:#d8bd62;font-size:13px;margin:14px 2px}.home-search-results{margin:14px 0 22px}.home-search-results[hidden]{display:none}.home-search-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.home-search-card{display:block;color:#dfe7e1;text-decoration:none;border:1px solid rgba(217,182,93,.25);border-radius:12px;padding:15px;background:rgba(255,255,255,.03)}.home-search-card:hover{border-color:#d8bd62}.home-search-card span{display:block;color:#d8bd62;font-size:12px;margin-top:5px}</style>
+  <style id="csw-editorial-home-styles">
+    .editorial-home-masthead.home-visual{min-height:0;height:auto;padding-block:clamp(16px,4vw,38px)}
+    .editorial-home-title h1{margin:.22em 0;font-size:clamp(26px,6vw,44px);line-height:1.12;overflow-wrap:anywhere}
+    .editorial-home-section{margin:clamp(22px,5vw,38px) 0;min-width:0}
+    .editorial-home-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin-bottom:12px}
+    .editorial-home-heading>span{flex-basis:100%}
+    .editorial-home-heading h2{margin:0;font-size:clamp(21px,4.4vw,29px);line-height:1.2}
+    .editorial-home-heading a,.editorial-home-section a:focus-visible{color:#ead17c}
+    .editorial-home-stack{list-style:none;display:grid;gap:9px;margin:0;padding:0}
+    .editorial-home-stack>li{min-width:0}
+    .editorial-home-stack article,.editorial-home-entries>*{overflow-wrap:anywhere;border:1px solid rgba(216,189,98,.22);border-radius:12px;background:#101c16}
+    .editorial-home-stack article{padding:12px}
+    .editorial-home-stack h3,.editorial-home-stack p{margin:0}
+    .editorial-home-stack time{font-size:.78rem;color:#bdc7be}
+    .editorial-home-card{min-width:0;color:inherit;text-decoration:none;display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:10px}
+    .editorial-home-card>div{min-width:0}
+    .editorial-home-card.has-image:not(.is-cover){grid-template-columns:64px minmax(0,1fr)}
+    .editorial-home-card img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+    .editorial-home-card.is-cover img{aspect-ratio:2/1;max-height:300px}
+    .editorial-home-card:not(.has-image) img,.editorial-home-card:not(.has-image) .editorial-home-excerpt{display:none}
+    .editorial-home-card:hover h3,.editorial-home-card:focus-visible h3{text-decoration:underline;text-underline-offset:3px}
+    .editorial-home-excerpt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#bdc7be;font-size:.88rem}
+    .editorial-home-feature article>*+*{margin-top:6px}
+    .editorial-home-feature li:not(:first-child){border-inline-start:2px solid #ad9651;padding-inline-start:10px}
+    .editorial-home-feature a,.editorial-home-entries a{color:#ead17c}
+    .editorial-home-entries{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+    .editorial-home-entries>*{padding:10px 12px;min-height:44px}
+    .editorial-home-entries small,.editorial-home-entries div>span{margin-inline-end:8px;color:#bdc7be}
+    .editorial-home-entries small{margin-inline-start:8px}
+    @media(min-width:700px){.editorial-home-entries{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  </style>
 </head>
 <body>
   <div class="data-state" id="data-state" hidden>LOADING</div>
   <main class="shell">
-    <section class="home-visual" aria-label="Cannabis Strain Wisdom ホーム">
-      <section class="home-hero" aria-labelledby="site-title">
-        <img id="home-hero-image" class="home-hero-image is-ready" src="assets/cultivars/bubble-gum/primary-v2.webp" alt="Bubble Gumの参考ビジュアル" decoding="async">
-        <div class="home-hero-content">
-          <span class="home-hero-kicker">CULTIVARS · CULTURE · KNOWLEDGE</span>
-          <h1 class="home-hero-title" id="site-title">Cannabis <span>Strain Wisdom</span></h1>
-          <p class="home-hero-summary">品種の背景まで、根拠とともに。</p>
-          <div class="home-stance"><span>系譜・香り・成分・歴史を、確認できる出典から整理。</span></div>
-        </div>
-      </section>
-
-      <nav class="home-quick-links" aria-label="品種の探し方">
+    <section class="home-visual editorial-home-masthead" aria-label="Cannabis Strain Wisdom ホーム">
+      <header class="editorial-home-title">
+        <span class="section-kicker">品種と来歴のアーカイブ</span>
+        <h1 id="site-title">Cannabis Strain Wisdom</h1>
+      </header>
+      <details class="keyword-search-disclosure" id="keyword-search-disclosure" open>
+                <summary><span class="keyword-search-summary-copy"><span>KEYWORD SEARCH</span><strong>キーワード検索</strong></span><span class="keyword-search-chevron" aria-hidden="true">⌄</span></summary>
+                <div class="keyword-search-panel">
+                  <form class="search-wrap" action="all/" method="get" role="search"><label class="sr-only" for="search">品種や情報を検索</label><input id="search" type="search" autocomplete="off" placeholder="例：Bubble Gum、Kush、Humboldt CSI"></form>
+                  <p class="home-search-help">品種名・別名・ブリーダー／関連組織・generation・系譜・香り・テルペンまで自由に探せます</p>
+                </div>
+              </details>
+      <nav class="home-quick-links" aria-label="主要ページ">
         <a href="latest/">新着の品種</a>
         <a href="topics/">テーマ別まとめ</a>
         <a href="family-tree/">系統から探す</a>
         <a href="all/">すべての品種</a>
       </nav>
-      <details class="keyword-search-disclosure" id="keyword-search-disclosure" open>
-                <summary><span class="keyword-search-summary-copy"><span>KEYWORD SEARCH</span><strong>キーワード検索</strong></span><span class="keyword-search-chevron" aria-hidden="true">⌄</span></summary>
-                <div class="keyword-search-panel">
-                  <div class="search-wrap"><label class="sr-only" for="search">品種や情報を検索</label><input id="search" type="search" autocomplete="off" placeholder="例：Bubble Gum、Kush、Humboldt CSI"></div>
-                  <p class="home-search-help">品種名・別名・ブリーダー／関連組織・generation・系譜・香り・テルペンまで自由に探せます</p>
-                </div>
-              </details>
-      <p class="home-catalog-summary" id="home-catalog-summary" aria-live="polite">収録情報を読み込み中</p>
     </section>
 
 
@@ -240,6 +264,38 @@
 
 
       <section class="home-search-results" id="home-search-results" hidden aria-live="polite"><div id="home-search-status"></div><div class="cultivar-grid" id="home-search-grid"></div></section>
+
+      <section class="editorial-home-section" aria-labelledby="home-latest-title">
+        <div class="editorial-home-heading">
+          <h2 id="home-latest-title">新着の品種</h2>
+          <a href="latest/">新着の一覧へ</a>
+        </div>
+        <noscript><p>新着は<a href="latest/">一覧ページ</a>からお探しください。</p></noscript>
+        <ol class="editorial-home-stack" id="home-latest-cards"></ol>
+        <p class="home-catalog-summary" id="home-catalog-summary" role="status">新着を読み込んでいます。</p>
+      </section>
+
+      <section class="editorial-home-section" aria-labelledby="home-feature-title">
+        <div class="editorial-home-heading">
+          <span class="section-kicker">系統特集</span>
+          <h2 id="home-feature-title">A5 Hazeから二つの分岐へ</h2>
+        </div>
+        <ol class="editorial-home-stack editorial-home-feature" id="home-feature-cards">
+          <li data-feature-id="a5-haze"><article><h3><a href="cultivars/a5-haze/">A5 Haze</a></h3></article></li>
+          <li data-feature-id="killer-a5-haze"><article><h3><a href="cultivars/killer-a5-haze/">Killer A5 Haze</a></h3></article></li>
+          <li data-feature-id="thai-a5-haze"><article><h3><a href="cultivars/thai-a5-haze/">Thai A5 Haze</a></h3></article></li>
+        </ol>
+      </section>
+
+      <section class="editorial-home-section" aria-labelledby="home-explore-title">
+        <div class="editorial-home-heading"><h2 id="home-explore-title">品種を探す</h2><a href="topics/">テーマ別まとめ</a></div>
+        <nav class="editorial-home-entries" aria-label="テーマ・家系図">
+          <a href="topics/aromas/sweet/">香り <small>スイート</small></a>
+          <a href="topics/types/hybrid/">タイプ <small>ハイブリッド</small></a>
+          <a href="topics/breeders/ace-seeds/">育種元 <small>ACE Seeds</small></a>
+          <div><span>家系図</span><a href="family-tree/">系統から探す</a></div>
+        </nav>
+      </section>
 
       <!-- CSW_EVIDENCE_READING_GUIDE_V1_HOME_START -->
       <details class="home-section evidence-reading-guide" id="evidence-reading-guide" data-csw-evidence-reading-guide-v1>
