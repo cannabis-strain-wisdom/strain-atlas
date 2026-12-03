@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 168,
-    "sources": 313,
+    "cultivars": 169,
+    "sources": 314,
     "entities": 48
   },
   "explore": {
@@ -171,6 +171,7 @@
       "orange-bud",
       "pakistan-chitral-kush",
       "panama-haze",
+      "panama-x-bangi-haze",
       "purple-haze-x-malawi",
       "sour-stomper",
       "strawberry-cough",
@@ -42856,6 +42857,348 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "panama-x-bangi-haze",
+      "status": "review",
+      "name": "Panama x Bangi Haze",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "F1"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-panama-x-bangi-haze-20261125"
+        ],
+        "display": "Panama Goddess (10th generation) × Bangi Haze (8th generation)",
+        "parents": [
+          "Panama Goddess (10th generation)",
+          "Bangi Haze (8th generation)"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "ACE Seedsは、第10世代のPanama Goddessと第8世代のBangi Hazeとの交配と記しています。親株の個体同一性は推測しません。"
+        }
+      },
+      "relations": [
+        {
+          "entityId": "ace-seeds",
+          "roles": [
+            "breeder",
+            "seedCompany"
+          ],
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "ace-seeds-panama-x-bangi-haze-20261125"
+          ]
+        }
+      ],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "ace-seeds-panama-x-bangi-haze-20261125"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "フローラル",
+          "ムスキー",
+          "レモン系",
+          "甘いニンジン",
+          "アニスシード",
+          "インセンス"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "フローラル",
+            "ムスキー",
+            "レモン系",
+            "甘いニンジン",
+            "アニスシード",
+            "インセンス"
+          ],
+          "details": [
+            {
+              "rawMatch": "floral",
+              "reviewLabelJa": "フローラル",
+              "plainMeaningJa": "花のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "花"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "musky",
+              "reviewLabelJa": "ムスキー",
+              "plainMeaningJa": "ムスクのような重く甘い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "麝香"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "lemony",
+              "reviewLabelJa": "レモン系",
+              "plainMeaningJa": "レモンを思わせる柑橘系の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "レモン",
+                "柑橘"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "sweet carrots",
+              "reviewLabelJa": "甘いニンジン",
+              "plainMeaningJa": "甘さのあるニンジンを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ニンジン",
+                "甘い香り"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "aniseed",
+              "reviewLabelJa": "アニスシード",
+              "plainMeaningJa": "アニスの種のような甘いスパイス香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "アニス"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "incensey",
+              "reviewLabelJa": "インセンス",
+              "plainMeaningJa": "お香のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "お香"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "公式説明は花、ムスク、レモン、甘いニンジン、アニス、インセンスを挙げています。"
+        }
+      },
+      "terpenes": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-panama-x-bangi-haze-20261125"
+        ],
+        "items": [
+          "terpinolene",
+          "alpha-pinene",
+          "beta-myrcene",
+          "beta-pinene",
+          "cis-nerolidol",
+          "beta-caryophyllene",
+          "guaiol"
+        ],
+        "evidenceMode": "QUALITATIVE",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "qualitative-profile",
+          "items": [
+            {
+              "id": "cis-nerolidol",
+              "labelJa": "シス-ネロリドール",
+              "qualitativeLevel": "main",
+              "levelJa": "主要",
+              "sourceValueText": "33%",
+              "visualRole": "lead-primary",
+              "badge": "MAIN"
+            },
+            {
+              "id": "beta-caryophyllene",
+              "labelJa": "β-カリオフィレン",
+              "qualitativeLevel": "main",
+              "levelJa": "主要",
+              "sourceValueText": "25%",
+              "visualRole": "lead-primary",
+              "badge": "MAIN"
+            },
+            {
+              "id": "guaiol",
+              "labelJa": "グアイオール",
+              "qualitativeLevel": "main",
+              "levelJa": "主要",
+              "sourceValueText": "21%",
+              "visualRole": "lead-primary",
+              "badge": "MAIN"
+            },
+            {
+              "id": "terpinolene",
+              "labelJa": "テルピノレン",
+              "qualitativeLevel": "high",
+              "levelJa": "多い",
+              "sourceValueText": "40%",
+              "visualRole": "lead-secondary",
+              "badge": "HIGH"
+            },
+            {
+              "id": "alpha-pinene",
+              "labelJa": "α-ピネン",
+              "qualitativeLevel": "moderate",
+              "levelJa": "中程度",
+              "sourceValueText": "20%",
+              "visualRole": "support"
+            },
+            {
+              "id": "beta-myrcene",
+              "labelJa": "β-ミルセン",
+              "qualitativeLevel": "moderate",
+              "levelJa": "中程度",
+              "sourceValueText": "14%",
+              "visualRole": "support"
+            },
+            {
+              "id": "beta-pinene",
+              "labelJa": "β-ピネン",
+              "qualitativeLevel": "moderate",
+              "levelJa": "中程度",
+              "sourceValueText": "10%",
+              "visualRole": "support"
+            }
+          ],
+          "noteJa": "公式欄にはモノテルペンのテルピノレン40%、αピネン20%、βミルセン14%、βピネン10%と、セスキテルペンのcis-ネロリドール33%、βカリオフィレン25%、グアイオール21%が記されています。別々の構成比で、絶対濃度には換算しません。"
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "ace-seeds-panama-x-bangi-haze-20261125"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBG",
+              "label": "CBG",
+              "valueKind": "exact",
+              "value": 3,
+              "unit": "%",
+              "valueText": "3%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-panama-x-bangi-haze-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 18,
+              "maxValue": 21,
+              "unit": "%",
+              "valueText": "18〜21%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-panama-x-bangi-haze-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "origin": {
+        "status": "unknown",
+        "sourceRefs": []
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-panama-x-bangi-haze-20261125",
+          "ace-seeds-about-2026"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "ACE Seedsは2018年にこの交配を発表したと記しています。逆交配のBangi Haze x Panamaは親株の選択も異なる別版として区別します。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-panama-x-bangi-haze-20261125"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "公式説明では旺盛で茂った生長、豊かな分枝、密度の高い樹脂質の花が挙げられています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "ACE Seedsは、第10世代のPanama Goddessと第8世代のBangi Hazeとの交配と記しています。親株の個体同一性は推測しません。",
+          "history": "ACE Seedsは2018年にこの交配を発表したと記しています。逆交配のBangi Haze x Panamaは親株の選択も異なる別版として区別します。",
+          "aromaNote": "公式説明は花、ムスク、レモン、甘いニンジン、アニス、インセンスを挙げています。",
+          "terpeneNote": "公式欄にはモノテルペンのテルピノレン40%、αピネン20%、βミルセン14%、βピネン10%と、セスキテルペンのcis-ネロリドール33%、βカリオフィレン25%、グアイオール21%が記されています。別々の構成比で、絶対濃度には換算しません。",
+          "morphologyNote": "公式説明では旺盛で茂った生長、豊かな分枝、密度の高い樹脂質の花が挙げられています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/panama-x-bangi-haze/primary.webp",
+          "alt": "Panama x Bangi Hazeの公式形態記述に基づくAI生成参考画像の準備案",
+          "rights": "AI-generated original project reference; no ACE Seeds photograph reused.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-11-25",
+      "updatedAt": "2026-11-25",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -48738,6 +49081,27 @@
       "publisher": "ACE Seeds",
       "title": "Pakistan Chitral Kush official cultivar page",
       "url": "https://www.aceseeds.org/en/seeds/pakistan-chitral-kush-regular-seeds/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "breeder",
+        "classification",
+        "cannabinoids",
+        "aromas",
+        "terpenes",
+        "visualMorphology",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-25"
+    },
+    "ace-seeds-panama-x-bangi-haze-20261125": {
+      "schemaVersion": 1,
+      "id": "ace-seeds-panama-x-bangi-haze-20261125",
+      "publisher": "ACE Seeds",
+      "title": "Panama x Bangi Haze official cultivar page",
+      "url": "https://www.aceseeds.org/en/seeds/panama-bangi-haze-feminized-seeds/",
       "sourceType": "breederOfficial",
       "supports": [
         "identity",

@@ -826,6 +826,11 @@
       "strainId": "pakistan-chitral-kush",
       "state": "published",
       "publishedAt": "2026-12-02T16:52:26Z"
+    },
+    {
+      "strainId": "panama-x-bangi-haze",
+      "state": "published",
+      "publishedAt": "2026-12-03T09:01:17Z"
     }
   ]
 }
