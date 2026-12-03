@@ -836,6 +836,11 @@
       "strainId": "thai-a5-haze",
       "state": "published",
       "publishedAt": "2026-12-03T09:01:17Z"
+    },
+    {
+      "strainId": "green-poison",
+      "state": "published",
+      "publishedAt": "2026-12-03T09:01:17Z"
     }
   ]
 }

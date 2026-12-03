@@ -7,9 +7,9 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 170,
-    "sources": 315,
-    "entities": 48
+    "cultivars": 171,
+    "sources": 317,
+    "entities": 49
   },
   "explore": {
     "sativa": [
@@ -160,6 +160,7 @@
       "frisian-dew",
       "gorilla-glue-4-s1",
       "granny-candy",
+      "green-poison",
       "honduras-x-panama",
       "jack-47",
       "jager-s1",
@@ -43442,6 +43443,253 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "green-poison",
+      "status": "review",
+      "name": "Green Poison",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-green-poison-sws14-catalogue-2022-20261126",
+            "sweet-seeds-green-poison-sws14-catalogue-p45-20261126"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 30,
+            "indica": 70,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 30,
+              "indica": 70,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-green-poison-sws14-catalogue-p45-20261126",
+          "sweet-seeds-green-poison-sws14-catalogue-2022-20261126"
+        ],
+        "display": "",
+        "parents": []
+      },
+      "relations": [
+        {
+          "entityId": "sweet-seeds",
+          "roles": [
+            "breeder",
+            "seedCompany"
+          ],
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-green-poison-sws14-catalogue-p45-20261126"
+          ]
+        }
+      ],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sweet-seeds-green-poison-sws14-catalogue-2022-20261126"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "スイート",
+          "スカンク"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "スイート",
+            "スカンク"
+          ],
+          "details": [
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "skunk",
+              "reviewLabelJa": "スカンク",
+              "plainMeaningJa": "スカンク系を思わせる強い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "スカンク系"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "公式は強い甘さとスカンク系の背景を持つ香りと説明しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-green-poison-sws14-catalogue-p45-20261126"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 15,
+              "maxValue": 20,
+              "unit": "%",
+              "valueText": "15〜20%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-green-poison-sws14-catalogue-p45-20261126"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "range",
+              "minValue": 0.9,
+              "maxValue": 0.9,
+              "unit": "%",
+              "valueText": "0.9〜0.9%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-green-poison-sws14-catalogue-p45-20261126"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "origin": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-green-poison-sws14-catalogue-p45-20261126",
+          "sweet-seeds-green-poison-sws14-catalogue-2022-20261126"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sweet Seedsが原種の光周期品種SWS14として紹介しています。自動開花型などの派生品種とは区別します。"
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-green-poison-sws14-catalogue-2022-20261126"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sweet Seedsの公式カタログは受賞の多い品種として紹介し、受賞一覧に2011年のベスト・インディカ部門1位を掲載しています。主催団体側の独立記録はこの調査では確認していません。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-green-poison-sws14-catalogue-2022-20261126"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "公式は勢いのある成長、開花期に増える大きな花、花と樹脂の多さを説明しています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "origin": "Sweet Seedsが原種の光周期品種SWS14として紹介しています。自動開花型などの派生品種とは区別します。",
+          "history": "Sweet Seedsの公式カタログは受賞の多い品種として紹介し、受賞一覧に2011年のベスト・インディカ部門1位を掲載しています。主催団体側の独立記録はこの調査では確認していません。",
+          "aromaNote": "公式は強い甘さとスカンク系の背景を持つ香りと説明しています。",
+          "morphologyNote": "公式は勢いのある成長、開花期に増える大きな花、花と樹脂の多さを説明しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/green-poison/primary.webp",
+          "alt": "Green Poison SWS14の公式形態記述に基づくAI生成植物参考画像",
+          "rights": "Original AI-generated project reference; no breeder photograph copied.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-11-26",
+      "updatedAt": "2026-11-26",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -49380,6 +49628,48 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-11-25"
+    },
+    "sweet-seeds-green-poison-sws14-catalogue-2022-20261126": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-green-poison-sws14-catalogue-2022-20261126",
+      "publisher": "Sweet Seeds",
+      "title": "2022 English Collection — Green Poison® original SWS14, printed page 37 and awards appendix",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#search=Green%20Poison",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "classification",
+        "ratio",
+        "aroma",
+        "morphology",
+        "history",
+        "awards",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-26"
+    },
+    "sweet-seeds-green-poison-sws14-catalogue-p45-20261126": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-green-poison-sws14-catalogue-p45-20261126",
+      "publisher": "Sweet Seeds",
+      "title": "2024 Spanish Collection — Green Poison® original SWS14, printed page 45",
+      "url": "https://sweetseeds.es/upload/catalogos/2024/es.pdf#search=Green%20Poison",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "classification",
+        "ratio",
+        "cannabinoids",
+        "aroma",
+        "morphology",
+        "history",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-26"
     }
   },
   "entities": {
@@ -49969,6 +50259,18 @@
       "checkedAt": "2026-09-24",
       "updatedAt": "2026-09-24",
       "note": "California seed company. In this stock transaction the entity is introduced only for the breeder-qualified Fire OG record; Tahoe/SFV root clones are not attributed to it as original creations."
+    },
+    "sweet-seeds": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds",
+      "name": "Sweet Seeds",
+      "roles": [
+        "breeder",
+        "seedCompany"
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "note": "First-party source: Sweet Seeds, 2022 Collection (English), p. 37 (Green Poison, SWS14), https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=37. The catalogue identifies Green Poison as a variety developed by Sweet Seeds."
     }
   }
 }
