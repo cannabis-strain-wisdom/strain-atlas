@@ -831,6 +831,11 @@
       "strainId": "panama-x-bangi-haze",
       "state": "published",
       "publishedAt": "2026-12-03T09:01:17Z"
+    },
+    {
+      "strainId": "thai-a5-haze",
+      "state": "published",
+      "publishedAt": "2026-12-03T09:01:17Z"
     }
   ]
 }

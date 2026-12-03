@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 169,
-    "sources": 314,
+    "cultivars": 170,
+    "sources": 315,
     "entities": 48
   },
   "explore": {
@@ -177,6 +177,7 @@
       "strawberry-cough",
       "super-malawi-haze",
       "t-1000-s1",
+      "thai-a5-haze",
       "think-fast",
       "trainwreck-s1",
       "tropicanna-banana"
@@ -43199,6 +43200,248 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "thai-a5-haze",
+      "status": "review",
+      "name": "Thai A5 Haze",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "other"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-thai-a5-haze-20261125"
+        ],
+        "display": "Thai Chiang Mai × A5 Haze (Northern Lights #5 × Original Haze male A)",
+        "parents": [
+          "Thai Chiang Mai",
+          "A5 Haze"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "ACE Seedsは、Thai Chiang MaiとA5 Haze（Northern Lights #5とOriginal Hazeの雄株Aによる系統）との交配と記しています。親株の個体同一性は推測しません。"
+        }
+      },
+      "relations": [
+        {
+          "entityId": "ace-seeds",
+          "roles": [
+            "breeder",
+            "seedCompany"
+          ],
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "ace-seeds-thai-a5-haze-20261125"
+          ]
+        }
+      ],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "ace-seeds-thai-a5-haze-20261125"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "インセンス"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "インセンス"
+          ],
+          "details": [
+            {
+              "rawMatch": "incense",
+              "reviewLabelJa": "インセンス",
+              "plainMeaningJa": "お香のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "お香"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "公式説明は、革・レバー・インセンス寄りの個体と、桃・アプリコット・花・ムスク寄りの個体を区別しています。すべての個体に同じ香りが現れるとはしていません。"
+        }
+      },
+      "terpenes": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-thai-a5-haze-20261125"
+        ],
+        "items": [
+          "beta-myrcene"
+        ],
+        "evidenceMode": "QUALITATIVE",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "qualitative-profile",
+          "items": [
+            {
+              "id": "beta-myrcene",
+              "labelJa": "β-ミルセン",
+              "qualitativeLevel": "very-high",
+              "levelJa": "非常に多い",
+              "visualRole": "lead-primary",
+              "badge": "MAIN"
+            }
+          ],
+          "noteJa": "公式欄はβミルセンが非常に多いと記します。テルピノレンなどは表現型で変動し、複数の分析図版の値を単一の品種値にまとめません。"
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "ace-seeds-thai-a5-haze-20261125"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 13.5,
+              "maxValue": 19.45,
+              "unit": "%",
+              "valueText": "13.5〜19.45%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-thai-a5-haze-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "range",
+              "minValue": 0.03,
+              "maxValue": 0.04,
+              "unit": "%",
+              "valueText": "0.03〜0.04%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-thai-a5-haze-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBG",
+              "label": "CBG",
+              "valueKind": "range",
+              "minValue": 0.89,
+              "maxValue": 0.93,
+              "unit": "%",
+              "valueText": "0.89〜0.93%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ace-seeds-thai-a5-haze-20261125"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "origin": {
+        "status": "unknown",
+        "sourceRefs": []
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-thai-a5-haze-20261125",
+          "ace-seeds-about-2026"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "ACE SeedsはA5 Haze母株を共有したKarmaとYo Sammyへの謝意を記し、2022年の展開を説明しています。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ace-seeds-thai-a5-haze-20261125"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "公式には分枝が多くしなやかで、細い葉と中程度から長い節間をもつ構造と記されています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "ACE Seedsは、Thai Chiang MaiとA5 Haze（Northern Lights #5とOriginal Hazeの雄株Aによる系統）との交配と記しています。親株の個体同一性は推測しません。",
+          "history": "ACE SeedsはA5 Haze母株を共有したKarmaとYo Sammyへの謝意を記し、2022年の展開を説明しています。",
+          "aromaNote": "公式説明は、革・レバー・インセンス寄りの個体と、桃・アプリコット・花・ムスク寄りの個体を区別しています。すべての個体に同じ香りが現れるとはしていません。",
+          "terpeneNote": "公式欄はβミルセンが非常に多いと記します。テルピノレンなどは表現型で変動し、複数の分析図版の値を単一の品種値にまとめません。",
+          "morphologyNote": "公式には分枝が多くしなやかで、細い葉と中程度から長い節間をもつ構造と記されています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/thai-a5-haze/primary.webp",
+          "alt": "Thai A5 Hazeの公式形態記述に基づくAI生成参考画像の準備案",
+          "rights": "AI-generated original project reference; no ACE Seeds photograph reused.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-11-25",
+      "updatedAt": "2026-11-25",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -49102,6 +49345,27 @@
       "publisher": "ACE Seeds",
       "title": "Panama x Bangi Haze official cultivar page",
       "url": "https://www.aceseeds.org/en/seeds/panama-bangi-haze-feminized-seeds/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "breeder",
+        "classification",
+        "cannabinoids",
+        "aromas",
+        "terpenes",
+        "visualMorphology",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-25"
+    },
+    "ace-seeds-thai-a5-haze-20261125": {
+      "schemaVersion": 1,
+      "id": "ace-seeds-thai-a5-haze-20261125",
+      "publisher": "ACE Seeds",
+      "title": "Thai A5 Haze official cultivar page",
+      "url": "https://www.aceseeds.org/en/seeds/thai-a5-haze-feminized-seeds/",
       "sourceType": "breederOfficial",
       "supports": [
         "identity",
