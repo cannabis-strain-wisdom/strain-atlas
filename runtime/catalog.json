@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 176,
-    "sources": 327,
+    "cultivars": 177,
+    "sources": 329,
     "entities": 49
   },
   "explore": {
@@ -154,6 +154,7 @@
       "bubblegum-s1",
       "chemdog-d-s1",
       "cherry-pie-s1",
+      "cream-47",
       "cream-caramel",
       "critical-mass",
       "durban-poison-s1",
@@ -44924,6 +44925,224 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "cream-47",
+      "status": "review",
+      "name": "Cream 47",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-cream-47-sws26-catalogue-2024"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 50,
+            "indica": 50,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 50,
+              "indica": 50,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-cream-47-sws26-catalogue-2024"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元によると、Cream Caramel（SWS04）と選抜したAK 47のクローンの交配です。選抜株の個体IDは未確認です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sweet-seeds-cream-47-sws26-catalogue-2022"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "スイート",
+          "アーシー",
+          "腐植土"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "スイート",
+            "アーシー",
+            "腐植土"
+          ],
+          "details": [
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "earthy",
+              "reviewLabelJa": "アーシー",
+              "plainMeaningJa": "土っぽい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "土"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "humus",
+              "reviewLabelJa": "腐植土",
+              "plainMeaningJa": "落ち葉などが分解してできた腐植土を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "腐植土"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は、強い甘さの奥に土や腐植土を思わせる香りがあると記載しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-cream-47-sws26-catalogue-2024"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.9,
+              "unit": "%",
+              "valueText": "0.9%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-cream-47-sws26-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 21,
+              "unit": "%",
+              "valueText": "21%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-cream-47-sws26-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-cream-47-sws26-catalogue-2024"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元によると、Cream Caramel（SWS04）と選抜したAK 47のクローンの交配です。選抜株の個体IDは未確認です。",
+          "aromaNote": "育種元は、強い甘さの奥に土や腐植土を思わせる香りがあると記載しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/cream-47/primary.webp",
+          "alt": "Cream 47の育種元の形態記述をもとにしたAI参考画像の準備案",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -51085,6 +51304,43 @@
         "aroma",
         "morphology",
         "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-cream-47-sws26-catalogue-2024": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-cream-47-sws26-catalogue-2024",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2024 Spanish collection, Cream 47 SWS26, p. 54",
+      "url": "https://sweetseeds.es/upload/catalogos/2024/es.pdf#page=54",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "classification",
+        "ratio",
+        "cannabinoids",
+        "morphology",
+        "lineage",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-cream-47-sws26-catalogue-2022": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-cream-47-sws26-catalogue-2022",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2022 English collection, Cream 47 SWS26, p. 40",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=40",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "aroma",
+        "lineage",
+        "morphology",
+        "breeder"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
