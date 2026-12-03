@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 172,
-    "sources": 320,
+    "cultivars": 173,
+    "sources": 321,
     "entities": 49
   },
   "explore": {
@@ -155,6 +155,7 @@
       "critical-mass",
       "durban-poison-s1",
       "early-skunk",
+      "euforia",
       "f1-durb-s1",
       "freakshow",
       "frisian-dew",
@@ -44012,6 +44013,290 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "euforia",
+      "status": "review",
+      "name": "Euforia",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "display": "",
+        "parents": []
+      },
+      "relations": [
+        {
+          "entityId": "dutch-passion",
+          "roles": [
+            "breeder",
+            "seedCompany"
+          ],
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "dutch-passion-euforia-20261126"
+          ]
+        }
+      ],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "dutch-passion-euforia-20261126"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "パングェント",
+          "アーシー",
+          "パイニー",
+          "フルーティー",
+          "スパイシー",
+          "スカンク",
+          "シトラス",
+          "ウッディ"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "パングェント",
+            "アーシー",
+            "パイニー",
+            "フルーティー",
+            "スパイシー",
+            "スカンク",
+            "シトラス",
+            "ウッディ"
+          ],
+          "details": [
+            {
+              "rawMatch": "pungent",
+              "reviewLabelJa": "パングェント",
+              "plainMeaningJa": "ツンと強い香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "刺激"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "earthy",
+              "reviewLabelJa": "アーシー",
+              "plainMeaningJa": "土っぽい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "土"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "piney",
+              "reviewLabelJa": "パイニー",
+              "plainMeaningJa": "松のような樹木香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "松"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "fruity",
+              "reviewLabelJa": "フルーティー",
+              "plainMeaningJa": "果実全般を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "果実"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "spicy",
+              "reviewLabelJa": "スパイシー",
+              "plainMeaningJa": "香辛料のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "香辛料"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "skunk",
+              "reviewLabelJa": "スカンク",
+              "plainMeaningJa": "スカンク系を思わせる強い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "スカンク系"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "citrus",
+              "reviewLabelJa": "シトラス",
+              "plainMeaningJa": "柑橘類を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "woody",
+              "reviewLabelJa": "ウッディ",
+              "plainMeaningJa": "木のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "木"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "公式は強くパングェントな香りに、アーシー、パイニー、フルーティー、スパイシー、スカンク系の要素を挙げています。シトラスやウッディーな印象は一部の表現型に限るとしています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "dutch-passion-euforia-20261126"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "maximum",
+              "boundaryValue": 20,
+              "unit": "%",
+              "valueText": "最大20%",
+              "confidence": "B",
+              "sourceRefs": [
+                "dutch-passion-euforia-20261126"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 20,
+              "unit": "%",
+              "valueText": "約20%",
+              "confidence": "B",
+              "sourceRefs": [
+                "dutch-passion-euforia-20261126"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "origin": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-euforia-20261126"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Dutch PassionはEuforiaをSkunk系統の自社カタログ品種として紹介しています。"
+        }
+      },
+      "history": {
+        "status": "disputed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-euforia-20261126"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Dutch PassionはEuforiaを1990年代のSkunk選抜で見いだされた品種とし、1996年に開発されたと説明しています。受賞歴の説明は本文がHTCC 1999年1位、一覧が同年2位としており、順位は一致しません。別の記載ではHighLife Cup 2002年1位です。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-euforia-20261126"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "公式は長く樹脂に覆われた花、樹脂の厚い層、大きく塊状の花を説明しています。長い枝も特徴として挙げています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "origin": "Dutch PassionはEuforiaをSkunk系統の自社カタログ品種として紹介しています。",
+          "history": "Dutch PassionはEuforiaを1990年代のSkunk選抜で見いだされた品種とし、1996年に開発されたと説明しています。受賞歴の説明は本文がHTCC 1999年1位、一覧が同年2位としており、順位は一致しません。別の記載ではHighLife Cup 2002年1位です。",
+          "aromaNote": "公式は強くパングェントな香りに、アーシー、パイニー、フルーティー、スパイシー、スカンク系の要素を挙げています。シトラスやウッディーな印象は一部の表現型に限るとしています。",
+          "morphologyNote": "公式は長く樹脂に覆われた花、樹脂の厚い層、大きく塊状の花を説明しています。長い枝も特徴として挙げています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/euforia/primary.webp",
+          "alt": "Euforiaの公式形態記述に基づくAI生成植物参考画像",
+          "rights": "Original AI-generated project reference; no breeder photograph copied.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-11-26",
+      "updatedAt": "2026-11-26",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -50045,6 +50330,28 @@
         "history",
         "awards",
         "identity"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-11-26"
+    },
+    "dutch-passion-euforia-20261126": {
+      "schemaVersion": 1,
+      "id": "dutch-passion-euforia-20261126",
+      "publisher": "Dutch Passion",
+      "title": "Euforia® feminised seeds",
+      "url": "https://dutch-passion.com/en/cannabis-seeds/euforia",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "classification",
+        "cannabinoids",
+        "aroma",
+        "flavor",
+        "history",
+        "morphology",
+        "cultivation",
+        "awards"
       ],
       "publishedAt": null,
       "checkedAt": "2026-11-26"

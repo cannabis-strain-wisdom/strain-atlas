@@ -846,6 +846,11 @@
       "strainId": "liberty-haze",
       "state": "published",
       "publishedAt": "2026-12-03T09:01:17Z"
+    },
+    {
+      "strainId": "euforia",
+      "state": "published",
+      "publishedAt": "2026-12-03T09:01:17Z"
     }
   ]
 }
