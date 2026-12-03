@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 174,
-    "sources": 323,
+    "cultivars": 175,
+    "sources": 326,
     "entities": 49
   },
   "explore": {
@@ -148,6 +148,7 @@
     "unclassified": [
       "amnesia-lemon",
       "big-bud",
+      "big-foot",
       "bubba-kush-s1",
       "bubblegum-s1",
       "chemdog-d-s1",
@@ -44509,6 +44510,229 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "big-foot",
+      "status": "review",
+      "name": "Big Foot",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-big-foot-sws36-catalogue-2024"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 50,
+            "indica": 50,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 50,
+              "indica": 50,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "display": "",
+        "parents": []
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sweet-seeds-big-foot-sws36-catalogue-2022"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "スイート",
+          "フルーティー",
+          "スパイシー"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "スイート",
+            "フルーティー",
+            "スパイシー"
+          ],
+          "details": [
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "fruity",
+              "reviewLabelJa": "フルーティー",
+              "plainMeaningJa": "果実全般を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "果実"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "spicy",
+              "reviewLabelJa": "スパイシー",
+              "plainMeaningJa": "香辛料のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "香辛料"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は、フルーティーな甘さの奥にスパイスを思わせる香りがあると記載しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-big-foot-sws36-catalogue-2024"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.7,
+              "unit": "%",
+              "valueText": "0.7%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-big-foot-sws36-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 18,
+              "maxValue": 22,
+              "unit": "%",
+              "valueText": "18〜22%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-big-foot-sws36-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-big-foot-sws36-awards-2022"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元の記録では、2017年にボゴタで開かれた第3回コパ・デル・レイで、インディカ部門3位に入っています。部門名は品種のタイプ判定とは別です。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-big-foot-sws36-catalogue-2024"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "history": "育種元の記録では、2017年にボゴタで開かれた第3回コパ・デル・レイで、インディカ部門3位に入っています。部門名は品種のタイプ判定とは別です。",
+          "aromaNote": "育種元は、フルーティーな甘さの奥にスパイスを思わせる香りがあると記載しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/big-foot/primary.webp",
+          "alt": "Big Footの公式形態記述をもとにしたAI参考画像の準備案",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -50603,6 +50827,52 @@
         "classification",
         "ratio",
         "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-big-foot-sws36-catalogue-2024": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-big-foot-sws36-catalogue-2024",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2024 Spanish collection, Big Foot SWS36, p. 48",
+      "url": "https://sweetseeds.es/upload/catalogos/2024/es.pdf#search=Big%20Foot",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "classification",
+        "ratio",
+        "cannabinoids",
+        "morphology",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-big-foot-sws36-catalogue-2022": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-big-foot-sws36-catalogue-2022",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2022 English collection, Big Foot SWS36, p. 40",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#search=Big%20Foot",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "aroma"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-big-foot-sws36-awards-2022": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-big-foot-sws36-awards-2022",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2022 English collection, Big Foot award appendix p. 58",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=58",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "history"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
