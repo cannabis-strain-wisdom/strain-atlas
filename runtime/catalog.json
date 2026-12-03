@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 175,
-    "sources": 326,
+    "cultivars": 176,
+    "sources": 327,
     "entities": 49
   },
   "explore": {
@@ -149,6 +149,7 @@
       "amnesia-lemon",
       "big-bud",
       "big-foot",
+      "black-jack",
       "bubba-kush-s1",
       "bubblegum-s1",
       "chemdog-d-s1",
@@ -44733,6 +44734,196 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "black-jack",
+      "status": "review",
+      "name": "Black Jack",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-black-jack-sws01-catalogue-2024"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 50,
+            "indica": 50,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 50,
+              "indica": 50,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-black-jack-sws01-catalogue-2024"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sweet Seeds公式2024年カタログは、Black Jack（SWS01）の親系統としてBlack Domina’98とJack Hererを記載しています。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-black-jack-sws01-catalogue-2024"
+        ],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-black-jack-sws01-catalogue-2024"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 1,
+              "unit": "%",
+              "valueText": "1%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-black-jack-sws01-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 16,
+              "maxValue": 21,
+              "unit": "%",
+              "valueText": "16〜21%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-black-jack-sws01-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-black-jack-sws01-catalogue-2024"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sweet Seedsの公式記録ではBlack Jack（SWS01）をBlack Domina’98とJack Hererの交配として説明しています。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-black-jack-sws01-catalogue-2024"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Sweet Seeds公式2024年カタログは、Black Jack（SWS01）の親系統としてBlack Domina’98とJack Hererを記載しています。",
+          "history": "Sweet Seedsの公式記録ではBlack Jack（SWS01）をBlack Domina’98とJack Hererの交配として説明しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/black-jack/primary.webp",
+          "alt": "Black Jackの公式形態記述を参考にしたAI参考画像の準備案",
+          "rights": "AI project reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -50872,6 +51063,27 @@
       "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=58",
       "sourceType": "breederOfficial",
       "supports": [
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-black-jack-sws01-catalogue-2024": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-black-jack-sws01-catalogue-2024",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2024 Spanish Collection, Black Jack SWS01, printed p. 48",
+      "url": "https://sweetseeds.es/upload/catalogos/2024/es.pdf#search=Black%20Jack",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "cannabinoids",
+        "aroma",
+        "morphology",
         "history"
       ],
       "publishedAt": null,
