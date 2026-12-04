@@ -47,6 +47,18 @@ jobs:
           install -m 0644 production/publication.json _site/production/publication.json
           rsync -a assets/ _site/assets/
 
+          test -d news && test ! -L news
+          test -f news/index.html && test ! -L news/index.html
+          install -D -m 0644 news/index.html _site/news/index.html
+          for page in news/*/index.html; do
+            test -f "$page" && test ! -L "$page" || continue
+            directory=${page%/index.html}
+            test ! -L "$directory" || continue
+            slug=${directory#news/}
+            [[ "$slug" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]] || continue
+            install -D -m 0644 "$page" "_site/$page"
+          done
+
           # Crawlers do not reliably render SVG card images. Convert only SVG
           # primary images into WebP inside the existing allowed asset tree.
           node .github/scripts/render-share-images-v1.mjs \
@@ -194,6 +206,10 @@ jobs:
           while IFS= read -r file; do
             case "$file" in
               _site/.nojekyll|_site/index.html|_site/latest/index.html|_site/all/index.html|_site/family-tree/index.html|_site/home-search.js|_site/app.min.js|_site/presentation-contract-v1.js|_site/name-relationships-v1.js|_site/family-tree-v1.js|_site/detail-interaction-v1.js|_site/detail-share-v2.js|_site/styles.min.css|_site/site-updates.json|_site/runtime/catalog.json|_site/production/publication.json|_site/robots.txt|_site/sitemap.xml|_site/search-surface-manifest.json|_site/cultivars/index.html|_site/cultivars/*/index.html|_site/topics/index.html|_site/topics/aromas/*/index.html|_site/topics/types/*/index.html|_site/topics/breeders/*/index.html|_site/assets/cultivars/*.webp|_site/assets/cultivars/*.svg|_site/assets/ogp/cannabis-strain-wisdom-v3.jpg) ;;
+              _site/news/index.html) ;;
+              _site/news/*/index.html)
+                [[ "$file" =~ ^_site/news/[a-z0-9]+(-[a-z0-9]+)*/index\.html$ ]] || { echo "Unexpected Pages news artifact: $file" >&2; exit 1; }
+                ;;
               *) echo "Unexpected Pages artifact: $file" >&2; exit 1 ;;
             esac
           done < <(find _site -type f -print | sort)
