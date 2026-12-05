@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 178,
-    "sources": 330,
+    "cultivars": 179,
+    "sources": 331,
     "entities": 49
   },
   "explore": {
@@ -154,6 +154,7 @@
       "bubblegum-s1",
       "chemdog-d-s1",
       "cherry-pie-s1",
+      "cookies-kush",
       "cream-47",
       "cream-caramel",
       "critical-kush",
@@ -45428,6 +45429,101 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "cookies-kush",
+      "status": "review",
+      "name": "Cookies Kush",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-cookies-kush-official-profile"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Girl Scout Cookies × OG Kush。クローンと個体IDは未確認。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Girl Scout Cookies × OG Kush。クローンと個体IDは未確認。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/cookies-kush/primary.webp",
+          "alt": "Cookies Kushの公式カタログ掲載個体の花房記述に基づくAI参考画像",
+          "rights": "Original AI reference using an observation-only description. No source photograph is copied, republished or provided to the generator.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -51648,6 +51744,25 @@
         "visual",
         "cannabinoids",
         "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-cookies-kush-official-profile": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-cookies-kush-official-profile",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm: Cookies Kush",
+      "url": "https://www.barneysfarm.com/cookies-kush-20",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "flavor",
+        "aroma",
+        "cannabinoids"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
