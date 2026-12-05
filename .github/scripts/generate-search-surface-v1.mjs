@@ -128,6 +128,10 @@ function topicIndexGroups(rows) {
   }).join('');
 }
 
+function topBreadcrumb(href) {
+  return `<nav class="list-breadcrumb" aria-label="パンくず"><a href="${href}">図鑑トップ</a></nav>`;
+}
+
 function topicPage(title, urlPath, rows, { index = false } = {}) {
   const canonical = new URL(urlPath, siteRoot).href;
   const robots = indexing === 'open' ? 'index,follow' : 'noindex,nofollow,noarchive';
@@ -141,10 +145,11 @@ function topicPage(title, urlPath, rows, { index = false } = {}) {
   <meta name="description" content="${escapeHtml(title)}。${escapeHtml(topicNotice)}">
   <link rel="canonical" href="${escapeHtml(canonical)}">
   <title>${escapeHtml(title)} | Cannabis Strain Wisdom</title>
-  <style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#06100c;color:#e7eee9;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}main{width:min(760px,calc(100% - 32px));margin:auto;padding:38px 0 54px}a{color:#e7cc78;overflow-wrap:anywhere}h1{color:#d8bd62;font-size:clamp(1.7rem,6vw,2.8rem)}.card-stack{display:grid;gap:9px;list-style:none;margin:0;padding:0}.theme-card{grid-template-columns:minmax(0,1fr) auto;background:radial-gradient(ellipse at top right,color-mix(in srgb,var(--theme-glow,transparent) 40%,transparent),transparent 70%),#101c16}.theme-card span{color:#bdc7be;white-space:nowrap}nav{margin-top:32px}p{color:#b9c8bc}${verticalCardStyles}</style>
+  <style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#06100c;color:#e7eee9;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}main{width:min(760px,calc(100% - 32px));margin:auto;padding:38px 0 54px}a{color:#e7cc78;overflow-wrap:anywhere}h1{color:#d8bd62;font-size:clamp(1.7rem,6vw,2.8rem)}.card-stack{display:grid;gap:9px;list-style:none;margin:0;padding:0}.theme-card{grid-template-columns:minmax(0,1fr) auto;background:radial-gradient(ellipse at top right,color-mix(in srgb,var(--theme-glow,transparent) 40%,transparent),transparent 70%),#101c16}.theme-card span{color:#bdc7be;white-space:nowrap}nav{margin-top:32px}.list-breadcrumb{margin:0;font-size:.9rem}p{color:#b9c8bc}${verticalCardStyles}</style>
 </head>
 <body>
   <main>
+    ${topBreadcrumb(index ? "../" : "../../../")}
     <h1>${escapeHtml(title)}</h1>
     <p>${topicNotice}</p>
     <p>${rows.length}件${index ? 'のまとめページ' : 'の品種'}</p>
@@ -416,7 +421,8 @@ function routeShell(route, title, hiddenSection) {
   fs.writeFileSync(path.join(directory, 'index.html'), html);
   return html;
 }
-let catalogPage = routeShell('all', 'すべての品種', '.latest-section');
+let catalogPage = routeShell('all', 'すべての品種', '.latest-section')
+  .replace('<main class="shell">', `<main class="shell">\n    ${topBreadcrumb('./')}`);
 routeShell('latest', '新着の品種', '.all-cultivars-section');
 const familyPage = routeShell('family-tree', '系統から探す', '.all-cultivars-section')
   .replace('<main class="shell">', `<main class="shell" id="family-tree-page">
@@ -454,6 +460,7 @@ catalogPage = catalogPage.replace('</head>', `<script id="csw-route-family-entry
   const excerpts = JSON.stringify(Object.fromEntries(cultivars.map(row => [row.id, cardExcerpt(row.cultivar)]).filter(([, excerpt]) => excerpt))).replaceAll('<', '\\u003c');
   catalogPage = catalogPage.replace('</head>', `<style>
 ${verticalCardStyles}
+.list-breadcrumb{margin:0 0 .75rem;font-size:.9rem}
 #cultivar-grid{grid-template-columns:minmax(0,1fr)}
 #cultivar-grid .list-card{display:grid;min-height:0;overflow:hidden}
 #cultivar-grid .list-card .tile-copy{min-width:0;padding:0}
