@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 179,
-    "sources": 331,
+    "cultivars": 180,
+    "sources": 334,
     "entities": 49
   },
   "explore": {
@@ -159,6 +159,7 @@
       "cream-caramel",
       "critical-kush",
       "critical-mass",
+      "crystal-candy",
       "durban-poison-s1",
       "early-skunk",
       "euforia",
@@ -45524,6 +45525,265 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "crystal-candy",
+      "status": "review",
+      "name": "Crystal Candy",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-crystal-candy-sws58-catalogue-2024"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 40,
+            "indica": 60,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 40,
+              "indica": 60,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "display": "",
+        "parents": []
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sweet-seeds-crystal-candy-sws58-catalogue-2022"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "スイート",
+          "フルーティー",
+          "チューインガム",
+          "フルーツゼリー菓子",
+          "酸味のあるイチゴ",
+          "熟したメロン"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "スイート",
+            "フルーティー",
+            "チューインガム",
+            "フルーツゼリー菓子",
+            "酸味のあるイチゴ",
+            "熟したメロン"
+          ],
+          "details": [
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "fruity",
+              "reviewLabelJa": "フルーティー",
+              "plainMeaningJa": "果実全般を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "果実"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "chewing gum",
+              "reviewLabelJa": "チューインガム",
+              "plainMeaningJa": "チューインガムを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "チューインガム"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "fruit jellies",
+              "reviewLabelJa": "フルーツゼリー菓子",
+              "plainMeaningJa": "果物風味のゼリー菓子を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "フルーツゼリー菓子"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "acid strawberry",
+              "reviewLabelJa": "酸味のあるイチゴ",
+              "plainMeaningJa": "酸味のあるイチゴを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "イチゴ"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "mature melon",
+              "reviewLabelJa": "熟したメロン",
+              "plainMeaningJa": "熟したメロンを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "メロン"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元によると、甘い果実の香りに、ガムや果物風味のゼリー菓子、酸味のあるイチゴ、熟したメロンを思わせる香りが混じります。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-crystal-candy-sws58-catalogue-2024"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.3,
+              "unit": "%",
+              "valueText": "0.3%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-crystal-candy-sws58-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 15,
+              "maxValue": 21,
+              "unit": "%",
+              "valueText": "15〜21%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-crystal-candy-sws58-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-crystal-candy-sws58-awards-2022"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元の記録では、2017年の Spannabis Champions Cup で Best Indica 部門1位。部門名はTYPE判定には使いません。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-crystal-candy-sws58-catalogue-2024"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "history": "育種元の記録では、2017年の Spannabis Champions Cup で Best Indica 部門1位。部門名はTYPE判定には使いません。",
+          "aromaNote": "育種元によると、甘い果実の香りに、ガムや果物風味のゼリー菓子、酸味のあるイチゴ、熟したメロンを思わせる香りが混じります。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/crystal-candy/primary.webp",
+          "alt": "Crystal Candyの育種元の形態記述をもとにしたAI参考画像の準備案",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -51763,6 +52023,56 @@
         "flavor",
         "aroma",
         "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-crystal-candy-sws58-catalogue-2024": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-crystal-candy-sws58-catalogue-2024",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2024 Spanish collection, Crystal Candy SWS58, p. 52",
+      "url": "https://sweetseeds.es/upload/catalogos/2024/es.pdf#page=52",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "classification",
+        "ratio",
+        "cannabinoids",
+        "morphology",
+        "lineage",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-crystal-candy-sws58-catalogue-2022": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-crystal-candy-sws58-catalogue-2022",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2022 English collection, Crystal Candy SWS58, p. 42",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=42",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "aroma",
+        "lineage",
+        "morphology",
+        "breeder"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-crystal-candy-sws58-awards-2022": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-crystal-candy-sws58-awards-2022",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2022 English collection, Crystal Candy award appendix p. 57",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=57&search=Crystal%20Candy",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "history"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
