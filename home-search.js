@@ -57,7 +57,6 @@
     }
   };
   const latestCards = document.getElementById('home-latest-cards');
-  const featureCards = document.getElementById('home-feature-cards');
   const safeId = value => typeof value === 'string' && /^[a-z0-9-]+$/.test(value);
   const text = value => typeof value === 'string' ? value.trim() : '';
   const el = (tag, value) => {
@@ -84,13 +83,14 @@
     const published = publication.entries.map((entry, index) => ({ entry, index }))
       .filter(({ entry }) => entry?.state === 'published' && byId.has(entry.strainId))
       .sort(latestOrder);
-    const publishedIds = new Set(published.map(({ entry }) => entry.strainId));
+    document.getElementById('home-cultivar-count').textContent = new Set(published.map(({ entry }) => entry.strainId)).size;
+    document.getElementById('home-count-metric').hidden = false;
     published.slice(0, 3).forEach(({ entry }, index) => {
       const item = byId.get(entry.strainId);
       const li = el('li');
       const card = el('article');
       const link = el('a');
-      link.className = 'editorial-home-card' + (index === 0 ? ' is-cover' : '');
+      link.className = 'editorial-home-card';
       link.href = 'cultivars/' + item.id + '/';
       const copy = el('div');
       const headline = el('h3', item.name);
@@ -100,20 +100,23 @@
         copy.append(date);
       }
       copy.append(headline);
-      const history = publishedHistory(item);
-      const imagePath = item.visuals?.find(image => /^assets\/cultivars\/[a-z0-9/_\-.]+\.(webp|svg)$/i.test(image?.src || '') && !image.src.includes('..'))?.src;
-      if (history && imagePath) {
+      const history = publishedHistory(item) || text(item.publicContent?.ja?.lineageNote);
+      if (history) {
+        const excerpt = el('p', history.replace(/\s+/g, ' '));
+        excerpt.className = 'editorial-home-excerpt';
+        copy.append(excerpt);
+      }
+      const visuals = item.visuals || [];
+      const primary = visuals.find(image => image?.role === 'primary') || visuals[0];
+      const imagePath = primary?.src || '';
+      if (/^assets\/cultivars\/[a-z0-9/_\-.]+\.(webp|svg)$/i.test(imagePath) && !imagePath.includes('..')) {
         link.classList.add('has-image');
         const image = el('img');
         image.alt = '';
         image.decoding = 'async';
         if (index !== 0) image.loading = 'lazy';
-        const excerpt = el('p', history);
-        excerpt.className = 'editorial-home-excerpt';
-        copy.append(excerpt);
         image.addEventListener('error', () => {
           image.remove();
-          excerpt.remove();
           link.classList.remove('has-image');
         }, { once: true });
         image.src = imagePath;
@@ -128,25 +131,6 @@
       ? byId.size + '品種収録｜最新：' + byId.get(published[0].entry.strainId).name
       : '新着の掲載はありません。';
 
-    for (const li of featureCards.querySelectorAll('[data-feature-id]')) {
-      const id = li.dataset.featureId;
-      if (!publishedIds.has(id)) { li.hidden = true; continue; }
-      const item = byId.get(id);
-      const article = li.querySelector('article');
-      const lineage = item.lineage;
-      if (lineage?.status === 'confirmed' && lineage.sourceRefs?.length && text(lineage.display)) {
-        article.append(el('p', '親系統：' + text(lineage.display)));
-      }
-      const history = publishedHistory(item);
-      if (history) article.append(el('p', history));
-      const roles = { breeder: '育種', originator: '作出', preserver: '保存' };
-      for (const relation of item.relations || []) {
-        if (relation.status !== 'confirmed' || !relation.sourceRefs?.length) continue;
-        const name = text(runtime.entities?.[relation.entityId]?.name);
-        const labels = (relation.roles || []).flatMap(role => Object.hasOwn(roles, role) ? [roles[role]] : []);
-        if (name && labels.length) article.append(el('p', labels.join('・') + '：' + name));
-      }
-    }
   };
   search.addEventListener('input', render);
   catalogData.then(runtime => {
@@ -160,6 +144,63 @@
     summary.hidden = false;
     summary.textContent = '新着を読み込めませんでした。';
   });
+  const headline = document.getElementById('home-topic-headline');
+  const aromaBand = document.getElementById('home-aroma-band');
+  const motionButton = document.getElementById('home-band-motion');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  let paused = false;
+  let topics = [];
+  let topicIndex = 0;
+  let topicTimer;
+  let aromaTimer;
+  const showTopic = () => {
+    headline.textContent = topics[topicIndex].title;
+    headline.href = topics[topicIndex].url;
+    headline.hidden = false;
+  };
+  const updateMotion = () => {
+    clearInterval(topicTimer);
+    clearInterval(aromaTimer);
+    motionButton.hidden = reducedMotion.matches;
+    if (paused || reducedMotion.matches) return;
+    if (topics.length > 1) topicTimer = setInterval(() => {
+      if (headline.matches(':hover, :focus')) return;
+      topicIndex = (topicIndex + 1) % topics.length;
+      showTopic();
+    }, 5000);
+    let direction = 1;
+    aromaTimer = setInterval(() => {
+      if (aromaBand.matches(':hover, :focus-within, :active')) return;
+      const max = aromaBand.scrollWidth - aromaBand.clientWidth;
+      if (aromaBand.scrollLeft >= max - 1) direction = -1;
+      if (aromaBand.scrollLeft <= 0) direction = 1;
+      aromaBand.scrollLeft += direction;
+    }, 32);
+  };
+  motionButton.addEventListener('click', () => {
+    paused = !paused;
+    motionButton.textContent = paused ? '動きを再開する' : '動きを止める';
+    updateMotion();
+  });
+  reducedMotion.addEventListener('change', updateMotion);
+  updateMotion();
+  const news = new URL('news/', location.href);
+  fetch(news).then(response => {
+    if (!response.ok) throw Error('news unavailable');
+    return response.text();
+  }).then(markup => {
+    const list = new DOMParser().parseFromString(markup, 'text/html');
+    const seen = new Set();
+    topics = Array.from(list.querySelectorAll('main > article > h2 > a')).flatMap(link => {
+      const href = link.getAttribute('href');
+      const title = text(link.textContent);
+      if (!title || !/^[a-z0-9]+(?:-[a-z0-9]+)*\/$/.test(href || '') || seen.has(href)) return [];
+      seen.add(href);
+      return [{ title, url: new URL(href, news).href }];
+    });
+    if (topics.length) showTopic();
+    updateMotion();
+  }).catch(() => { /* The Topics index link remains available. */ });
   fetch('site-updates.json').then(response => response.json()).then(updates => {
     const list = document.getElementById('updates-list');
     const state = document.getElementById('updates-state');

@@ -204,7 +204,17 @@
 </style>
 <style>.home-catalog-summary{color:#d8bd62;font-size:13px;margin:14px 2px}.home-search-results{margin:14px 0 22px}.home-search-results[hidden]{display:none}.home-search-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.home-search-card{display:block;color:#dfe7e1;text-decoration:none;border:1px solid rgba(217,182,93,.25);border-radius:12px;padding:15px;background:rgba(255,255,255,.03)}.home-search-card:hover{border-color:#d8bd62}.home-search-card span{display:block;color:#d8bd62;font-size:12px;margin-top:5px}</style>
   <style id="csw-editorial-home-styles">
-    .editorial-home-masthead.home-visual{min-height:0;height:auto;padding-block:clamp(16px,4vw,38px)}
+    .editorial-home-masthead.home-visual{min-height:0;height:auto;padding-block:clamp(16px,4vw,38px);background:linear-gradient(90deg,#101c16f2,#101c16ce),url('assets/cultivars/bubble-gum/primary-v2.webp') center 45%/cover}
+    .editorial-home-title p{margin:.5rem 0;color:#dfe7e1}
+    .home-metrics{display:flex;flex-wrap:wrap;gap:.25rem 1rem;padding:0;list-style:none;color:#dfe7e1}
+    .home-metrics strong,.home-bands a,.home-motion{color:#ead17c}
+    .home-bands{margin-top:1rem;display:grid;gap:.6rem;min-width:0}
+    .home-topic-band{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:baseline;gap:.65rem;border-block:1px solid #536257;padding:.55rem 0}
+    .home-topic-band a{overflow-wrap:anywhere}
+    .home-aroma-band{display:flex;gap:.55rem;overflow-x:auto;padding:.35rem .2rem;scrollbar-width:thin}
+    .home-aroma-band a{flex:none;border:1px solid #536257;border-radius:2rem;padding:.5rem .8rem}
+    .home-motion{justify-self:start;background:#101c16;border:1px solid #536257;border-radius:6px;padding:.35rem .65rem}
+    .home-bands :focus-visible{outline:2px solid currentColor;outline-offset:2px}
     .editorial-home-title h1{margin:.22em 0;font-size:clamp(26px,6vw,44px);line-height:1.12;overflow-wrap:anywhere}
     .editorial-home-section{margin:clamp(22px,5vw,38px) 0;min-width:0}
     .editorial-home-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin-bottom:12px}
@@ -219,20 +229,11 @@
     .editorial-home-stack time{font-size:.78rem;color:#bdc7be}
     .editorial-home-card{min-width:0;color:inherit;text-decoration:none;display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:10px}
     .editorial-home-card>div{min-width:0}
-    .editorial-home-card.has-image:not(.is-cover){grid-template-columns:64px minmax(0,1fr)}
+    .editorial-home-card.has-image{grid-template-columns:clamp(64px,21vw,120px) minmax(0,1fr)}
     .editorial-home-card img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
-    .editorial-home-card.is-cover img{aspect-ratio:2/1;max-height:300px}
-    .editorial-home-card:not(.has-image) img,.editorial-home-card:not(.has-image) .editorial-home-excerpt{display:none}
     .editorial-home-card:hover h3,.editorial-home-card:focus-visible h3{text-decoration:underline;text-underline-offset:3px}
     .editorial-home-excerpt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#bdc7be;font-size:.88rem}
-    .editorial-home-feature article>*+*{margin-top:6px}
-    .editorial-home-feature li:not(:first-child){border-inline-start:2px solid #ad9651;padding-inline-start:10px}
-    .editorial-home-feature a,.editorial-home-entries a{color:#ead17c}
-    .editorial-home-entries{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
-    .editorial-home-entries>*{padding:10px 12px;min-height:44px}
-    .editorial-home-entries small,.editorial-home-entries div>span{margin-inline-end:8px;color:#bdc7be}
-    .editorial-home-entries small{margin-inline-start:8px}
-    @media(min-width:700px){.editorial-home-entries{grid-template-columns:repeat(4,minmax(0,1fr))}}
+    .editorial-home-section .home-catalog-summary{color:#bdc7be}
   </style>
 </head>
 <body>
@@ -240,8 +241,13 @@
   <main class="shell">
     <section class="home-visual editorial-home-masthead" aria-label="Cannabis Strain Wisdom ホーム">
       <header class="editorial-home-title">
-        <span class="section-kicker">品種と来歴のアーカイブ</span>
         <h1 id="site-title">Cannabis Strain Wisdom</h1>
+        <p>大麻品種の図鑑。来歴と出典まで記録します。</p>
+        <ul class="home-metrics">
+          <li id="home-count-metric" hidden><strong id="home-cultivar-count"></strong>品種収録</li>
+          <li><strong>毎日</strong> 新着を公開</li>
+          <li><strong>全件</strong> 出典つき</li>
+        </ul>
       </header>
       <details class="keyword-search-disclosure" id="keyword-search-disclosure" open>
                 <summary><span class="keyword-search-summary-copy"><span>KEYWORD SEARCH</span><strong>キーワード検索</strong></span><span class="keyword-search-chevron" aria-hidden="true">⌄</span></summary>
@@ -261,6 +267,24 @@
 
 
 
+    <div class="home-bands">
+      <div class="home-topic-band">
+        <a href="news/">トピックス</a>
+        <a id="home-topic-headline" hidden></a>
+      </div>
+      <nav class="home-aroma-band" id="home-aroma-band" aria-label="香りから探す">
+          <a href="topics/aromas/citrus/">シトラス</a>
+          <a href="topics/aromas/gas/">ガス</a>
+          <a href="topics/aromas/earthy/">アーシー</a>
+          <a href="topics/aromas/sweet/">スイート</a>
+          <a href="topics/aromas/pine/">パイン</a>
+          <a href="topics/aromas/spicy/">スパイシー</a>
+          <a href="topics/aromas/creamy/">クリーミー</a>
+          <a href="topics/aromas/woody/">ウッディ</a>
+      </nav>
+      <button class="home-motion" id="home-band-motion" type="button" hidden>動きを止める</button>
+    </div>
+
     <div class="home-content" id="home-content">
 
 
@@ -274,45 +298,6 @@
         <noscript><p>新着は<a href="latest/">一覧ページ</a>からお探しください。</p></noscript>
         <ol class="editorial-home-stack" id="home-latest-cards"></ol>
         <p class="home-catalog-summary" id="home-catalog-summary" role="status">新着を読み込んでいます。</p>
-      </section>
-
-      <section class="editorial-home-section" aria-labelledby="home-feature-title">
-        <div class="editorial-home-heading">
-          <span class="section-kicker">系統特集</span>
-          <h2 id="home-feature-title">A5 Hazeから二つの分岐へ</h2>
-        </div>
-        <ol class="editorial-home-stack editorial-home-feature" id="home-feature-cards">
-          <li data-feature-id="a5-haze"><article><h3><a href="cultivars/a5-haze/">A5 Haze</a></h3></article></li>
-          <li data-feature-id="killer-a5-haze"><article><h3><a href="cultivars/killer-a5-haze/">Killer A5 Haze</a></h3></article></li>
-          <li data-feature-id="thai-a5-haze"><article><h3><a href="cultivars/thai-a5-haze/">Thai A5 Haze</a></h3></article></li>
-        </ol>
-      </section>
-
-      <section class="editorial-home-section" aria-labelledby="home-news-title">
-        <div class="editorial-home-heading">
-          <h2 id="home-news-title">トピックス</h2>
-          <a href="news/">トピックスの一覧へ</a>
-        </div>
-        <div class="editorial-home-stack">
-          <article>
-            <a class="editorial-home-card" href="news/toad-venom/">
-              <div>
-                <h3>Toad Venom、2026年の話題品種に</h3>
-                <time datetime="2026-12-05">2026年12月5日</time>
-              </div>
-            </a>
-          </article>
-        </div>
-      </section>
-
-      <section class="editorial-home-section" aria-labelledby="home-explore-title">
-        <div class="editorial-home-heading"><h2 id="home-explore-title">品種を探す</h2><a href="topics/">テーマ別まとめ</a></div>
-        <nav class="editorial-home-entries" aria-label="テーマ・家系図">
-          <a href="topics/aromas/sweet/">香り <small>スイート</small></a>
-          <a href="topics/types/hybrid/">タイプ <small>ハイブリッド</small></a>
-          <a href="topics/breeders/ace-seeds/">育種元 <small>ACE Seeds</small></a>
-          <div><span>家系図</span><a href="family-tree/">系統から探す</a></div>
-        </nav>
       </section>
 
       <!-- CSW_EVIDENCE_READING_GUIDE_V1_HOME_START -->
