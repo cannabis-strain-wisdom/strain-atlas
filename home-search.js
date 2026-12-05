@@ -148,7 +148,17 @@
   const aromaBand = document.getElementById('home-aroma-band');
   const motionButton = document.getElementById('home-band-motion');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  let paused = false;
+  let motionChoice;
+  let touchingAromas = false;
+  let hoveringAromas = false;
+  const motionEnabled = () => motionChoice ?? !reducedMotion.matches;
+  motionButton.setAttribute('aria-controls', 'home-topic-headline home-aroma-band');
+  aromaBand.addEventListener('touchstart', () => { touchingAromas = true; }, { passive: true });
+  const endAromaTouch = event => { touchingAromas = event.targetTouches.length > 0; };
+  aromaBand.addEventListener('touchend', endAromaTouch, { passive: true });
+  aromaBand.addEventListener('touchcancel', endAromaTouch, { passive: true });
+  aromaBand.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') hoveringAromas = true; });
+  aromaBand.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') hoveringAromas = false; });
   let topics = [];
   let topicIndex = 0;
   let topicTimer;
@@ -161,8 +171,10 @@
   const updateMotion = () => {
     clearInterval(topicTimer);
     clearInterval(aromaTimer);
-    motionButton.hidden = reducedMotion.matches;
-    if (paused || reducedMotion.matches) return;
+    const enabled = motionEnabled();
+    motionButton.hidden = false;
+    motionButton.textContent = enabled ? '動きを止める' : '動きを出す';
+    if (!enabled) return;
     if (topics.length > 1) topicTimer = setInterval(() => {
       if (headline.matches(':hover, :focus')) return;
       topicIndex = (topicIndex + 1) % topics.length;
@@ -170,16 +182,16 @@
     }, 5000);
     let direction = 1;
     aromaTimer = setInterval(() => {
-      if (aromaBand.matches(':hover, :focus-within, :active')) return;
+      if (touchingAromas || hoveringAromas || aromaBand.matches(':focus-within, :active')) return;
       const max = aromaBand.scrollWidth - aromaBand.clientWidth;
+      if (max <= 0) return;
       if (aromaBand.scrollLeft >= max - 1) direction = -1;
       if (aromaBand.scrollLeft <= 0) direction = 1;
-      aromaBand.scrollLeft += direction;
+      aromaBand.scrollLeft += 2 * direction;
     }, 32);
   };
   motionButton.addEventListener('click', () => {
-    paused = !paused;
-    motionButton.textContent = paused ? '動きを再開する' : '動きを止める';
+    motionChoice = !motionEnabled();
     updateMotion();
   });
   reducedMotion.addEventListener('change', updateMotion);
