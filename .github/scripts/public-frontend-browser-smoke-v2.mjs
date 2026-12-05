@@ -148,7 +148,7 @@ async function main() {
   await evalv(`document.querySelector('#latest-grid [data-strain-id]').click(), true`);
   await waitFor(() => evalv(`document.querySelector('#detail-dialog[open] #detail-shell h2')?.textContent.trim().length>0`), 'latest card opens detail');
   await cdp.send('Page.navigate', { url: navigationUrl(new URL('../topics/aromas/sweet/', baseUrl).href) });
-  await waitFor(() => evalv(`document.querySelector('a[href$="cultivars/bubble-gum/"]')?.textContent.trim()==='Bubble Gum'`), 'topic cultivar link');
+  await waitFor(() => evalv(`document.querySelector('a[href$="cultivars/bubble-gum/"] strong')?.textContent.trim()==='Bubble Gum'`), 'topic cultivar link');
   await evalv(`document.querySelector('a[href$="cultivars/bubble-gum/"]').click(), true`);
   await waitFor(() => evalv(`location.pathname.endsWith('/cultivars/bubble-gum/') && document.querySelector('h1')?.textContent.trim()==='Bubble Gum'`), 'topic opens static detail');
   await cdp.send('Page.navigate', { url: navigationUrl(baseUrl) });
