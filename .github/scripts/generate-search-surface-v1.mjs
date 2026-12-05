@@ -85,13 +85,53 @@ const typeGroup = value => value === 'sativa' || value === 'indica' ? value
   : null;
 const topicNotice = 'このページの品種は正式データの記録に基づく一覧です。推測で追加していません。';
 
+const aromaGlow = {
+  sweet: '#b17a39', earthy: '#86664b', spicy: '#b0504a', incense: '#825c9b',
+  floral: '#ae698b', citrus: '#b9a443', fruity: '#ba7949', woody: '#79553d',
+  lemon: '#c9ba76', gas: '#667f92', pine: '#42715a', creamy: '#d2c1a1',
+  'u30d1-30f3-30b0-30a7-30f3-30c8': '#8a7763', 'u30e0-30b9-30ad-30fc': '#736784'
+};
+
+function cardExcerpt(item) {
+  const history = item?.history?.sourceRefs?.length
+    ? cleanText(item.publicContent?.ja?.history) || cleanText(item.history.presentation?.textJa)
+    : '';
+  return history || (item?.lineage?.sourceRefs?.length ? cleanText(item.publicContent?.ja?.lineageNote) : '');
+}
+
+const verticalCardStyles = `
+  .list-card{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:center;min-width:0;padding:12px;text-align:start;border:1px solid #344239;border-radius:12px;background:#101c16;color:#e7eee9;text-decoration:none;overflow-wrap:anywhere}
+  .list-card:focus-visible{outline:2px solid #e7cc78;outline-offset:2px}
+  .list-card:has(.list-image),.list-card:has(.tile-visual img){grid-template-columns:clamp(64px,21vw,120px) minmax(0,1fr)}
+  .list-card .list-image,.list-card .tile-visual{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:8px;overflow:hidden}
+  .list-card .list-image,.list-card .tile-visual img{object-fit:cover}
+  .list-copy{min-width:0}
+  .list-card .list-excerpt{display:block;margin:.2rem 0 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#bdc7be;font-size:.88rem}
+`;
+
+function topicCultivarCard(row) {
+  const visual = visualFor(row.cultivar);
+  const excerpt = cardExcerpt(row.cultivar);
+  return `<li><a class="list-card" href="${escapeHtml(siteRoot)}cultivars/${escapeHtml(row.id)}/">${visual ? `<img class="list-image" src="../../../${escapeHtml(visual.src)}" alt="" loading="lazy">` : ''}<span class="list-copy"><strong>${escapeHtml(row.name)}</strong>${excerpt ? `<small class="list-excerpt">${escapeHtml(excerpt)}</small>` : ''}</span></a></li>`;
+}
+
+function topicIndexGroups(rows) {
+  return [['aromas','香り'],['types','タイプ'],['breeders','育種元']].map(([group,label]) => {
+    const entries = rows.filter(row => new URL(row.href).pathname.includes(`/topics/${group}/`))
+      .sort((a,b) => b.count - a.count || a.name.localeCompare(b.name,'ja'));
+    const cards = entries.map(row => {
+      const slug = new URL(row.href).pathname.split('/').filter(Boolean).at(-1);
+      const glow = group === 'aromas' ? aromaGlow[slug] || '#827980' : '';
+      return `<li><a class="list-card theme-card" href="${escapeHtml(row.href)}"${glow ? ` style="--theme-glow:${glow}"` : ''}><strong>${escapeHtml(row.name)}</strong><span>${row.count}品種</span></a></li>`;
+    }).join('');
+    return `<section><h2>${label}</h2><ul class="card-stack">${cards}</ul></section>`;
+  }).join('');
+}
+
 function topicPage(title, urlPath, rows, { index = false } = {}) {
   const canonical = new URL(urlPath, siteRoot).href;
   const robots = indexing === 'open' ? 'index,follow' : 'noindex,nofollow,noarchive';
-  const items = rows.map(row => index
-    ? `<li><a href="${escapeHtml(row.href)}">${escapeHtml(row.name)}</a>（${row.count}品種）</li>`
-    : `<li><a href="${escapeHtml(siteRoot)}cultivars/${escapeHtml(row.id)}/">${escapeHtml(row.name)}</a> <span>香り：${escapeHtml(aromaTerms(row.cultivar).join(' / ') || '記録なし')}｜タイプ：${escapeHtml(typeLabels[row.cultivar?.classification?.type] || '未分類')}</span></li>`
-  ).join('\n      ');
+  const items = index ? topicIndexGroups(rows) : `<ul class="card-stack">${rows.map(topicCultivarCard).join('')}</ul>`;
   return `<!doctype html>
 <html lang="ja">
 <head>
@@ -101,14 +141,14 @@ function topicPage(title, urlPath, rows, { index = false } = {}) {
   <meta name="description" content="${escapeHtml(title)}。${escapeHtml(topicNotice)}">
   <link rel="canonical" href="${escapeHtml(canonical)}">
   <title>${escapeHtml(title)} | Cannabis Strain Wisdom</title>
-  <style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#06100c;color:#e7eee9;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}main{width:min(760px,calc(100% - 32px));margin:auto;padding:38px 0 54px}a{color:#e7cc78;overflow-wrap:anywhere}h1{color:#d8bd62;font-size:clamp(1.7rem,6vw,2.8rem)}li{padding:12px 0;border-bottom:1px solid #24352c}li span{display:block;color:#b9c8bc;font-size:.94rem}nav{margin-top:32px}p{color:#b9c8bc}</style>
+  <style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#06100c;color:#e7eee9;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}main{width:min(760px,calc(100% - 32px));margin:auto;padding:38px 0 54px}a{color:#e7cc78;overflow-wrap:anywhere}h1{color:#d8bd62;font-size:clamp(1.7rem,6vw,2.8rem)}.card-stack{display:grid;gap:9px;list-style:none;margin:0;padding:0}.theme-card{grid-template-columns:minmax(0,1fr) auto;background:radial-gradient(ellipse at top right,color-mix(in srgb,var(--theme-glow,transparent) 40%,transparent),transparent 70%),#101c16}.theme-card span{color:#bdc7be;white-space:nowrap}nav{margin-top:32px}p{color:#b9c8bc}${verticalCardStyles}</style>
 </head>
 <body>
   <main>
     <h1>${escapeHtml(title)}</h1>
     <p>${topicNotice}</p>
     <p>${rows.length}件${index ? 'のまとめページ' : 'の品種'}</p>
-    <ul>${items}</ul>
+    ${items}
     <nav><a href="${escapeHtml(siteRoot)}topics/">まとめ一覧へ</a> · <a href="${escapeHtml(siteRoot)}">ホームへ</a></nav>
   </main>
 </body>
@@ -411,6 +451,33 @@ catalogPage = catalogPage.replace('</head>', `<script id="csw-route-family-entry
   if (catalogPage.split(anchor).length !== 2) throw new Error('catalog anchor missing or duplicated');
   const homeLinks = cultivars.map(({ id, name }) => `<li><a href="cultivars/${escapeHtml(id)}/">${escapeHtml(name)}</a></li>`).join('');
   catalogPage = catalogPage.replace(anchor, `${anchor}\n          <nav aria-label="品種ごとの静的ページ"><details><summary>品種ページ一覧</summary><ul>${homeLinks}</ul></details></nav>`);
+  const excerpts = JSON.stringify(Object.fromEntries(cultivars.map(row => [row.id, cardExcerpt(row.cultivar)]).filter(([, excerpt]) => excerpt))).replaceAll('<', '\\u003c');
+  catalogPage = catalogPage.replace('</head>', `<style>
+${verticalCardStyles}
+#cultivar-grid{grid-template-columns:minmax(0,1fr)}
+#cultivar-grid .list-card{display:grid;min-height:0;overflow:hidden}
+#cultivar-grid .list-card .tile-copy{min-width:0;padding:0}
+#cultivar-grid .list-card .tile-type,#cultivar-grid .list-card .tile-breeder,#cultivar-grid .list-card:not(:has(img)) .tile-visual{display:none}
+#cultivar-grid .list-card .tile-visual img{width:100%;height:100%}
+</style></head>`).replace('</body>', `<script>
+(() => {
+  const grid = document.getElementById('cultivar-grid');
+  const excerpts = ${excerpts};
+  const decorate = () => {
+    for (const card of grid.querySelectorAll('button[data-strain-id]:not(.list-card)')) {
+      card.classList.add('list-card');
+      const value = Object.hasOwn(excerpts, card.dataset.strainId) && excerpts[card.dataset.strainId];
+      if (!value) continue;
+      const excerpt = document.createElement('span');
+      excerpt.className = 'list-excerpt';
+      excerpt.textContent = value;
+      card.querySelector('.tile-copy').append(excerpt);
+    }
+  };
+  new MutationObserver(decorate).observe(grid, { childList: true });
+  decorate();
+})();
+</script></body>`);
   fs.writeFileSync(path.join(outDir, 'all/index.html'), catalogPage);
 }
 
