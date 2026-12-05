@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 181,
-    "sources": 336,
+    "cultivars": 182,
+    "sources": 337,
     "entities": 49
   },
   "explore": {
@@ -165,6 +165,7 @@
       "early-skunk",
       "euforia",
       "f1-durb-s1",
+      "four-way",
       "freakshow",
       "frisian-dew",
       "gorilla-glue-4-s1",
@@ -45990,6 +45991,129 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "four-way",
+      "status": "review",
+      "name": "Four-Way",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sensi-seeds-four-way-official-profile"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "アフガン、パキスタン、インドの系統とSkunk #1。交配順と親個体は未確認。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sensi-seeds-four-way-official-profile"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元によれば1995年に再登場。初出年は未確認。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sensi-seeds-four-way-official-profile"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "育種元は、花が中央茎に集まる、長めの葉、密で樹脂を帯びた花と説明しています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "アフガン、パキスタン、インドの系統とSkunk #1。交配順と親個体は未確認。",
+          "history": "育種元によれば1995年に再登場。初出年は未確認。",
+          "morphologyNote": "育種元は、花が中央茎に集まる、長めの葉、密で樹脂を帯びた花と説明しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/four-way/primary.webp",
+          "alt": "Four-Wayの植物参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -52316,6 +52440,26 @@
         "classification",
         "ratio",
         "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sensi-seeds-four-way-official-profile": {
+      "schemaVersion": 1,
+      "id": "sensi-seeds-four-way-official-profile",
+      "publisher": "Sensi Seeds",
+      "title": "Sensi Seeds: Four-Way",
+      "url": "https://sensiseeds.com/en/cannabis-seeds/sensi-seeds/four-way",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "morphology",
+        "history",
+        "flavor",
+        "aroma"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
