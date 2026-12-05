@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 182,
-    "sources": 337,
+    "cultivars": 183,
+    "sources": 339,
     "entities": 49
   },
   "explore": {
@@ -168,6 +168,7 @@
       "four-way",
       "freakshow",
       "frisian-dew",
+      "gorilla-girl",
       "gorilla-glue-4-s1",
       "granny-candy",
       "green-poison",
@@ -46114,6 +46115,237 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gorilla-girl",
+      "status": "review",
+      "name": "Gorilla Girl",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-gorilla-girl-sws74-catalogue-2024"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 60,
+            "indica": 40,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 60,
+              "indica": 40,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-gorilla-girl-sws74-catalogue-2024"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元によると、Gorilla GlueとGirl Scout CookiesのThin Mint表現型の交配です。Gorilla Glueの個体番号は未確認です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sweet-seeds-gorilla-girl-sws74-catalogue-2022"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "サイプレス",
+          "ウッド",
+          "アーシー",
+          "シトラス"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "サイプレス",
+            "ウッド",
+            "アーシー",
+            "シトラス"
+          ],
+          "details": [
+            {
+              "rawMatch": "cypress",
+              "reviewLabelJa": "サイプレス",
+              "plainMeaningJa": "イトスギを思わせる木の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "イトスギ"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "wood",
+              "reviewLabelJa": "ウッド",
+              "plainMeaningJa": "木材そのものを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "木"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "earth",
+              "reviewLabelJa": "アーシー",
+              "plainMeaningJa": "土っぽい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "土"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "citrus",
+              "reviewLabelJa": "シトラス",
+              "plainMeaningJa": "柑橘類を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元によると、サイプレスと木を思わせる香りに、土や柑橘の香りが加わります。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-gorilla-girl-sws74-catalogue-2024"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.1,
+              "unit": "%",
+              "valueText": "0.1%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-gorilla-girl-sws74-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 20,
+              "maxValue": 31,
+              "unit": "%",
+              "valueText": "20〜31%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-gorilla-girl-sws74-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-gorilla-girl-sws74-catalogue-2024"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元によると、Gorilla GlueとGirl Scout CookiesのThin Mint表現型の交配です。Gorilla Glueの個体番号は未確認です。",
+          "aromaNote": "育種元によると、サイプレスと木を思わせる香りに、土や柑橘の香りが加わります。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/gorilla-girl/primary.webp",
+          "alt": "Gorilla Girlの育種元の形態記述をもとにしたAI参考画像の準備案",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -52460,6 +52692,43 @@
         "history",
         "flavor",
         "aroma"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-gorilla-girl-sws74-catalogue-2024": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-gorilla-girl-sws74-catalogue-2024",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2024 Spanish collection, Gorilla Girl SWS74, p. 51",
+      "url": "https://sweetseeds.es/upload/catalogos/2024/es.pdf#page=51",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "classification",
+        "ratio",
+        "cannabinoids",
+        "morphology",
+        "lineage",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-gorilla-girl-sws74-catalogue-2022": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-gorilla-girl-sws74-catalogue-2022",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2022 English collection, Gorilla Girl SWS74, p. 33",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=33",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "aroma",
+        "lineage",
+        "morphology",
+        "breeder"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"

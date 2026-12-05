@@ -896,6 +896,11 @@
       "strainId": "four-way",
       "state": "published",
       "publishedAt": "2026-12-05T02:57:58Z"
+    },
+    {
+      "strainId": "gorilla-girl",
+      "state": "published",
+      "publishedAt": "2026-12-05T02:57:58Z"
     }
   ]
 }
