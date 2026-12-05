@@ -125,18 +125,41 @@ function visualFor(cultivar) {
   return { src, alt: cleanText(visual.alt || cultivar.name || '') };
 }
 
-function summaryRows(cultivar) {
-  const rows = [];
+function ratioSummary(cultivar) {
+  const ratio = cultivar?.classification?.ratio;
+  const measured = ratio?.measurement;
+  const displayed = ratio?.presentation?.measurement;
+  if (ratio?.status !== 'confirmed' || ratio.conflicts?.length ||
+      !['A', 'B', 'C'].includes(ratio.confidence) ||
+      ratio.presentation?.mode !== 'exact-pair' || !measured || !displayed ||
+      measured.kind !== 'pair' || measured.unit !== '%' || measured.approximate !== false ||
+      ['kind', 'unit', 'approximate', 'indica', 'sativa'].some(key => measured[key] !== displayed[key]) ||
+      ![measured.indica, measured.sativa].every(value => Number.isFinite(value) && value >= 0 && value <= 100) ||
+      measured.indica + measured.sativa !== 100 ||
+      !Array.isArray(ratio.sourceRefs) || !ratio.sourceRefs.length) return '';
+  const sources = ratio.sourceRefs.map(ref => catalog.sources?.[ref]);
+  if (sources.some(source => !/^https:\/\/[^\s<>"']+$/.test(source?.url || ''))) return '';
+  const labels = `インディカ ${measured.indica}% ／ サティバ ${measured.sativa}%`;
+  const citations = sources.map(source => `<a href="${escapeHtml(source.url)}" rel="noopener noreferrer">${escapeHtml(cleanText(source.publisher) || cleanText(source.title) || source.url)}</a>`).join(' ／ ');
+  return `<div data-summary-field="ratio"><dt>比率</dt><dd>${escapeHtml(labels)}<span class="ratio-track" aria-hidden="true"><span style="width:${measured.indica}%"></span></span><span class="ratio-source">根拠確度 ${escapeHtml(ratio.confidence)} · ${citations}</span></dd></div>`;
+}
+
+function summaryFor(cultivar) {
   const type = typeLabels[cultivar?.classification?.type] || cleanText(cultivar?.classification?.type);
-  if (type) rows.push(['TYPE', type]);
-
   const lineage = cleanText(cultivar?.lineage?.display);
-  if (lineage) rows.push(['LINEAGE', lineage]);
-
+  const morphology = cleanText(cultivar?.morphology?.presentation?.textJa) || cleanText(cultivar?.publicContent?.ja?.morphologyNote);
   const aromas = aromaTerms(cultivar);
-  if (aromas.length) rows.push(['AROMA', aromas.join(' / ')]);
-
-  return rows;
+  const fields = [
+    ratioSummary(cultivar),
+    lineage && `<div data-summary-field="lineage"><dt>LINEAGE</dt><dd>${escapeHtml(lineage)}</dd></div>`,
+    morphology && `<div data-summary-field="morphology"><dt>形態</dt><dd>${escapeHtml(morphology)}</dd></div>`,
+    aromas.length && `<div data-summary-field="aroma"><dt>AROMA</dt><dd><ul class="aroma-chips">${aromas.map(aroma => `<li>${escapeHtml(aroma)}</li>`).join('')}</ul></dd></div>`
+  ].filter(Boolean);
+  return {
+    badge: type ? `<p class="type-badge">TYPE <strong>${escapeHtml(type)}</strong></p>` : '',
+    facts: fields.length ? `<dl class="facts">${fields.join('')}</dl>`
+      : type ? '' : '<p class="muted">公開情報を整理中です。</p>'
+  };
 }
 
 const proseSections = [
@@ -197,11 +220,8 @@ function pageFor(cultivar) {
     ? `assets/cultivars/${id}/share.webp` : visual.src;
   if (!fs.existsSync(path.join(outDir, shareImage))) throw new Error(`share image missing: ${id}:${shareImage}`);
   const imageUrl = new URL(shareImage, siteRoot).href;
-  const rows = summaryRows(cultivar);
+  const summary = summaryFor(cultivar);
   const sources = sourceRows(cultivar);
-  const rowsHtml = rows.length
-    ? `<dl class="facts">${rows.map(([label, value]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`).join('')}</dl>`
-    : '<p class="muted">公開情報を整理中です。</p>';
   const visualHtml = visual
     ? `<figure><img src="../../${escapeHtml(visual.src)}" alt="${escapeHtml(visual.alt)}" loading="eager" decoding="async"></figure>`
     : '';
@@ -232,17 +252,21 @@ function pageFor(cultivar) {
   <title>${escapeHtml(name)} | Cannabis Strain Wisdom</title>
   <style>
     :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#06100c;color:#e7eee9;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}main{width:min(760px,calc(100% - 32px));margin:0 auto;padding:38px 0 54px}a{color:#e7cc78;overflow-wrap:anywhere}.kicker{color:#d8bd62;font-size:12px;font-weight:800;letter-spacing:.12em}h1{margin:.3rem 0 0;font-size:clamp(2rem,8vw,4rem);line-height:1.05}.jp{margin:.45rem 0 0;color:#91a198}.lead{margin:1.2rem 0 1.4rem;color:#becac2}.facts{display:grid;gap:10px;margin:22px 0}.facts div{padding:12px 14px;border:1px solid #24352c;border-radius:14px;background:#0a1711}.facts dt{color:#bba45e;font-size:11px;font-weight:800;letter-spacing:.1em}.facts dd{margin:4px 0 0}figure{margin:22px 0}img{display:block;width:100%;height:auto;border-radius:18px}.prose{margin:24px 0}.prose h2,.sources h2{font-size:1.2rem;color:#d8bd62}.sources{margin-top:34px}.sources li{margin:9px 0}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.actions a{display:inline-flex;min-height:44px;align-items:center;padding:0 14px;border:1px solid #3b4b42;border-radius:999px;text-decoration:none}.muted{color:#7f9187}
+    .cultivar-summary{min-width:0;overflow-wrap:anywhere}.cultivar-summary figure{margin:12px -16px 18px}.cultivar-summary img{border-radius:0}.type-badge{display:table;margin:.75rem 0 0;padding:3px 10px;border:1px solid #52675a;border-radius:999px;font-size:.85rem}.type-badge strong{margin-inline-start:.35rem}.ratio-track{display:flex;height:9px;margin:.35rem 0;background:#87b2a1;border-radius:999px;overflow:hidden}.ratio-track span{background:#cbb164}.ratio-source{font-size:.85rem;color:#becac2}.aroma-chips{display:flex;flex-wrap:wrap;gap:.35rem;margin:0;padding:0;list-style:none}.aroma-chips li{border:1px solid #52675a;border-radius:999px;padding:2px 9px;max-width:100%}@media(min-width:600px){.cultivar-summary figure{margin-inline:0}.cultivar-summary img{border-radius:18px}}
   </style>
 </head>
 <body>
   <main>
+    <header class="cultivar-summary">
     <div class="kicker">CULTIVAR</div>
+    ${visualHtml}
     <h1>${escapeHtml(name)}</h1>
     ${jp ? `<p class="jp">${escapeHtml(jp)}</p>` : ''}
+    ${summary.badge}
     <p class="lead">${escapeHtml(description)}</p>
-    ${visualHtml}
     ${visual?.src && (cultivar.visuals || []).some(item => item.src === visual.src && item.aiGenerated) ? '<p class="muted">画像はAI生成による参考ビジュアルです。実物の写真や品種の同定資料ではありません。</p>' : ''}
-    ${rowsHtml}
+    ${summary.facts}
+    </header>
     ${proseHtml}
     <section class="sources"><h2>出典</h2><ol>${sourcesHtml}</ol></section>
     <nav class="actions" aria-label="関連リンク">
