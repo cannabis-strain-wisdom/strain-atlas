@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 185,
-    "sources": 341,
+    "cultivars": 186,
+    "sources": 343,
     "entities": 49
   },
   "explore": {
@@ -179,6 +179,7 @@
       "jelly-donutz",
       "kings-kush",
       "liberty-haze",
+      "lsd",
       "malawi-x-panama",
       "mango-smile",
       "nepal-mist",
@@ -46706,6 +46707,276 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lsd",
+      "status": "review",
+      "name": "LSD",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "barneys-farm-lsd-10-catalogue-glob",
+            "barneys-farm-lsd-10-catalogue-usa"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 30,
+            "indica": 70,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 30,
+              "indica": 70,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-lsd-10-catalogue-glob"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元は、Original Skunk #1 とマザーリシャリーフ由来のアフガン系統の交配と記載しています。親の個体IDは未確認で、別の登録品種 Mazar と同一とはしていません。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "barneys-farm-lsd-10-catalogue-glob",
+          "barneys-farm-lsd-10-catalogue-usa"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "ムスキー",
+          "土を思わせる花の香り",
+          "ハーバル",
+          "スカンク系",
+          "アーシー",
+          "スイート",
+          "パングェント"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "ムスキー",
+            "土を思わせる花の香り",
+            "ハーバル",
+            "スカンク系",
+            "アーシー",
+            "スイート",
+            "パングェント"
+          ],
+          "details": [
+            {
+              "rawMatch": "musky",
+              "reviewLabelJa": "ムスキー",
+              "plainMeaningJa": "ムスクのような重く甘い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "麝香"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "earthy flower",
+              "reviewLabelJa": "土を思わせる花の香り",
+              "plainMeaningJa": "土っぽさを伴う花の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "土",
+                "花"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "herbal",
+              "reviewLabelJa": "ハーバル",
+              "plainMeaningJa": "ハーブのような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ハーブ"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "skunky",
+              "reviewLabelJa": "スカンク系",
+              "plainMeaningJa": "原資料がスカンク系と表現する強い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "スカンク系"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "earthy",
+              "reviewLabelJa": "アーシー",
+              "plainMeaningJa": "土っぽい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "土"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "pungent",
+              "reviewLabelJa": "パングェント",
+              "plainMeaningJa": "ツンと強い香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "刺激"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元はムスク、土を思わせる花の香り、ハーブ、スカンクを挙げています。本文では土っぽい香りに甘さがあり、米国版の香り欄では刺激のある香りも記載されています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "barneys-farm-lsd-10-catalogue-glob",
+          "barneys-farm-lsd-10-catalogue-usa"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 28,
+              "unit": "%",
+              "valueText": "28%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-lsd-10-catalogue-glob"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 30,
+              "unit": "%",
+              "valueText": "30%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-lsd-10-catalogue-usa"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-lsd-10-catalogue-glob"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元は、Original Skunk #1 とマザーリシャリーフ由来のアフガン系統の交配と記載しています。親の個体IDは未確認で、別の登録品種 Mazar と同一とはしていません。",
+          "aromaNote": "育種元はムスク、土を思わせる花の香り、ハーブ、スカンクを挙げています。本文では土っぽい香りに甘さがあり、米国版の香り欄では刺激のある香りも記載されています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/lsd/primary.webp",
+          "alt": "LSDの育種元資料をもとにしたAI参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -53135,6 +53406,47 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-04"
+    },
+    "barneys-farm-lsd-10-catalogue-glob": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-lsd-10-catalogue-glob",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm Global official page, LSD 10, strain profile",
+      "url": "https://www.barneysfarm.com/lsd-10",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "aroma",
+        "morphology",
+        "visual",
+        "cannabinoids",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-lsd-10-catalogue-usa": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-lsd-10-catalogue-usa",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm USA official page, LSD 10, strain profile",
+      "url": "https://www.barneysfarm.com/us/lsd-weed-strain-10",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "aroma",
+        "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
     }
   },
   "entities": {
