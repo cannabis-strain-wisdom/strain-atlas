@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 186,
-    "sources": 343,
+    "cultivars": 187,
+    "sources": 345,
     "entities": 49
   },
   "explore": {
@@ -182,6 +182,7 @@
       "lsd",
       "malawi-x-panama",
       "mango-smile",
+      "master-kush",
       "nepal-mist",
       "oldtimers-haze",
       "orange-bud",
@@ -46977,6 +46978,220 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "master-kush",
+      "status": "review",
+      "name": "Master Kush",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-master-kush-official-qa"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Dutch Passionは、アフガニスタン北部のヒンドゥークシュ由来の系統を選抜したと記載しています。交配に使った親の名前や個体IDは未確認です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "dutch-passion-master-kush-official-qa",
+          "dutch-passion-master-kush-official-profile"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "パングェント",
+          "ハッシュ系",
+          "アーシー",
+          "ハーバル",
+          "スパイシー",
+          "シトラス",
+          "柑橘を思わせる香り"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "パングェント",
+            "ハッシュ系",
+            "アーシー",
+            "ハーバル",
+            "スパイシー",
+            "シトラス",
+            "柑橘を思わせる香り"
+          ],
+          "details": [
+            {
+              "rawMatch": "pungent",
+              "reviewLabelJa": "パングェント",
+              "plainMeaningJa": "ツンと強い香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "刺激"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "hashy",
+              "reviewLabelJa": "ハッシュ系",
+              "plainMeaningJa": "ハッシュを思わせる樹脂香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ハッシュ",
+                "樹脂"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "earthy",
+              "reviewLabelJa": "アーシー",
+              "plainMeaningJa": "土っぽい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "土"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "herbal",
+              "reviewLabelJa": "ハーバル",
+              "plainMeaningJa": "ハーブのような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ハーブ"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "spicy",
+              "reviewLabelJa": "スパイシー",
+              "plainMeaningJa": "香辛料のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "香辛料"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "citrus",
+              "reviewLabelJa": "シトラス",
+              "plainMeaningJa": "柑橘類を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "citrus-like",
+              "reviewLabelJa": "柑橘を思わせる香り",
+              "plainMeaningJa": "柑橘類に似た香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は土と柑橘を思わせる香りを挙げ、別の公式資料ではハシシに似た香りやハーブ、スパイスのニュアンスも記載しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-master-kush-official-qa"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元によると、2017年のHighlife CupでKush部門1位と総合優勝を獲得しています。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-master-kush-official-qa"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Dutch Passionは、アフガニスタン北部のヒンドゥークシュ由来の系統を選抜したと記載しています。交配に使った親の名前や個体IDは未確認です。",
+          "history": "育種元によると、2017年のHighlife CupでKush部門1位と総合優勝を獲得しています。",
+          "aromaNote": "育種元は土と柑橘を思わせる香りを挙げ、別の公式資料ではハシシに似た香りやハーブ、スパイスのニュアンスも記載しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/master-kush/primary.webp",
+          "alt": "Master Kushの育種元資料をもとにしたAI参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -53444,6 +53659,46 @@
         "ratio",
         "aroma",
         "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "dutch-passion-master-kush-official-qa": {
+      "schemaVersion": 1,
+      "id": "dutch-passion-master-kush-official-qa",
+      "publisher": "Dutch Passion",
+      "title": "Dutch Passion, Master Kush: official cultivar Q&A",
+      "url": "https://dutch-passion.com/en/blog/top-10-most-asked-questions-about-master-kush-n1105",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "aroma",
+        "morphology",
+        "visual",
+        "history",
+        "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "dutch-passion-master-kush-official-profile": {
+      "schemaVersion": 1,
+      "id": "dutch-passion-master-kush-official-profile",
+      "publisher": "Dutch Passion",
+      "title": "Dutch Passion, Master Kush: official cultivar profile",
+      "url": "https://dutch-passion.com/en/cannabis-seeds/master-kush",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "aroma",
+        "morphology",
+        "history"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
