@@ -5,12 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>トピックス | Cannabis Strain Wisdom</title>
   <style>
-    :root{color-scheme:dark;background:#171c18;color:#f1eee3;font:100%/1.85 system-ui,sans-serif}
-    body{margin:0}main{max-width:42rem;margin:auto;padding:2.25rem 1.25rem 4rem;overflow-wrap:anywhere}
-    a{color:#ead17c;text-underline-offset:.2em}nav,time{color:#cdc5ad;font-size:.9rem}
-    h1,h2{line-height:1.4}h1{font-size:clamp(1.65rem,5vw,2.5rem);margin:1.5rem 0 .5rem}
-    h2{font-size:1.25rem;margin:2rem 0 .5rem}ul{padding-inline-start:1.25rem}
-    li+li{margin-top:.3rem}section+section{border-top:1px solid #5c5748;margin-top:2rem}
+    :root{color-scheme:dark}
+    *{box-sizing:border-box}
+    body{margin:0;background:#06100c;color:#e7eee9;font:1rem/1.65 system-ui,sans-serif}
+    main{width:min(760px,calc(100% - 32px));margin:auto;padding:38px 0 54px}
+    a{color:#e7cc78;overflow-wrap:anywhere;text-underline-offset:.2em}
+    a:focus-visible{outline:2px solid #e7cc78;outline-offset:2px}
+    nav{font-size:.9rem}
+    h1{font-size:clamp(1.7rem,6vw,2.8rem)}
+    .article-list{display:grid;gap:9px}
+    .article-card{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:center;padding:12px;border:1px solid #344239;border-radius:12px;background:#101c16;overflow-wrap:anywhere}
+    .article-card:has(img){grid-template-columns:clamp(64px,21vw,120px) minmax(0,1fr)}
+    .article-card img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px}
+    .article-card h2{font-size:1.05rem;line-height:1.4;margin:0}
+    .article-card p{margin:.2rem 0 0;color:#bdc7be;font-size:.88rem}
   </style>
 </head>
 <body>
@@ -18,26 +26,38 @@
     <nav aria-label="パンくず"><a href="../">図鑑トップ</a></nav>
     <h1>トピックス</h1>
     <!-- 記事は公開日の新しい順に掲載する。 -->
-    <article>
-      <h2><a href="toad-venom/">Toad Venom、2026年の話題品種に</a></h2>
-      <p>掲載日：2026年12月5日</p>
-      <p>Herbの「2026年新品種ガイド」が、Toad Venomを取り上げた。交配はAnimal Face × Sin Mintzのハイブリッドと紹介されている。</p>
-    </article>
-    <article>
-      <h2><a href="smashburger/">同じ名のSmashburger、二つの血統が並ぶ</a></h2>
-      <p>掲載日：2026年12月5日</p>
-      <p>12月1日に公開された品種解説（StrainAPI）が、Smashburgerを取り上げた。</p>
-    </article>
-    <article>
-      <h2><a href="high-times-sensi-seeds/">High Times × Sensi Seeds、初の自社品種5種を発表</a></h2>
-      <p>掲載日：2026年12月5日</p>
-      <p>High Timesは1974年創刊の大麻専門誌で、1988年にCannabis Cupを始めた。自社の品種は出していなかった。</p>
-    </article>
-    <article>
-      <h2><a href="leafly-strain-of-the-year-2026/">Leafly、2026年の「今年の品種」候補10種を発表</a></h2>
-      <p>掲載日：2026年12月5日</p>
-      <p>Leaflyが選んだ候補10種と、図鑑に掲載済みの2種を紹介します。</p>
-    </article>
+    <div class="article-list">
+      <article class="article-card">
+        <div>
+          <h2><a href="toad-venom/">Toad Venom、2026年の話題品種に</a></h2>
+          <p>掲載日：2026年12月5日</p>
+          <p>Herbの「2026年新品種ガイド」が、Toad Venomを取り上げた。交配はAnimal Face × Sin Mintzのハイブリッドと紹介されている。</p>
+        </div>
+      </article>
+      <article class="article-card">
+        <div>
+          <h2><a href="smashburger/">同じ名のSmashburger、二つの血統が並ぶ</a></h2>
+          <p>掲載日：2026年12月5日</p>
+          <p>12月1日に公開された品種解説（StrainAPI）が、Smashburgerを取り上げた。</p>
+        </div>
+      </article>
+      <article class="article-card">
+        <img src="../assets/cultivars/skunk-1/primary.webp" alt="">
+        <div>
+          <h2><a href="high-times-sensi-seeds/">High Times × Sensi Seeds、初の自社品種5種を発表</a></h2>
+          <p>掲載日：2026年12月5日</p>
+          <p>High Timesは1974年創刊の大麻専門誌で、1988年にCannabis Cupを始めた。自社の品種は出していなかった。</p>
+        </div>
+      </article>
+      <article class="article-card">
+        <img src="../assets/cultivars/zoap/primary.webp" alt="">
+        <div>
+          <h2><a href="leafly-strain-of-the-year-2026/">Leafly、2026年の「今年の品種」候補10種を発表</a></h2>
+          <p>掲載日：2026年12月5日</p>
+          <p>Leaflyが選んだ候補10種と、図鑑に掲載済みの2種を紹介します。</p>
+        </div>
+      </article>
+    </div>
   </main>
 </body>
 </html>
