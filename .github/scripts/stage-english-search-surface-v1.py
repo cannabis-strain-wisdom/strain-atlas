@@ -27,7 +27,7 @@ expected = {
 }
 SITE_ROOT = 'https://cannabis-strain-wisdom.github.io/strain-atlas/'
 ROBOTS_ORIGINAL = b'<meta name="robots" content="noindex,nofollow,noarchive">'
-ROBOTS_INDEXABLE = b'<meta name="robots" content="nofollow,noarchive">'
+ROBOTS_INDEXABLE = b'<meta name="robots" content="noarchive">'
 
 
 def stage(source, output):

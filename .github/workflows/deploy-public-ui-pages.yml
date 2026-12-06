@@ -47,18 +47,6 @@ jobs:
           install -m 0644 production/publication.json _site/production/publication.json
           rsync -a assets/ _site/assets/
 
-          test -d news && test ! -L news
-          test -f news/index.html && test ! -L news/index.html
-          install -D -m 0644 news/index.html _site/news/index.html
-          for page in news/*/index.html; do
-            test -f "$page" && test ! -L "$page" || continue
-            directory=${page%/index.html}
-            test ! -L "$directory" || continue
-            slug=${directory#news/}
-            [[ "$slug" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]] || continue
-            install -D -m 0644 "$page" "_site/$page"
-          done
-
           # Crawlers do not reliably render SVG card images. Convert only SVG
           # primary images into WebP inside the existing allowed asset tree.
           node .github/scripts/render-share-images-v1.mjs \
@@ -74,6 +62,8 @@ jobs:
             --catalog=runtime/catalog.json \
             --out=_site \
             --indexing=open
+
+          python3 .github/scripts/stage-news-search-surface-v1.py --out _site
 
           # Open indexing only in the deploy artifact; repository source remains fail-closed.
           python3 <<'PY'
@@ -396,6 +386,7 @@ jobs:
             --out="$EXPECTED_SEARCH" \
             --indexing=open
 
+          python3 .github/scripts/stage-news-search-surface-v1.py --out "$EXPECTED_SEARCH"
           python3 .github/scripts/stage-english-search-surface-v1.py --out "$EXPECTED_SEARCH"
 
           node .github/scripts/generate-site-updates-v1.mjs \
