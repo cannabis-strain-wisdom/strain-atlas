@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 184,
-    "sources": 340,
+    "cultivars": 185,
+    "sources": 341,
     "entities": 49
   },
   "explore": {
@@ -177,6 +177,7 @@
       "jack-47",
       "jager-s1",
       "jelly-donutz",
+      "kings-kush",
       "liberty-haze",
       "malawi-x-panama",
       "mango-smile",
@@ -46584,6 +46585,127 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "kings-kush",
+      "status": "review",
+      "name": "King's Kush Feminised",
+      "jp": "キングス・クッシュ",
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "B",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "ghsc-kings-kush-feminised"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 30,
+            "indica": 70,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 30,
+              "indica": 70,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ghsc-kings-kush-feminised"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Green House Seed CompanyはOG Kush × Grapeと記載しています。Grapeの個体・系統の詳細は未確認です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Green House Seed CompanyはOG Kush × Grapeと記載しています。Grapeの個体・系統の詳細は未確認です。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/kings-kush/primary.webp",
+          "alt": "King's Kush Feminisedの公式資料に基づく花房のAI参考画像",
+          "rights": "Original AI reference using an observation-only description. No source photograph is copied, republished or provided to the generator.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -52992,6 +53114,27 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
+    },
+    "ghsc-kings-kush-feminised": {
+      "schemaVersion": 1,
+      "id": "ghsc-kings-kush-feminised",
+      "publisher": "Green House Seed Company",
+      "title": "King's Kush (Feminised)",
+      "url": "https://shop.greenhouseseeds.nl/feminised-cannabis-seeds/families/kush-strains/kings-kush-feminised/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "flavor",
+        "terpene",
+        "morphology",
+        "visual",
+        "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-04"
     }
   },
   "entities": {
