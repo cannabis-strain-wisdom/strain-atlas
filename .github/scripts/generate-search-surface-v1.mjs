@@ -29,6 +29,19 @@ if (!fs.existsSync(catalogPath)) throw new Error(`catalog missing: ${catalogPath
 const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
 if (!Array.isArray(catalog?.cultivars)) throw new Error('catalog cultivars missing');
 
+// The pinned English bundle covers the homepage and only these cultivar pages.
+const englishCultivars = new Set([
+  'ak-47', 'do-si-dos', 'green-poison', 'jack-herer', 'northern-lights',
+  'panama-x-bangi-haze', 'super-lemon-haze',
+]);
+function languageLinks(route) {
+  const ja = siteRoot + route;
+  const en = siteRoot + 'en/' + route;
+  return [['ja', ja], ['en', en], ['x-default', ja]]
+    .map(([language, href]) => `\n  <link rel="alternate" hreflang="${language}" href="${escapeHtml(href)}">`)
+    .join('');
+}
+
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({
   '&': '&amp;',
   '<': '&lt;',
@@ -282,7 +295,7 @@ function pageFor(cultivar) {
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="${robots}">
   <meta name="description" content="${escapeHtml(description)}">
-  <link rel="canonical" href="${escapeHtml(canonical)}">
+  <link rel="canonical" href="${escapeHtml(canonical)}">${indexing === 'open' && englishCultivars.has(id) ? languageLinks(`cultivars/${id}/`) : ''}
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Cannabis Strain Wisdom">
   <meta property="og:title" content="${escapeHtml(name)} | Cannabis Strain Wisdom">
@@ -397,6 +410,18 @@ for (const [entityId, rows] of sortedGroups(breederGroups)) {
   writeTopic(`topics/breeders/${entityId}/`, `${cleanText(catalog.entities[entityId].name)}の品種`, rows);
 }
 writeTopic('topics/', 'テーマ別まとめ', topicLinks, { index: true });
+
+// The deploy build copies the homepage before running this generator.
+const homePath = path.join(outDir, 'index.html');
+if (indexing === 'open' && fs.existsSync(homePath)) {
+  const home = fs.readFileSync(homePath, 'utf8');
+  const canonical = `<link rel="canonical" href="${escapeHtml(siteRoot)}">`;
+  const headEnd = home.indexOf('</head>');
+  if (headEnd === -1 || home.slice(0, headEnd).split(canonical).length !== 2) {
+    throw new Error('Expected one homepage canonical in the head');
+  }
+  fs.writeFileSync(homePath, home.replace(canonical, canonical + languageLinks('')));
+}
 
 const indexRobots = indexing === 'open' ? 'index,follow' : 'noindex,nofollow,noarchive';
 const listItems = cultivars.map(({ id, name }) =>

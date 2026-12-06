@@ -3,6 +3,7 @@
 import argparse
 import shutil
 from hashlib import sha256
+from html import escape
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -28,6 +29,54 @@ expected = {
 SITE_ROOT = 'https://cannabis-strain-wisdom.github.io/strain-atlas/'
 ROBOTS_ORIGINAL = b'<meta name="robots" content="noindex,nofollow,noarchive">'
 ROBOTS_INDEXABLE = b'<meta name="robots" content="noarchive">'
+
+DESCRIPTIONS = {
+    'index.html': (
+        'Explore seven English cannabis cultivar profiles, with sources for individual claims '
+        'and clear labels for what the evidence does not confirm.'
+    ),
+    'cultivars/ak-47/index.html': (
+        'Read the Serious Seeds AK-47 profile: documented breeding-stock origins, '
+        'combined taste and aroma notes, and what is not known about its direct parents.'
+    ),
+    'cultivars/do-si-dos/index.html': (
+        'Trace Do-Si-Dos to Archive Seed Bank’s OGKB × Face Off OG BX1 cross, '
+        'with a separately attributed aroma description.'
+    ),
+    'cultivars/green-poison/index.html': (
+        'Explore Sweet Seeds’ original Green Poison (SWS14), its documented sweet aroma '
+        'with a Skunk background, and what the sources leave unconfirmed.'
+    ),
+    'cultivars/jack-herer/index.html': (
+        'Read the profile of Sensi Seeds’ Jack Herer Regular, including its hybrid classification '
+        'and sharp, savoury and earthy aroma.'
+    ),
+    'cultivars/northern-lights/index.html': (
+        'Explore Sensi Seeds’ Northern Lights Regular, from its Afghani × Thai background '
+        'to its musky, sweet and earthy aroma with a hint of honey.'
+    ),
+    'cultivars/panama-x-bangi-haze/index.html': (
+        'Trace Panama x Bangi Haze to ACE Seeds’ Panama Goddess × Bangi Haze cross '
+        'and read the breeder’s combined bouquet description.'
+    ),
+    'cultivars/super-lemon-haze/index.html': (
+        'Read about Green House Seed Co.’s feminised Super Lemon Haze, '
+        'the Lemon Skunk × Super Silver Haze cross, and why aroma remains unconfirmed.'
+    ),
+}
+
+
+def search_metadata(name, route):
+    ja = SITE_ROOT + route
+    en = SITE_ROOT + 'en/' + route
+    links = [('ja', ja), ('en', en), ('x-default', ja)]
+    tags = [
+        f'<meta name="description" content="{escape(DESCRIPTIONS[name], quote=True)}">',
+        f'<link rel="canonical" href="{escape(en, quote=True)}">',
+        *(f'<link rel="alternate" hreflang="{language}" href="{escape(url, quote=True)}">'
+          for language, url in links),
+    ]
+    return ''.join(tags).encode('utf-8')
 
 
 def stage(source, output):
@@ -61,10 +110,13 @@ def stage(source, output):
             if sha256(data).hexdigest() != digest:
                 raise ValueError(f'checksum mismatch: {name}')
             if name.endswith('/index.html') or name == 'index.html':
-                if data.count(ROBOTS_ORIGINAL) != 1:
-                    raise ValueError(f'unexpected robots meta: {name}')
-                data = data.replace(ROBOTS_ORIGINAL, ROBOTS_INDEXABLE, 1)
-                pages.append(SITE_ROOT + 'en/' + name.removesuffix('index.html'))
+                head, closing, rest = data.partition(b'</head>')
+                if not closing or head.count(ROBOTS_ORIGINAL) != 1 or name not in DESCRIPTIONS:
+                    raise ValueError(f'unexpected English metadata input: {name}')
+                route = name.removesuffix('index.html')
+                head = head.replace(ROBOTS_ORIGINAL, ROBOTS_INDEXABLE + search_metadata(name, route), 1)
+                data = head + closing + rest
+                pages.append(SITE_ROOT + 'en/' + route)
             target = staging / name
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(data)
