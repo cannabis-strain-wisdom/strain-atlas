@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 183,
-    "sources": 339,
+    "cultivars": 184,
+    "sources": 340,
     "entities": 49
   },
   "explore": {
@@ -172,6 +172,7 @@
       "gorilla-glue-4-s1",
       "granny-candy",
       "green-poison",
+      "hawaiian-snow",
       "honduras-x-panama",
       "jack-47",
       "jager-s1",
@@ -46346,6 +46347,243 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hawaiian-snow",
+      "status": "review",
+      "name": "Hawaiian Snow",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "green-house-seed-company-hawaiian-snow-ghsc134-catalogue-orig"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 80,
+            "indica": 20,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 80,
+              "indica": 20,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "green-house-seed-company-hawaiian-snow-ghsc134-catalogue-orig"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元は、ハワイ由来のサティバ系ランドレースと、ラオス由来の古い種子を使った交配と記載しています。親の品種名や個体IDは確認できませんでした。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "green-house-seed-company-hawaiian-snow-ghsc134-catalogue-orig"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "スパイシー",
+          "炒めタマネギ"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "スパイシー",
+            "炒めタマネギ"
+          ],
+          "details": [
+            {
+              "rawMatch": "spicy",
+              "reviewLabelJa": "スパイシー",
+              "plainMeaningJa": "香辛料のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "香辛料"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "fried-onion",
+              "reviewLabelJa": "炒めタマネギ",
+              "plainMeaningJa": "炒めたタマネギを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "タマネギ"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は、スパイシーな香りと、炒めたタマネギを思わせる香りを記載しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "green-house-seed-company-hawaiian-snow-ghsc134-catalogue-orig"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 23,
+              "unit": "%",
+              "valueText": "23%",
+              "confidence": "B",
+              "sourceRefs": [
+                "green-house-seed-company-hawaiian-snow-ghsc134-catalogue-orig"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.17,
+              "unit": "%",
+              "valueText": "0.17%",
+              "confidence": "B",
+              "sourceRefs": [
+                "green-house-seed-company-hawaiian-snow-ghsc134-catalogue-orig"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBN",
+              "label": "CBN",
+              "valueKind": "exact",
+              "value": 0.12,
+              "unit": "%",
+              "valueText": "0.12%",
+              "confidence": "B",
+              "sourceRefs": [
+                "green-house-seed-company-hawaiian-snow-ghsc134-catalogue-orig"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "green-house-seed-company-hawaiian-snow-ghsc134-catalogue-orig"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元の受賞歴には、2003年のHTCCと2007年のIC420 Growers Cupでの1位が記されています。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "green-house-seed-company-hawaiian-snow-ghsc134-catalogue-orig"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元は、ハワイ由来のサティバ系ランドレースと、ラオス由来の古い種子を使った交配と記載しています。親の品種名や個体IDは確認できませんでした。",
+          "history": "育種元の受賞歴には、2003年のHTCCと2007年のIC420 Growers Cupでの1位が記されています。",
+          "aromaNote": "育種元は、スパイシーな香りと、炒めたタマネギを思わせる香りを記載しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/hawaiian-snow/primary.webp",
+          "alt": "Hawaiian Snowの育種元の形態記述をもとにしたAI参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -52729,6 +52967,28 @@
         "lineage",
         "morphology",
         "breeder"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "green-house-seed-company-hawaiian-snow-ghsc134-catalogue-orig": {
+      "schemaVersion": 1,
+      "id": "green-house-seed-company-hawaiian-snow-ghsc134-catalogue-orig",
+      "publisher": "Green House Seed Company",
+      "title": "Green House Seed Company Originator cultivar catalogue, Hawaiian Snow GHSC134, description and awards",
+      "url": "https://shop.greenhouseseeds.nl/medicinal-seeds/hawaiian-snow/?variation_id=17",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "aroma",
+        "morphology",
+        "visual",
+        "cannabinoids",
+        "history"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
