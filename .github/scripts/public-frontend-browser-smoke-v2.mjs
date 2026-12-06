@@ -135,7 +135,7 @@ async function main() {
   await cdp.send('Page.navigate', { url: navigationUrl(new URL('../', baseUrl).href) });
   await waitFor(() => evalv(`document.readyState==='complete' && /品種収録｜最新：/.test(document.getElementById('home-catalog-summary')?.textContent||'')`), 'home summary');
   const homeLinks = await evalv(`Array.from(document.querySelectorAll('.home-quick-links a')).map(a=>a.getAttribute('href'))`);
-  if (JSON.stringify(homeLinks) !== JSON.stringify(['latest/', 'topics/', 'family-tree/', 'all/', 'news/'])) throw new Error('Home links mismatch');
+  if (JSON.stringify(homeLinks) !== JSON.stringify(['latest/', 'topics/', 'family-tree/', 'all/', 'news/', 'en/'])) throw new Error('Home links mismatch');
   if (await evalv(`!!document.getElementById('latest-disclosure') || !!document.getElementById('all-disclosure')`)) throw new Error('Duplicate home sections');
   await evalv(`(()=>{const e=document.getElementById('search');e.value='Bubble Gum';e.dispatchEvent(new Event('input',{bubbles:true}));return true})()`);
   await waitFor(() => evalv(`!document.getElementById('home-search-results').hidden && document.querySelectorAll('#home-search-grid a').length>0`), 'in-place home search');

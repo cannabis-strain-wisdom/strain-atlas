@@ -408,11 +408,12 @@ const listItems = cultivars.map(({ id, name }) =>
 const catalogShellPath = path.resolve('catalog-shell.html');
 if (!fs.existsSync(catalogShellPath)) throw new Error('catalog shell missing');
 const shell = fs.readFileSync(catalogShellPath, 'utf8');
-function routeShell(route, title, hiddenSection) {
+function routeShell(route, title, description, hiddenSection) {
   let html = shell.replace('<head>', '<head>\n  <base href="../">')
     .replace(/<link rel="canonical" href="[^"]+">/, `<link rel="canonical" href="${escapeHtml(siteRoot + route)}/">`)
     .replace(/<meta property="og:url" content="[^"]+">/, `<meta property="og:url" content="${escapeHtml(siteRoot + route)}/">`)
     .replace(/<title>[^<]+<\/title>/, `<title>${escapeHtml(title)} | Cannabis Strain Wisdom</title>`)
+    .replace(/<meta name="description" content="[^"]+">/, `<meta name="description" content="${escapeHtml(description)}">`)
     .replace('</head>', `<style>.home-content > ${hiddenSection}{display:none!important}</style>\n</head>`)
     .replace('</body>', '<script defer src="name-relationships-v1.js?v=1"></script><script defer src="family-tree-v1.js?v=1"></script><script defer src="detail-interaction-v1.js?v=1"></script><script defer src="detail-share-v2.js?v=1"></script>\n</body>')
     .replace('id="all-disclosure" data-content-panel', 'id="all-disclosure" open data-content-panel');
@@ -421,10 +422,11 @@ function routeShell(route, title, hiddenSection) {
   fs.writeFileSync(path.join(directory, 'index.html'), html);
   return html;
 }
-let catalogPage = routeShell('all', 'すべての品種', '.latest-section')
+let catalogPage = routeShell('all', 'すべての品種', '公開中の品種を一覧で確認できます。品種名や別名で検索し、タイプや育種世代、育種元で絞り込めます。', '.latest-section')
   .replace('<main class="shell">', `<main class="shell">\n    ${topBreadcrumb('./')}`);
-routeShell('latest', '新着の品種', '.all-cultivars-section');
-const familyPage = routeShell('family-tree', '系統から探す', '.all-cultivars-section')
+routeShell('latest', '新着の品種', '図鑑に新しく公開された品種を掲載順に確認できます。各品種のページでは来歴や出典を読めます。', '.all-cultivars-section');
+const familyPage = routeShell('family-tree', '系統から探す', '図鑑に掲載している品種を系統一覧から探せます。系譜図では資料に基づく接続状態を区別して表示します。', '.all-cultivars-section')
+  .replace(/<h1([^>]* id="site-title"[^>]*)>(.*?)<\/h1>/, '<p$1>$2</p>')
   .replace('<main class="shell">', `<main class="shell" id="family-tree-page">
     <nav aria-label="品種を探す"><a href="./">ホーム</a> · <a href="all/">すべての品種</a></nav>
     <h1>系統から探す</h1>
