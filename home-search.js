@@ -203,7 +203,7 @@
   }).then(markup => {
     const list = new DOMParser().parseFromString(markup, 'text/html');
     const seen = new Set();
-    topics = Array.from(list.querySelectorAll('main > article > h2 > a')).flatMap(link => {
+    topics = Array.from(list.querySelectorAll('main > .article-list > article.article-card > div > h2 > a')).flatMap(link => {
       const href = link.getAttribute('href');
       const title = text(link.textContent);
       if (!title || !/^[a-z0-9]+(?:-[a-z0-9]+)*\/$/.test(href || '') || seen.has(href)) return [];
