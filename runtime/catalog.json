@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 187,
-    "sources": 345,
+    "cultivars": 188,
+    "sources": 348,
     "entities": 49
   },
   "explore": {
@@ -183,6 +183,7 @@
       "malawi-x-panama",
       "mango-smile",
       "master-kush",
+      "mimosa-x-orange-punch",
       "nepal-mist",
       "oldtimers-haze",
       "orange-bud",
@@ -47192,6 +47193,327 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "mimosa-x-orange-punch",
+      "status": "review",
+      "name": "Mimosa x Orange Punch",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "barneys-farm-mimosa-x-orange-punch-global-profile",
+            "barneys-farm-mimosa-x-orange-punch-us-profile",
+            "barneys-farm-mimosa-x-orange-punch-uk-catalogue"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 35,
+            "indica": 65,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 35,
+              "indica": 65,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-mimosa-x-orange-punch-global-profile"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元の遺伝情報欄は Mimosa Evo × Orange Punch です。本文は戻し交配にも触れていますが、親の個体IDや戻し交配の世代は未確認です。Auto版は別扱いです。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "barneys-farm-mimosa-x-orange-punch-global-profile"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "スイート",
+          "マンダリン",
+          "キャンディ",
+          "柑橘を思わせる香り",
+          "タンジェリンの飴",
+          "柑橘系のオレンジ飴"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "スイート",
+            "マンダリン",
+            "キャンディ",
+            "柑橘を思わせる香り",
+            "タンジェリンの飴",
+            "柑橘系のオレンジ飴"
+          ],
+          "details": [
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "mandarin",
+              "reviewLabelJa": "マンダリン",
+              "plainMeaningJa": "マンダリンを思わせる柑橘の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "マンダリン"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "candy",
+              "reviewLabelJa": "キャンディ",
+              "plainMeaningJa": "キャンディのような甘い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "甘い香り"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "citrus-like",
+              "reviewLabelJa": "柑橘を思わせる香り",
+              "plainMeaningJa": "柑橘類に似た香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "tangerine-candy",
+              "reviewLabelJa": "タンジェリンの飴",
+              "plainMeaningJa": "タンジェリン味の飴を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "citrussy candy orange",
+              "reviewLabelJa": "柑橘系のオレンジ飴",
+              "plainMeaningJa": "柑橘の印象があるオレンジ飴のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は、マンダリンやキャンディーのような甘い香りを記載しています。本文にも、タンジェリン味の飴や柑橘を思わせる香りが挙げられています。"
+        }
+      },
+      "terpenes": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-mimosa-x-orange-punch-global-profile"
+        ],
+        "items": [
+          "beta-caryophyllene",
+          "linalool",
+          "limonene"
+        ],
+        "evidenceMode": "QUALITATIVE",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "qualitative-profile",
+          "items": [
+            {
+              "id": "beta-caryophyllene",
+              "labelJa": "β-カリオフィレン",
+              "qualitativeLevel": "present",
+              "levelJa": "確認",
+              "visualRole": "presence"
+            },
+            {
+              "id": "linalool",
+              "labelJa": "リナロール",
+              "qualitativeLevel": "present",
+              "levelJa": "確認",
+              "visualRole": "presence"
+            },
+            {
+              "id": "limonene",
+              "labelJa": "リモネン",
+              "qualitativeLevel": "present",
+              "levelJa": "確認",
+              "visualRole": "presence"
+            }
+          ],
+          "noteJa": "育種元はβ-カリオフィレン、リナロール、リモネンを挙げています。測定値や順位は確認できません。"
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "barneys-farm-mimosa-x-orange-punch-global-profile",
+          "barneys-farm-mimosa-x-orange-punch-us-profile",
+          "barneys-farm-mimosa-x-orange-punch-uk-catalogue"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 30,
+              "unit": "%",
+              "valueText": "30%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-mimosa-x-orange-punch-global-profile"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 32,
+              "unit": "%",
+              "valueText": "32%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-mimosa-x-orange-punch-us-profile"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 1,
+              "unit": "%",
+              "valueText": "1%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-mimosa-x-orange-punch-uk-catalogue"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 26,
+              "maxValue": 30,
+              "unit": "%",
+              "valueText": "26〜30%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-mimosa-x-orange-punch-uk-catalogue"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-mimosa-x-orange-punch-global-profile"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元の遺伝情報欄は Mimosa Evo × Orange Punch です。本文は戻し交配にも触れていますが、親の個体IDや戻し交配の世代は未確認です。Auto版は別扱いです。",
+          "aromaNote": "育種元は、マンダリンやキャンディーのような甘い香りを記載しています。本文にも、タンジェリン味の飴や柑橘を思わせる香りが挙げられています。",
+          "terpeneNote": "育種元はβ-カリオフィレン、リナロール、リモネンを挙げています。測定値や順位は確認できません。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/mimosa-x-orange-punch/primary.webp",
+          "alt": "Mimosa x Orange Punchの育種元資料をもとにしたAI参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -53699,6 +54021,63 @@
         "aroma",
         "morphology",
         "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-mimosa-x-orange-punch-global-profile": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-mimosa-x-orange-punch-global-profile",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm, Mimosa x Orange Punch: global photoperiod cultivar profile 552",
+      "url": "https://www.barneysfarm.com/mimosa-x-orange-punch-552",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "aroma",
+        "morphology",
+        "visual",
+        "cannabinoids",
+        "terpenes"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-mimosa-x-orange-punch-us-profile": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-mimosa-x-orange-punch-us-profile",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm, Mimosa x Orange Punch: US photoperiod cultivar profile 552",
+      "url": "https://www.barneysfarm.com/us/mimosa-x-orange-punch-weed-strain-552",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "aroma",
+        "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-mimosa-x-orange-punch-uk-catalogue": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-mimosa-x-orange-punch-uk-catalogue",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm, Mimosa x Orange Punch: UK catalogue page 35, feminized cultivar, not Auto",
+      "url": "https://www.barneysfarm.com/brochures/uk-catalogue.pdf#page=35",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "ratio",
+        "cannabinoids"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"

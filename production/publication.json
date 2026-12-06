@@ -921,6 +921,11 @@
       "strainId": "master-kush",
       "state": "published",
       "publishedAt": "2026-12-06T02:23:36Z"
+    },
+    {
+      "strainId": "mimosa-x-orange-punch",
+      "state": "published",
+      "publishedAt": "2026-12-06T02:23:36Z"
     }
   ]
 }
