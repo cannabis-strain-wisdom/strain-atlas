@@ -941,6 +941,11 @@
       "strainId": "chronic",
       "state": "published",
       "publishedAt": "2026-12-07T02:36:21Z"
+    },
+    {
+      "strainId": "doughnut-glaze",
+      "state": "published",
+      "publishedAt": "2026-12-07T02:36:21Z"
     }
   ]
 }

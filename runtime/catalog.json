@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 191,
-    "sources": 351,
+    "cultivars": 192,
+    "sources": 352,
     "entities": 49
   },
   "explore": {
@@ -164,6 +164,7 @@
       "critical-mass",
       "crystal-candy",
       "dark-devil-auto",
+      "doughnut-glaze",
       "durban-poison-s1",
       "early-skunk",
       "euforia",
@@ -47840,6 +47841,237 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "doughnut-glaze",
+      "status": "review",
+      "name": "Doughnut Glaze Feminized",
+      "jp": "ドーナツ・グレーズ",
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "B",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sensi-seeds-doughnut-glaze-official-profile"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 50,
+            "indica": 50,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 50,
+              "indica": 50,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sensi-seeds-doughnut-glaze-official-profile"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sensi Seedsの公式資料では、Malibu OG Gold × (Sourdough #1 × Frosted Flakes) と記載されています。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sensi-seeds-doughnut-glaze-official-profile"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "クリーミーな生地",
+          "スイカ",
+          "プラム",
+          "発酵したサワードウ",
+          "燃料のような鋭い香り",
+          "デザートのような香り",
+          "豊かな土の香り",
+          "砂糖のように甘いバニラ",
+          "サワードウ",
+          "ディーゼル"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "クリーミーな生地",
+            "スイカ",
+            "プラム",
+            "発酵したサワードウ",
+            "燃料のような鋭い香り",
+            "デザートのような香り",
+            "豊かな土の香り",
+            "砂糖のように甘いバニラ",
+            "サワードウ",
+            "ディーゼル"
+          ],
+          "details": [
+            {
+              "rawMatch": "creamy dough",
+              "reviewLabelJa": "クリーミーな生地",
+              "plainMeaningJa": "クリーミーな生地",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "watermelon",
+              "reviewLabelJa": "スイカ",
+              "plainMeaningJa": "スイカを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "plums",
+              "reviewLabelJa": "プラム",
+              "plainMeaningJa": "プラム",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "fermented sourdough",
+              "reviewLabelJa": "発酵したサワードウ",
+              "plainMeaningJa": "発酵したサワードウ",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "fuel-like sharpness",
+              "reviewLabelJa": "燃料のような鋭い香り",
+              "plainMeaningJa": "燃料のような鋭い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "dessert-like",
+              "reviewLabelJa": "デザートのような香り",
+              "plainMeaningJa": "デザートのような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "earthy richness",
+              "reviewLabelJa": "豊かな土の香り",
+              "plainMeaningJa": "豊かな土の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "sugary vanilla",
+              "reviewLabelJa": "砂糖のように甘いバニラ",
+              "plainMeaningJa": "砂糖のように甘いバニラ",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "sourdough",
+              "reviewLabelJa": "サワードウ",
+              "plainMeaningJa": "サワードウ",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "diesel",
+              "reviewLabelJa": "ディーゼル",
+              "plainMeaningJa": "ディーゼル燃料を思わせる燃料香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "燃料"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "Sensi Seedsの公式品種ページでは、クリーミーな生地を思わせる香りに、スイカやプラムの香りが重なります。乾燥後は、甘いバニラやサワードウ、ディーゼルを思わせる香りが記載されています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Sensi Seedsの公式資料では、Malibu OG Gold × (Sourdough #1 × Frosted Flakes) と記載されています。",
+          "aromaNote": "Sensi Seedsの公式品種ページでは、クリーミーな生地を思わせる香りに、スイカやプラムの香りが重なります。乾燥後は、甘いバニラやサワードウ、ディーゼルを思わせる香りが記載されています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/doughnut-glaze/primary.webp",
+          "alt": "Doughnut Glaze Feminizedの公式の形態記述に基づく花期のAI参考画像",
+          "rights": "Original AI reference based on written breeder observations. No source photograph is copied or used as a reference input.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -54455,6 +54687,26 @@
         "morphology",
         "visual",
         "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-06"
+    },
+    "sensi-seeds-doughnut-glaze-official-profile": {
+      "schemaVersion": 1,
+      "id": "sensi-seeds-doughnut-glaze-official-profile",
+      "publisher": "Sensi Seeds",
+      "title": "Doughnut Glaze Feminized",
+      "url": "https://sensiseeds.com/en/feminized-seeds/high-times/doughnut-glaze-feminized",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "aroma",
+        "flavor",
+        "morphology",
+        "history"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-06"
