@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 188,
-    "sources": 348,
+    "cultivars": 189,
+    "sources": 349,
     "entities": 49
   },
   "explore": {
@@ -150,6 +150,7 @@
       "big-bud",
       "big-foot",
       "black-jack",
+      "black-maple",
       "bubba-kush-s1",
       "bubblegum-s1",
       "chemdog-d-s1",
@@ -47514,6 +47515,101 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "black-maple",
+      "status": "review",
+      "name": "Black Maple",
+      "jp": "ブラック・メイプル",
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "specialistDatabase",
+        "sourceRefs": [
+          "leafly-strain-of-the-year-2026-black-maple"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "LeaflyはDulce de UvaとSherbangerの子孫と記載。公式一覧の添付クロール抜粋の交配式と整合。方向・個体IDは未確認。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "LeaflyはDulce de UvaとSherbangerの子孫と記載。公式一覧の添付クロール抜粋の交配式と整合。方向・個体IDは未確認。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/black-maple/primary.webp",
+          "alt": "Black Mapleの品種固有の形態を示さないAI植物参考画像",
+          "rights": "Original AI reference based on bounded text. Source photographs are not copied or republished.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -54081,6 +54177,22 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
+    },
+    "leafly-strain-of-the-year-2026-black-maple": {
+      "schemaVersion": 1,
+      "id": "leafly-strain-of-the-year-2026-black-maple",
+      "publisher": "Leafly",
+      "title": "Our top 10 strains of 2026: The Strain of the Year nominees — Black Maple",
+      "url": "https://www.leafly.ca/news/strains-products/best-cannabis-strains-spring",
+      "sourceType": "specialistDatabase",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-06"
     }
   },
   "entities": {

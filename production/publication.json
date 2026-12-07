@@ -926,6 +926,11 @@
       "strainId": "mimosa-x-orange-punch",
       "state": "published",
       "publishedAt": "2026-12-06T02:23:36Z"
+    },
+    {
+      "strainId": "black-maple",
+      "state": "published",
+      "publishedAt": "2026-12-07T02:36:21Z"
     }
   ]
 }
