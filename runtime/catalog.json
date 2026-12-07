@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 189,
-    "sources": 349,
+    "cultivars": 190,
+    "sources": 350,
     "entities": 49
   },
   "explore": {
@@ -155,6 +155,7 @@
       "bubblegum-s1",
       "chemdog-d-s1",
       "cherry-pie-s1",
+      "chimera",
       "cookies-kush",
       "cream-47",
       "cream-caramel",
@@ -47610,6 +47611,101 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chimera",
+      "status": "review",
+      "name": "Chimera",
+      "jp": "キメラ",
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "specialistDatabase",
+        "sourceRefs": [
+          "seedfinder-beleaf-chimera-lineage"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "SeedFinderと添付LeaflyはWhite Truffle × The Creatureと記載。BeLeaf公式単体ページは未取得。#2/#3/#4の系譜は混ぜない。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "SeedFinderと添付LeaflyはWhite Truffle × The Creatureと記載。BeLeaf公式単体ページは未取得。#2/#3/#4の系譜は混ぜない。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/chimera/primary.webp",
+          "alt": "Chimeraの品種固有の形態を示さないAI植物参考画像",
+          "rights": "Original AI reference based on bounded text. Source photographs are not copied or republished.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -54190,6 +54286,20 @@
         "breeder",
         "lineage",
         "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-06"
+    },
+    "seedfinder-beleaf-chimera-lineage": {
+      "schemaVersion": 1,
+      "id": "seedfinder-beleaf-chimera-lineage",
+      "publisher": "SeedFinder",
+      "title": "Chimera by BeLeaf Cannabis",
+      "url": "https://seedfinder.eu/en/strain-info/chimera/beleaf-cannabis",
+      "sourceType": "specialistDatabase",
+      "supports": [
+        "identity",
+        "lineage"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-06"
