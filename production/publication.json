@@ -936,6 +936,11 @@
       "strainId": "chimera",
       "state": "published",
       "publishedAt": "2026-12-07T02:36:21Z"
+    },
+    {
+      "strainId": "chronic",
+      "state": "published",
+      "publishedAt": "2026-12-07T02:36:21Z"
     }
   ]
 }

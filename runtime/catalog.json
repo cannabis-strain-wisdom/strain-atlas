@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 190,
-    "sources": 350,
+    "cultivars": 191,
+    "sources": 351,
     "entities": 49
   },
   "explore": {
@@ -156,6 +156,7 @@
       "chemdog-d-s1",
       "cherry-pie-s1",
       "chimera",
+      "chronic",
       "cookies-kush",
       "cream-47",
       "cream-caramel",
@@ -47706,6 +47707,139 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chronic",
+      "status": "review",
+      "name": "Chronic",
+      "jp": "クロニック",
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "serious-seeds-chronic-official"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "公式Pedigreeは Northern Lights/Skunk x Northern Lights/AK-47。親個体IDは未確認。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "serious-seeds-chronic-official"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "甘いハチミツ",
+          "ほのかに甘い香り",
+          "ぴりっとした香り"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "甘いハチミツ",
+            "ほのかに甘い香り",
+            "ぴりっとした香り"
+          ],
+          "details": [
+            {
+              "rawMatch": "sweet honey",
+              "reviewLabelJa": "甘いハチミツ",
+              "plainMeaningJa": "甘いハチミツ",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "mildly sweet",
+              "reviewLabelJa": "ほのかに甘い香り",
+              "plainMeaningJa": "ほのかに甘い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "piquancy",
+              "reviewLabelJa": "ぴりっとした香り",
+              "plainMeaningJa": "ぴりっとした香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "Serious Seedsの公式資料には、甘いハチミツを思わせる香りと、ほのかな甘さにぴりっとした香りが加わるとの記述があります。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "公式Pedigreeは Northern Lights/Skunk x Northern Lights/AK-47。親個体IDは未確認。",
+          "aromaNote": "Serious Seedsの公式資料には、甘いハチミツを思わせる香りと、ほのかな甘さにぴりっとした香りが加わるとの記述があります。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/chronic/primary.webp",
+          "alt": "Chronicの公式資料に基づくAI植物参考画像",
+          "rights": "Original AI reference based on bounded text. Source photographs are not copied or republished.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -54300,6 +54434,27 @@
       "supports": [
         "identity",
         "lineage"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-06"
+    },
+    "serious-seeds-chronic-official": {
+      "schemaVersion": 1,
+      "id": "serious-seeds-chronic-official",
+      "publisher": "Serious Seeds",
+      "title": "Chronic",
+      "url": "https://www.seriousseeds.com/cannabis-seeds/chronic",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "aroma",
+        "history",
+        "morphology",
+        "visual",
+        "cannabinoids"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-06"
