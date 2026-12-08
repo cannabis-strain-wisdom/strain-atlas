@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 193,
-    "sources": 353,
+    "cultivars": 194,
+    "sources": 355,
     "entities": 49
   },
   "explore": {
@@ -189,6 +189,7 @@
       "mango-smile",
       "master-kush",
       "mimosa-x-orange-punch",
+      "mohan-ram",
       "nepal-mist",
       "oldtimers-haze",
       "orange-bud",
@@ -48310,6 +48311,249 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "mohan-ram",
+      "status": "review",
+      "name": "Mohan Ram",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-mohan-ram-sws09-catalogue-2021"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 15,
+            "indica": 85,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 15,
+              "indica": 85,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-mohan-ram-sws09-catalogue-2021"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元は、White Widowの選抜クローンとS.A.D. Sweet Afgani Delicious S1（SWS02）の交配としています。White Widowの個体IDは未確認です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sweet-seeds-mohan-ram-sws09-catalogue-2021"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "フレッシュ",
+          "フローラル",
+          "フルーティー",
+          "スイート",
+          "ムスク"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "フレッシュ",
+            "フローラル",
+            "フルーティー",
+            "スイート",
+            "ムスク"
+          ],
+          "details": [
+            {
+              "rawMatch": "fresh",
+              "reviewLabelJa": "フレッシュ",
+              "plainMeaningJa": "新鮮で軽やかな印象の香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "新鮮"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "floral",
+              "reviewLabelJa": "フローラル",
+              "plainMeaningJa": "花のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "花"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "fruity",
+              "reviewLabelJa": "フルーティー",
+              "plainMeaningJa": "果実全般を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "果実"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "musk",
+              "reviewLabelJa": "ムスク",
+              "plainMeaningJa": "ムスクを思わせる重く甘い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "麝香"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は、甘いムスク香に、フローラルでフルーティーな爽やかさが加わると記載しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-mohan-ram-sws09-catalogue-2024"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 1.4,
+              "unit": "%",
+              "valueText": "1.4%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-mohan-ram-sws09-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 18,
+              "maxValue": 21,
+              "unit": "%",
+              "valueText": "18〜21%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-mohan-ram-sws09-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-mohan-ram-sws09-catalogue-2021"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元は、White Widowの選抜クローンとS.A.D. Sweet Afgani Delicious S1（SWS02）の交配としています。White Widowの個体IDは未確認です。",
+          "aromaNote": "育種元は、甘いムスク香に、フローラルでフルーティーな爽やかさが加わると記載しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/mohan-ram/primary.webp",
+          "alt": "Mohan Ramの育種元の形態記述をもとにしたAI参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -54968,6 +55212,43 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-06"
+    },
+    "sweet-seeds-mohan-ram-sws09-catalogue-2021": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-mohan-ram-sws09-catalogue-2021",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2021 English catalogue, Mohan Ram SWS09, p. 38",
+      "url": "https://sweetseeds.es/blog/wp-content/uploads/catalogos/2021/en/catalogo.pdf#page=38",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "aroma",
+        "morphology",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-mohan-ram-sws09-catalogue-2024": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-mohan-ram-sws09-catalogue-2024",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2024 Spanish catalogue, Mohan Ram SWS09, p. 52",
+      "url": "https://sweetseeds.es/upload/catalogos/2024/es.pdf#page=52&search=Mohan%20Ram",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "classification",
+        "ratio",
+        "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
     }
   },
   "entities": {
