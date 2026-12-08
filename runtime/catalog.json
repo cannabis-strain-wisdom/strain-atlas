@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 195,
-    "sources": 355,
+    "cultivars": 196,
+    "sources": 356,
     "entities": 49
   },
   "explore": {
@@ -191,6 +191,7 @@
       "mimosa-x-orange-punch",
       "mohan-ram",
       "moroccan-peaches",
+      "motavation",
       "nepal-mist",
       "oldtimers-haze",
       "orange-bud",
@@ -48640,6 +48641,130 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "motavation",
+      "status": "review",
+      "name": "Motavation",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "serious-seeds-motavation-official-profile"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sensi StarとWarlockの育種プロジェクト。交配方向と個体IDは未確認。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "serious-seeds-motavation-official-profile",
+          "serious-seeds-history"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Serious Seedsの記録では2013年Expogrow Cup（Irun）のIndica部門で1位。公式沿革ではMagus作品として扱う。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "serious-seeds-motavation-official-profile"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "育種元は、低めの体つき、花やシュガーリーフに樹脂腺が多いと説明しています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Sensi StarとWarlockの育種プロジェクト。交配方向と個体IDは未確認。",
+          "history": "Serious Seedsの記録では2013年Expogrow Cup（Irun）のIndica部門で1位。公式沿革ではMagus作品として扱う。",
+          "morphologyNote": "育種元は、低めの体つき、花やシュガーリーフに樹脂腺が多いと説明しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/motavation/primary.webp",
+          "alt": "Motavationの植物参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -55332,6 +55457,25 @@
         "classification",
         "ratio",
         "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "serious-seeds-motavation-official-profile": {
+      "schemaVersion": 1,
+      "id": "serious-seeds-motavation-official-profile",
+      "publisher": "Serious Seeds",
+      "title": "Serious Seeds: Motavation",
+      "url": "https://www.seriousseeds.com/cannabis-seeds/motavation",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "morphology",
+        "history",
+        "aroma"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"

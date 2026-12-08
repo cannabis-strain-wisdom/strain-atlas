@@ -961,6 +961,11 @@
       "strainId": "moroccan-peaches",
       "state": "published",
       "publishedAt": "2026-12-08T07:10:35Z"
+    },
+    {
+      "strainId": "motavation",
+      "state": "published",
+      "publishedAt": "2026-12-08T07:10:35Z"
     }
   ]
 }
