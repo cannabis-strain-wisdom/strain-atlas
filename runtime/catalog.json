@@ -7,7 +7,7 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 194,
+    "cultivars": 195,
     "sources": 355,
     "entities": 49
   },
@@ -190,6 +190,7 @@
       "master-kush",
       "mimosa-x-orange-punch",
       "mohan-ram",
+      "moroccan-peaches",
       "nepal-mist",
       "oldtimers-haze",
       "orange-bud",
@@ -48553,6 +48554,91 @@
             "state": "MISSING_APPROVED_PUBLIC_PROSE"
           }
         ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "moroccan-peaches",
+      "status": "review",
+      "name": "Moroccan Peaches",
+      "jp": "モロッカン・ピーチズ",
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "display": "",
+        "parents": []
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "publicContent": {
+        "ja": {}
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/moroccan-peaches/primary.webp",
+          "alt": "Moroccan Peachesの品種固有の形態を示さないAI植物参考画像",
+          "rights": "Original AI reference based on bounded text. Source photographs are not copied or republished.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
       }
     }
   ],
