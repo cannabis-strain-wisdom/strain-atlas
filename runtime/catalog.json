@@ -8,7 +8,7 @@
   },
   "counts": {
     "cultivars": 197,
-    "sources": 357,
+    "sources": 358,
     "entities": 49
   },
   "explore": {
@@ -48621,8 +48621,22 @@
           "items": []
         }
       },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "pcg-el-krem-peaches-official"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Purple City Geneticsの公式El Krem Peachesコレクションには、Moroccan PeachesがCheriとの交配の親として記載されています。"
+        }
+      },
       "publicContent": {
-        "ja": {}
+        "ja": {
+          "history": "Purple City Geneticsの公式El Krem Peachesコレクションには、Moroccan PeachesがCheriとの交配の親として記載されています。"
+        }
       },
       "visuals": [
         {
@@ -55650,6 +55664,21 @@
         "history",
         "morphology",
         "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-06"
+    },
+    "pcg-el-krem-peaches-official": {
+      "schemaVersion": 1,
+      "id": "pcg-el-krem-peaches-official",
+      "publisher": "Purple City Genetics",
+      "title": "El Krem Peaches",
+      "url": "https://www.purplecitygenetics.com/el-krem-peaches",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "history"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-06"
