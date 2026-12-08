@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 192,
-    "sources": 352,
+    "cultivars": 193,
+    "sources": 353,
     "entities": 49
   },
   "explore": {
@@ -178,6 +178,7 @@
       "green-poison",
       "hawaiian-snow",
       "honduras-x-panama",
+      "ice-cheeks",
       "jack-47",
       "jager-s1",
       "jelly-donutz",
@@ -48072,6 +48073,243 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ice-cheeks",
+      "status": "review",
+      "name": "Ice Cheeks Feminized",
+      "jp": "アイス・チークス",
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "B",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sensi-seeds-ice-cheeks-official-profile"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 60,
+            "indica": 40,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 60,
+              "indica": 40,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sensi-seeds-ice-cheeks-official-profile"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sensi Seedsの公式資料では、Sensi Skunk × Cold Snap と記載されています。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sensi-seeds-ice-cheeks-official-profile"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "爽やかな柑橘",
+          "果実風味のキャンディ",
+          "みずみずしいブドウ",
+          "スカンク系",
+          "甘い花の香り",
+          "酸味を思わせる柑橘",
+          "花のような香り",
+          "ガス",
+          "レジナス",
+          "ウッディ"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "爽やかな柑橘",
+            "果実風味のキャンディ",
+            "みずみずしいブドウ",
+            "スカンク系",
+            "甘い花の香り",
+            "酸味を思わせる柑橘",
+            "花のような香り",
+            "ガス",
+            "レジナス",
+            "ウッディ"
+          ],
+          "details": [
+            {
+              "rawMatch": "zesty citrus",
+              "reviewLabelJa": "爽やかな柑橘",
+              "plainMeaningJa": "爽やかな柑橘",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "fruity candy",
+              "reviewLabelJa": "果実風味のキャンディ",
+              "plainMeaningJa": "果実風味のキャンディ",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "juicy grapes",
+              "reviewLabelJa": "みずみずしいブドウ",
+              "plainMeaningJa": "みずみずしいブドウ",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "skunky",
+              "reviewLabelJa": "スカンク系",
+              "plainMeaningJa": "原資料がスカンク系と表現する強い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "スカンク系"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "floral sweetness",
+              "reviewLabelJa": "甘い花の香り",
+              "plainMeaningJa": "甘い花の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "tangy citrus",
+              "reviewLabelJa": "酸味を思わせる柑橘",
+              "plainMeaningJa": "酸味を思わせる柑橘",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "flowery",
+              "reviewLabelJa": "花のような香り",
+              "plainMeaningJa": "花のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "gas",
+              "reviewLabelJa": "ガス",
+              "plainMeaningJa": "ガス燃料を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "燃料"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "resinous",
+              "reviewLabelJa": "レジナス",
+              "plainMeaningJa": "樹脂質で濃い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "樹脂"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "woody",
+              "reviewLabelJa": "ウッディ",
+              "plainMeaningJa": "木のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "木"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "Sensi Seedsの公式品種ページでは、開花時は柑橘の香りに、果実風味のキャンディやブドウの香りが重なります。乾燥後には、柑橘に加えて花、ガス、樹脂、木を思わせる香りが記載されています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Sensi Seedsの公式資料では、Sensi Skunk × Cold Snap と記載されています。",
+          "aromaNote": "Sensi Seedsの公式品種ページでは、開花時は柑橘の香りに、果実風味のキャンディやブドウの香りが重なります。乾燥後には、柑橘に加えて花、ガス、樹脂、木を思わせる香りが記載されています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/ice-cheeks/primary.webp",
+          "alt": "Ice Cheeks Feminizedの公式の形態記述に基づく花期のAI参考画像",
+          "rights": "Original AI reference based on written breeder observations. No source photograph is copied or used as a reference input.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -54697,6 +54935,26 @@
       "publisher": "Sensi Seeds",
       "title": "Doughnut Glaze Feminized",
       "url": "https://sensiseeds.com/en/feminized-seeds/high-times/doughnut-glaze-feminized",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "aroma",
+        "flavor",
+        "morphology",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-06"
+    },
+    "sensi-seeds-ice-cheeks-official-profile": {
+      "schemaVersion": 1,
+      "id": "sensi-seeds-ice-cheeks-official-profile",
+      "publisher": "Sensi Seeds",
+      "title": "Ice Cheeks Feminized",
+      "url": "https://sensiseeds.com/en/feminized-seeds/high-times/ice-cheeks-feminized",
       "sourceType": "breederOfficial",
       "supports": [
         "identity",
