@@ -986,6 +986,11 @@
       "strainId": "psicodelicia",
       "state": "published",
       "publishedAt": "2026-12-09T05:46:09Z"
+    },
+    {
+      "strainId": "red-hot-cookies",
+      "state": "published",
+      "publishedAt": "2026-12-09T05:46:09Z"
     }
   ]
 }
