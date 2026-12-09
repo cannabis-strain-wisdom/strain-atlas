@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 198,
-    "sources": 359,
+    "cultivars": 199,
+    "sources": 360,
     "entities": 49
   },
   "explore": {
@@ -197,6 +197,7 @@
       "night-queen",
       "oldtimers-haze",
       "orange-bud",
+      "orange-hill-special",
       "pakistan-chitral-kush",
       "panama-haze",
       "panama-x-bangi-haze",
@@ -49121,6 +49122,155 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "orange-hill-special",
+      "status": "review",
+      "name": "Orange Hill Special",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "B",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "dutch-passion-orange-hill-special-official-profile"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 50,
+            "indica": 50,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 50,
+              "indica": 50,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-orange-hill-special-official-profile"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Orange Bud × Californian Orange。既存のOrange Budとは別の交配。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-orange-hill-special-official-profile"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "公式カタログによれば6世代を選抜。発売年と育種地は未確認。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dutch-passion-orange-hill-special-official-profile"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "育種元は、低めで茂る体つき、側枝に粘りのある花、オレンジ色の雌しべと説明しています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Orange Bud × Californian Orange。既存のOrange Budとは別の交配。",
+          "history": "公式カタログによれば6世代を選抜。発売年と育種地は未確認。",
+          "morphologyNote": "育種元は、低めで茂る体つき、側枝に粘りのある花、オレンジ色の雌しべと説明しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/orange-hill-special/primary.webp",
+          "alt": "Orange Hill Specialの植物参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -55888,6 +56038,26 @@
         "morphology",
         "visual",
         "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "dutch-passion-orange-hill-special-official-profile": {
+      "schemaVersion": 1,
+      "id": "dutch-passion-orange-hill-special-official-profile",
+      "publisher": "Dutch Passion",
+      "title": "Dutch Passion: Orange Hill Special",
+      "url": "https://dutch-passion.com/img/cms/Catalogues/dutch-passion-cannabis-seeds-catalogue-2023-EN.pdf#page=39",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "morphology",
+        "history",
+        "flavor",
+        "cannabinoids"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"

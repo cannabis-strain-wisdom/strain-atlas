@@ -976,6 +976,11 @@
       "strainId": "night-queen",
       "state": "published",
       "publishedAt": "2026-12-09T05:46:09Z"
+    },
+    {
+      "strainId": "orange-hill-special",
+      "state": "published",
+      "publishedAt": "2026-12-09T05:46:09Z"
     }
   ]
 }
