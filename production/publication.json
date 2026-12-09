@@ -971,6 +971,11 @@
       "strainId": "mothers-finest",
       "state": "published",
       "publishedAt": "2026-12-08T07:10:35Z"
+    },
+    {
+      "strainId": "night-queen",
+      "state": "published",
+      "publishedAt": "2026-12-09T05:46:09Z"
     }
   ]
 }
