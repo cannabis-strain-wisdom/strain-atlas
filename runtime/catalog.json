@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 201,
-    "sources": 364,
+    "cultivars": 202,
+    "sources": 367,
     "entities": 49
   },
   "explore": {
@@ -204,6 +204,7 @@
       "psicodelicia",
       "purple-haze-x-malawi",
       "red-hot-cookies",
+      "san-fernando-lemon-kush",
       "sour-stomper",
       "strawberry-cough",
       "super-malawi-haze",
@@ -49736,6 +49737,263 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "san-fernando-lemon-kush",
+      "status": "review",
+      "name": "San Fernando Lemon Kush",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-san-fernando-lemon-kush-sws62-catalogue-2024"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 65,
+            "indica": 35,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 65,
+              "indica": 35,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-san-fernando-lemon-kush-sws62-catalogue-2024"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元によると、選抜したSan Fernando Valley OG KushとKosher Kushの交配です。Lemon Thaiは直接の親としていません。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sweet-seeds-san-fernando-lemon-kush-sws62-catalogue-2022"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "レモン系",
+          "ソルベント",
+          "スパイス",
+          "ウッド",
+          "ブルーサイプレス"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "レモン系",
+            "ソルベント",
+            "スパイス",
+            "ウッド",
+            "ブルーサイプレス"
+          ],
+          "details": [
+            {
+              "rawMatch": "lemony",
+              "reviewLabelJa": "レモン系",
+              "plainMeaningJa": "レモンを思わせる柑橘系の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "レモン",
+                "柑橘"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "solvent",
+              "reviewLabelJa": "ソルベント",
+              "plainMeaningJa": "溶剤を思わせる刺激的な香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "溶剤"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "spices",
+              "reviewLabelJa": "スパイス",
+              "plainMeaningJa": "複数の香辛料を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "香辛料"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "wood",
+              "reviewLabelJa": "ウッド",
+              "plainMeaningJa": "木材そのものを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "木"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "blue cypress",
+              "reviewLabelJa": "ブルーサイプレス",
+              "plainMeaningJa": "ブルーサイプレスを思わせる木の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ブルーサイプレス"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は、レモンを思わせる香りに、溶剤に似たニュアンスやスパイス、木、ブルーサイプレスの香りがあると記載しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-san-fernando-lemon-kush-sws62-catalogue-2024"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.1,
+              "unit": "%",
+              "valueText": "0.1%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-san-fernando-lemon-kush-sws62-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 14,
+              "maxValue": 21,
+              "unit": "%",
+              "valueText": "14〜21%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-san-fernando-lemon-kush-sws62-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-san-fernando-lemon-kush-sws62-awards-2022"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元の記録では、2017年の第6回 Copa Cannábica Expogrow で Best Sativa 部門1位。部門名はTYPE判定には使いません。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-san-fernando-lemon-kush-sws62-catalogue-2024"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元によると、選抜したSan Fernando Valley OG KushとKosher Kushの交配です。Lemon Thaiは直接の親としていません。",
+          "history": "育種元の記録では、2017年の第6回 Copa Cannábica Expogrow で Best Sativa 部門1位。部門名はTYPE判定には使いません。",
+          "aromaNote": "育種元は、レモンを思わせる香りに、溶剤に似たニュアンスやスパイス、木、ブルーサイプレスの香りがあると記載しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/san-fernando-lemon-kush/primary.webp",
+          "alt": "San Fernando Lemon Kushの育種元の形態記述をもとにしたAI参考画像の準備案",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -56597,6 +56855,56 @@
         "lineage",
         "morphology",
         "breeder"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-san-fernando-lemon-kush-sws62-catalogue-2024": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-san-fernando-lemon-kush-sws62-catalogue-2024",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2024 Spanish collection, San Fernando Lemon Kush SWS62, p. 50",
+      "url": "https://sweetseeds.es/upload/catalogos/2024/es.pdf#page=50",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "classification",
+        "ratio",
+        "cannabinoids",
+        "morphology",
+        "lineage",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-san-fernando-lemon-kush-sws62-catalogue-2022": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-san-fernando-lemon-kush-sws62-catalogue-2022",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2022 English collection, San Fernando Lemon Kush SWS62, p. 34",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=34",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "aroma",
+        "lineage",
+        "morphology",
+        "breeder"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-san-fernando-lemon-kush-sws62-awards-2022": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-san-fernando-lemon-kush-sws62-awards-2022",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2022 English collection, San Fernando Lemon Kush award appendix p. 57",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=57&search=San%20Fernando%20Lemon%20Kush",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "history"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
