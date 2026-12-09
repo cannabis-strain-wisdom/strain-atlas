@@ -196,7 +196,7 @@ jobs:
           while IFS= read -r file; do
             case "$file" in
               _site/.nojekyll|_site/index.html|_site/latest/index.html|_site/all/index.html|_site/family-tree/index.html|_site/home-search.js|_site/app.min.js|_site/presentation-contract-v1.js|_site/name-relationships-v1.js|_site/family-tree-v1.js|_site/detail-interaction-v1.js|_site/detail-share-v2.js|_site/styles.min.css|_site/site-updates.json|_site/runtime/catalog.json|_site/production/publication.json|_site/robots.txt|_site/sitemap.xml|_site/search-surface-manifest.json|_site/cultivars/index.html|_site/cultivars/*/index.html|_site/topics/index.html|_site/topics/aromas/*/index.html|_site/topics/types/*/index.html|_site/topics/breeders/*/index.html|_site/assets/cultivars/*.webp|_site/assets/cultivars/*.svg|_site/assets/ogp/cannabis-strain-wisdom-v3.jpg) ;;
-              _site/news/index.html) ;;
+              _site/news/index.html|_site/news/ak-47-lineage-2026/ak47.webp) ;;
               _site/news/*/index.html)
                 [[ "$file" =~ ^_site/news/[a-z0-9]+(-[a-z0-9]+)*/index\.html$ ]] || { echo "Unexpected Pages news artifact: $file" >&2; exit 1; }
                 ;;
