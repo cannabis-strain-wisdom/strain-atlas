@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 204,
-    "sources": 371,
+    "cultivars": 205,
+    "sources": 373,
     "entities": 49
   },
   "explore": {
@@ -210,6 +210,7 @@
       "sour-stomper",
       "strawberry-cough",
       "super-malawi-haze",
+      "sweet-amnesia-haze",
       "t-1000-s1",
       "thai-a5-haze",
       "think-fast",
@@ -50480,6 +50481,226 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sweet-amnesia-haze",
+      "status": "review",
+      "name": "Sweet Amnesia Haze",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2024"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 70,
+            "indica": 30,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 70,
+              "indica": 30,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2024",
+          "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2022"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元によると、Amnesia Hazeの選抜クローン2本を交配した品種です。個体IDは未確認です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2022"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "レモンシトラス",
+          "インセンス",
+          "シダーウッド"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "レモンシトラス",
+            "インセンス",
+            "シダーウッド"
+          ],
+          "details": [
+            {
+              "rawMatch": "lemon citrus",
+              "reviewLabelJa": "レモンシトラス",
+              "plainMeaningJa": "レモンを思わせる柑橘の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "レモン"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "incense",
+              "reviewLabelJa": "インセンス",
+              "plainMeaningJa": "お香のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "お香"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "cedar wood",
+              "reviewLabelJa": "シダーウッド",
+              "plainMeaningJa": "シダー材を思わせる木の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "シダー"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は、レモンを思わせる柑橘香に、お香とシダー材を思わせる香りが重なると記載しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2024"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.1,
+              "unit": "%",
+              "valueText": "0.1%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 16,
+              "maxValue": 22,
+              "unit": "%",
+              "valueText": "16〜22%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2024"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元によると、Amnesia Hazeの選抜クローン2本を交配した品種です。個体IDは未確認です。",
+          "aromaNote": "育種元は、レモンを思わせる柑橘香に、お香とシダー材を思わせる香りが重なると記載しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/sweet-amnesia-haze/primary.webp",
+          "alt": "Sweet Amnesia Hazeの育種元による形態記述をもとにしたAI参考画像の準備案",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -57464,6 +57685,43 @@
       "sourceType": "breederOfficial",
       "supports": [
         "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2024": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2024",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2024 Spanish catalogue, Sweet Amnesia Haze SWS72, p. 46",
+      "url": "https://sweetseeds.es/upload/catalogos/2024/es.pdf#page=46",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "classification",
+        "ratio",
+        "cannabinoids",
+        "morphology",
+        "lineage",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2022": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-sweet-amnesia-haze-sws72-catalogue-2022",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2022 English catalogue, Sweet Amnesia Haze SWS72, p. 38",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=38",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "aroma",
+        "lineage",
+        "morphology",
+        "breeder"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
