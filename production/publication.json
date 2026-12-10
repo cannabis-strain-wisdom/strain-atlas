@@ -996,6 +996,11 @@
       "strainId": "san-fernando-lemon-kush",
       "state": "published",
       "publishedAt": "2026-12-09T05:46:09Z"
+    },
+    {
+      "strainId": "sour-durban",
+      "state": "published",
+      "publishedAt": "2026-12-10T09:38:28Z"
     }
   ]
 }

@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 202,
-    "sources": 367,
+    "cultivars": 203,
+    "sources": 368,
     "entities": 49
   },
   "explore": {
@@ -205,6 +205,7 @@
       "purple-haze-x-malawi",
       "red-hot-cookies",
       "san-fernando-lemon-kush",
+      "sour-durban",
       "sour-stomper",
       "strawberry-cough",
       "super-malawi-haze",
@@ -49994,6 +49995,278 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sour-durban",
+      "status": "review",
+      "name": "Sour Durban Feminized",
+      "jp": "サワー・ダーバン",
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "B",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sensi-seeds-sour-durban-official-profile"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 70,
+            "indica": 30,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 70,
+              "indica": 30,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sensi-seeds-sour-durban-official-profile"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sensi Seedsの公式資料では、N13 Kush × (Sour Diesel × Durban Poison) と記載されています。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sensi-seeds-sour-durban-official-profile"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "フローラル",
+          "甘酸っぱい香り",
+          "ディーゼル",
+          "ハーブを帯びた土の香り",
+          "木質感のある松",
+          "ブライトシトラス",
+          "スパイシー",
+          "草を思わせる燃料香",
+          "レモンの果皮",
+          "ハーバル",
+          "ウッディ",
+          "甘い香り",
+          "スパイス様の香り"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "フローラル",
+            "甘酸っぱい香り",
+            "ディーゼル",
+            "ハーブを帯びた土の香り",
+            "木質感のある松",
+            "ブライトシトラス",
+            "スパイシー",
+            "草を思わせる燃料香",
+            "レモンの果皮",
+            "ハーバル",
+            "ウッディ",
+            "甘い香り",
+            "スパイス様の香り"
+          ],
+          "details": [
+            {
+              "rawMatch": "floral",
+              "reviewLabelJa": "フローラル",
+              "plainMeaningJa": "花のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "花"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "sweet-and-sour",
+              "reviewLabelJa": "甘酸っぱい香り",
+              "plainMeaningJa": "甘酸っぱい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "diesel",
+              "reviewLabelJa": "ディーゼル",
+              "plainMeaningJa": "ディーゼル燃料を思わせる燃料香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "燃料"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "herbal earthiness",
+              "reviewLabelJa": "ハーブを帯びた土の香り",
+              "plainMeaningJa": "ハーブを帯びた土の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "woody pine",
+              "reviewLabelJa": "木質感のある松",
+              "plainMeaningJa": "木質感のある松",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "bright citrus",
+              "reviewLabelJa": "ブライトシトラス",
+              "plainMeaningJa": "明るく鮮やかな印象の柑橘香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘",
+                "シトラス"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "spicy",
+              "reviewLabelJa": "スパイシー",
+              "plainMeaningJa": "香辛料のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "香辛料"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "grassy fuel",
+              "reviewLabelJa": "草を思わせる燃料香",
+              "plainMeaningJa": "草を思わせる燃料香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "lemon zest",
+              "reviewLabelJa": "レモンの果皮",
+              "plainMeaningJa": "レモンの果皮",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "herbal",
+              "reviewLabelJa": "ハーバル",
+              "plainMeaningJa": "ハーブのような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ハーブ"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "woody",
+              "reviewLabelJa": "ウッディ",
+              "plainMeaningJa": "木のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "木"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "sweetness",
+              "reviewLabelJa": "甘い香り",
+              "plainMeaningJa": "甘い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "spiciness",
+              "reviewLabelJa": "スパイス様の香り",
+              "plainMeaningJa": "スパイス様の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "Sensi Seedsの公式品種ページでは、開花時には花を思わせる甘酸っぱい香りがあり、収穫が近づくとディーゼル、松、柑橘が加わるとされています。乾燥後は草を思わせる燃料香やレモンの果皮が前に出ます。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Sensi Seedsの公式資料では、N13 Kush × (Sour Diesel × Durban Poison) と記載されています。",
+          "aromaNote": "Sensi Seedsの公式品種ページでは、開花時には花を思わせる甘酸っぱい香りがあり、収穫が近づくとディーゼル、松、柑橘が加わるとされています。乾燥後は草を思わせる燃料香やレモンの果皮が前に出ます。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/sour-durban/primary.webp",
+          "alt": "Sour Durban Feminizedの公式の形態記述に基づく花期のAI参考画像",
+          "rights": "Original AI reference based on written breeder observations. No source photograph is copied or used as a reference input.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -56908,6 +57181,26 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
+    },
+    "sensi-seeds-sour-durban-official-profile": {
+      "schemaVersion": 1,
+      "id": "sensi-seeds-sour-durban-official-profile",
+      "publisher": "Sensi Seeds",
+      "title": "Sour Durban Feminized",
+      "url": "https://sensiseeds.com/en/feminized-seeds/high-times/sour-durban-feminized",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "aroma",
+        "flavor",
+        "morphology",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-06"
     }
   },
   "entities": {
