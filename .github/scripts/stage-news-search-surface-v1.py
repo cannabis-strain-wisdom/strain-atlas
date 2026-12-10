@@ -9,6 +9,18 @@ import xml.etree.ElementTree as ET
 SITE_ROOT = 'https://cannabis-strain-wisdom.github.io/strain-atlas/'
 SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*', re.ASCII)
 
+NEWS_IMAGES = (
+    ('ak-47-lineage-2026', 'ak47.webp'),
+    ('hemp-definition-2026', 'section781.webp'),
+    ('high-times-sensi-seeds', 'high-times-sensi.webp'),
+    ('leafly-strain-of-the-year-2026', 'leafly-candidates.webp'),
+    ('mjbowl-2026', 'mjbowl.webp'),
+    ('skunk-cheese-lineage-2026', 'skunk-cheese.webp'),
+    ('smashburger', 'smashburger.webp'),
+    ('super-silver-haze-lineage-2026', 'super-silver-haze.webp'),
+    ('toad-venom', 'toad-venom.webp'),
+)
+
 
 def stage(source, output):
     index = source / 'index.html'
@@ -39,12 +51,12 @@ def stage(source, output):
         destination.parent.mkdir(exist_ok=True)
         shutil.copyfile(source_page, destination)
 
-    # Only the approved AK-47 article image may accompany staged news HTML.
-    ak47_image = source / 'ak-47-lineage-2026' / 'ak47.webp'
-    if 'news/ak-47-lineage-2026/' in pages and (ak47_image.exists() or ak47_image.is_symlink()):
-        if ak47_image.is_symlink() or not ak47_image.is_file():
-            raise ValueError('invalid AK-47 article image')
-        shutil.copyfile(ak47_image, staged_news / 'ak-47-lineage-2026' / 'ak47.webp')
+    for slug, filename in NEWS_IMAGES:
+        image = source / slug / filename
+        if f'news/{slug}/' in pages and (image.exists() or image.is_symlink()):
+            if image.is_symlink() or not image.is_file():
+                raise ValueError(f'invalid news image: {slug}/{filename}')
+            shutil.copyfile(image, staged_news / slug / filename)
 
     additions = ''.join(f'  <url><loc>{url}</loc></url>\n' for url in urls).encode()
     sitemap.write_bytes(original[:-len(closing)] + additions + closing)
