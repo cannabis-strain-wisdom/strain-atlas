@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 203,
-    "sources": 368,
+    "cultivars": 204,
+    "sources": 371,
     "entities": 49
   },
   "explore": {
@@ -204,6 +204,7 @@
       "psicodelicia",
       "purple-haze-x-malawi",
       "red-hot-cookies",
+      "sweet-afgani-delicious-s1",
       "san-fernando-lemon-kush",
       "sour-durban",
       "sour-stomper",
@@ -50267,6 +50268,218 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sweet-afgani-delicious-s1",
+      "status": "review",
+      "name": "S.A.D. Sweet Afgani Delicious S1",
+      "jp": null,
+      "aliases": [
+        "Sweet Afgani Delicious S1",
+        "S.A.D."
+      ],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2024"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 10,
+            "indica": 90,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 10,
+              "indica": 90,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "S1"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2024",
+          "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2022"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元によると、1998年に選抜した Black Domina ’98 の母株を自殖させたS1です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2022"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "スイート"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "スイート"
+          ],
+          "details": [
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は、はっきりした甘い香りを記載しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2024"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 1.8,
+              "unit": "%",
+              "valueText": "1.8%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 15,
+              "maxValue": 20,
+              "unit": "%",
+              "valueText": "15〜20%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-sweet-afgani-delicious-s1-sws02-awards-2022"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元によると、2009年の Cannabis Champions Cup の Interior Bio 部門で1位。1998年は母株の選抜年で、この品種の発売年ではありません。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2024"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元によると、1998年に選抜した Black Domina ’98 の母株を自殖させたS1です。",
+          "history": "育種元によると、2009年の Cannabis Champions Cup の Interior Bio 部門で1位。1998年は母株の選抜年で、この品種の発売年ではありません。",
+          "aromaNote": "育種元は、はっきりした甘い香りを記載しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/sweet-afgani-delicious-s1/primary.webp",
+          "alt": "S.A.D. Sweet Afgani Delicious S1の育種元による形態記述をもとにしたAI参考画像の準備案",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -57201,6 +57414,59 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-06"
+    },
+    "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2024": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2024",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2024 Spanish catalogue, S.A.D. Sweet Afgani Delicious S1 SWS02, p. 49",
+      "url": "https://sweetseeds.es/upload/catalogos/2024/es.pdf#page=49",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "classification",
+        "ratio",
+        "cannabinoids",
+        "morphology",
+        "visual",
+        "lineage",
+        "history",
+        "breeding"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2022": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-sweet-afgani-delicious-s1-sws02-catalogue-2022",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2022 English catalogue, S.A.D. Sweet Afgani Delicious S1 SWS02, p. 41",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=41",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "aroma",
+        "lineage",
+        "morphology",
+        "breeding",
+        "flavor"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-sweet-afgani-delicious-s1-sws02-awards-2022": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-sweet-afgani-delicious-s1-sws02-awards-2022",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2022 English catalogue, S.A.D. Sweet Afgani Delicious S1 award, p. 57",
+      "url": "https://sweetseeds.es/upload/catalogos/2022/en.pdf#page=57",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
     }
   },
   "entities": {

@@ -1001,6 +1001,11 @@
       "strainId": "sour-durban",
       "state": "published",
       "publishedAt": "2026-12-10T09:38:28Z"
+    },
+    {
+      "strainId": "sweet-afgani-delicious-s1",
+      "state": "published",
+      "publishedAt": "2026-12-10T09:38:28Z"
     }
   ]
 }
