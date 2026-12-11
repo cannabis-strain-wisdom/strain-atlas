@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 205,
-    "sources": 373,
+    "cultivars": 206,
+    "sources": 374,
     "entities": 49
   },
   "explore": {
@@ -211,6 +211,7 @@
       "strawberry-cough",
       "super-malawi-haze",
       "sweet-amnesia-haze",
+      "sweet-cheese",
       "t-1000-s1",
       "thai-a5-haze",
       "think-fast",
@@ -50701,6 +50702,196 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sweet-cheese",
+      "status": "review",
+      "name": "Sweet Cheese",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sweet-seeds-sweet-cheese-sws19-catalogue-2024"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 70,
+            "indica": 30,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 70,
+              "indica": 30,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-sweet-cheese-sws19-catalogue-2024"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sweet Seeds公式カタログでは、Sweet Cheese（SWS19）の交配をCheese × Black Jack（SWS01）と記載しています。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-sweet-cheese-sws19-catalogue-2024"
+        ],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "sweet-seeds-sweet-cheese-sws19-catalogue-2024"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 1.4,
+              "unit": "%",
+              "valueText": "1.4%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-sweet-cheese-sws19-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 15,
+              "maxValue": 20,
+              "unit": "%",
+              "valueText": "15〜20%",
+              "confidence": "B",
+              "sourceRefs": [
+                "sweet-seeds-sweet-cheese-sws19-catalogue-2024"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-sweet-cheese-sws19-catalogue-2024"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sweet SeedsはSweet Cheese（SWS19）をCheeseとBlack Jack（SWS01）を組み合わせた品種と説明しています。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sweet-seeds-sweet-cheese-sws19-catalogue-2024"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Sweet Seeds公式カタログでは、Sweet Cheese（SWS19）の交配をCheese × Black Jack（SWS01）と記載しています。",
+          "history": "Sweet SeedsはSweet Cheese（SWS19）をCheeseとBlack Jack（SWS01）を組み合わせた品種と説明しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/sweet-cheese/primary.webp",
+          "alt": "Sweet Cheeseの公式形態記述を参考にしたAI参考画像の準備案",
+          "rights": "AI project reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -57722,6 +57913,27 @@
         "lineage",
         "morphology",
         "breeder"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "sweet-seeds-sweet-cheese-sws19-catalogue-2024": {
+      "schemaVersion": 1,
+      "id": "sweet-seeds-sweet-cheese-sws19-catalogue-2024",
+      "publisher": "Sweet Seeds",
+      "title": "Sweet Seeds 2024 Spanish Collection, Sweet Cheese SWS19, printed p. 53",
+      "url": "https://sweetseeds.es/upload/catalogos/2024/es.pdf#search=Sweet%20Cheese",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "cannabinoids",
+        "aroma",
+        "morphology",
+        "history"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
