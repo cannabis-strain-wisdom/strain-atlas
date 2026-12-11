@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 206,
-    "sources": 374,
+    "cultivars": 207,
+    "sources": 376,
     "entities": 49
   },
   "explore": {
@@ -213,6 +213,7 @@
       "sweet-amnesia-haze",
       "sweet-cheese",
       "t-1000-s1",
+      "tangerine-dream",
       "thai-a5-haze",
       "think-fast",
       "trainwreck-s1",
@@ -50892,6 +50893,238 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tangerine-dream",
+      "status": "review",
+      "name": "Tangerine Dream",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "barneys-farm-tangerine-dream-24-catalogue-glob"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 60,
+            "indica": 40,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 60,
+              "indica": 40,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-tangerine-dream-24-catalogue-glob"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元の遺伝情報欄には G13、Afghan、Neville’s A5 Haze が挙げられています。紹介文と表記に差があるため、交配順や親の個体は断定しません。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "barneys-farm-tangerine-dream-24-catalogue-glob"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "強い柑橘香",
+          "ベリー",
+          "スイート",
+          "酸味を思わせるタンジェリン香"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "強い柑橘香",
+            "ベリー",
+            "スイート",
+            "酸味を思わせるタンジェリン香"
+          ],
+          "details": [
+            {
+              "rawMatch": "intense citrus",
+              "reviewLabelJa": "強い柑橘香",
+              "plainMeaningJa": "はっきりした柑橘の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "berry",
+              "reviewLabelJa": "ベリー",
+              "plainMeaningJa": "ベリー類を思わせる甘酸っぱい果実香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ベリー"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "tangy Tangerine",
+              "reviewLabelJa": "酸味を思わせるタンジェリン香",
+              "plainMeaningJa": "酸味を思わせるタンジェリン（ミカンの一種）の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘",
+                "ミカン"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元の香り欄は濃い柑橘、ベリー、甘さを挙げ、本文では酸味を思わせるタンジェリンの香りにも触れています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "barneys-farm-tangerine-dream-24-catalogue-glob",
+          "barneys-farm-tangerine-dream-24-catalogue-usa"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 23,
+              "unit": "%",
+              "valueText": "23%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-tangerine-dream-24-catalogue-glob"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 27,
+              "unit": "%",
+              "valueText": "27%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-tangerine-dream-24-catalogue-usa"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-tangerine-dream-24-catalogue-glob"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元の遺伝情報欄には G13、Afghan、Neville’s A5 Haze が挙げられています。紹介文と表記に差があるため、交配順や親の個体は断定しません。",
+          "aromaNote": "育種元の香り欄は濃い柑橘、ベリー、甘さを挙げ、本文では酸味を思わせるタンジェリンの香りにも触れています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/tangerine-dream/primary.webp",
+          "alt": "Tangerine Dreamの育種元の形態記述をもとにしたAI参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -57934,6 +58167,45 @@
         "aroma",
         "morphology",
         "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-tangerine-dream-24-catalogue-glob": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-tangerine-dream-24-catalogue-glob",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm Global official page, Tangerine Dream 24, strain profile",
+      "url": "https://www.barneysfarm.com/tangerine-dream-24",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "aroma",
+        "morphology",
+        "visual",
+        "cannabinoids",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-tangerine-dream-24-catalogue-usa": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-tangerine-dream-24-catalogue-usa",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm USA official page, Tangerine Dream 24, strain profile",
+      "url": "https://www.barneysfarm.com/us/tangerine-dream-weed-strain-24",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "classification",
+        "ratio",
+        "cannabinoids"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
