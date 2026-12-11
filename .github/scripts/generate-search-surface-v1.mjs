@@ -258,6 +258,12 @@ function sourceRows(cultivar) {
   });
 }
 
+const cultivarLineageArticles = new Map([
+  ['ak-47', 'ak-47-lineage-2026'],
+  ['super-silver-haze', 'super-silver-haze-lineage-2026'],
+  ['skunk-1', 'skunk-cheese-lineage-2026'],
+]);
+
 function pageFor(cultivar) {
   const id = cleanText(cultivar?.id);
   const name = cleanText(cultivar?.name);
@@ -329,7 +335,7 @@ function pageFor(cultivar) {
     <section class="sources"><h2>出典</h2><ol>${sourcesHtml}</ol></section>
     <nav class="actions" aria-label="関連リンク">
       <a href="${escapeHtml(interactive)}">図鑑の詳細表示で見る</a>
-      <a href="../../cultivars/">品種一覧へ</a>
+      <a href="../../cultivars/">品種一覧へ</a>${cultivarLineageArticles.has(id) ? `\n      <a href="../../news/${cultivarLineageArticles.get(id)}/">系統記事を読む</a>` : ''}
       <a href="../../">ホームへ</a>
     </nav>
     <p class="muted">本サイトは品種・歴史・系譜等の情報アーカイブです。違法な所持・施用・栽培・輸入・購入を推奨するものではありません。 <a href="../../">法規・注意喚起の詳細</a></p>
