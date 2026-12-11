@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 207,
-    "sources": 376,
+    "cultivars": 208,
+    "sources": 377,
     "entities": 49
   },
   "explore": {
@@ -215,6 +215,7 @@
       "t-1000-s1",
       "tangerine-dream",
       "thai-a5-haze",
+      "the-church",
       "think-fast",
       "trainwreck-s1",
       "tropicanna-banana"
@@ -51125,6 +51126,228 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "the-church",
+      "status": "review",
+      "name": "The Church",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "green-house-seed-company-the-church-official-profile"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 40,
+            "indica": 60,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 40,
+              "indica": 60,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "green-house-seed-company-the-church-official-profile"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元は、スイス由来のサティバ系統、Super Skunk、Northern Lights を使った交配と記載しています。スイス系統の品種名や、各親の個体IDは未確認です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "green-house-seed-company-the-church-official-profile"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "パングェント",
+          "甘い赤い果実"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "パングェント",
+            "甘い赤い果実"
+          ],
+          "details": [
+            {
+              "rawMatch": "pungent",
+              "reviewLabelJa": "パングェント",
+              "plainMeaningJa": "ツンと強い香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "刺激"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "sweet red fruits",
+              "reviewLabelJa": "甘い赤い果実",
+              "plainMeaningJa": "甘い赤い果実を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は、スカンク系を思わせる強い香りに、甘い赤い果実のような香りがあると記載しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "green-house-seed-company-the-church-official-profile"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 20.28,
+              "unit": "%",
+              "valueText": "20.28%",
+              "confidence": "B",
+              "sourceRefs": [
+                "green-house-seed-company-the-church-official-profile"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.16,
+              "unit": "%",
+              "valueText": "0.16%",
+              "confidence": "B",
+              "sourceRefs": [
+                "green-house-seed-company-the-church-official-profile"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBN",
+              "label": "CBN",
+              "valueKind": "exact",
+              "value": 0.16,
+              "unit": "%",
+              "valueText": "0.16%",
+              "confidence": "B",
+              "sourceRefs": [
+                "green-house-seed-company-the-church-official-profile"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "green-house-seed-company-the-church-official-profile"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元は、スイス由来のサティバ系統、Super Skunk、Northern Lights を使った交配と記載しています。スイス系統の品種名や、各親の個体IDは未確認です。",
+          "aromaNote": "育種元は、スカンク系を思わせる強い香りに、甘い赤い果実のような香りがあると記載しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/the-church/primary.webp",
+          "alt": "The Churchの育種元資料をもとにしたAI参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -58205,6 +58428,27 @@
         "lineage",
         "classification",
         "ratio",
+        "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "green-house-seed-company-the-church-official-profile": {
+      "schemaVersion": 1,
+      "id": "green-house-seed-company-the-church-official-profile",
+      "publisher": "Green House Seed Company",
+      "title": "Green House Seed Company, The Church: originator GHSC126 profile",
+      "url": "https://shop.greenhouseseeds.nl/feminised-cannabis-seeds/1-seed-pack/the-church/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "aroma",
+        "morphology",
+        "visual",
         "cannabinoids"
       ],
       "publishedAt": null,
