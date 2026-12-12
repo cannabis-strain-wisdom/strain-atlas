@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 210,
-    "sources": 381,
+    "cultivars": 211,
+    "sources": 382,
     "entities": 49
   },
   "explore": {
@@ -220,7 +220,8 @@
       "trainwreck-s1",
       "tropicanna-banana",
       "utopia-haze",
-      "vanilla-kush"
+      "vanilla-kush",
+      "violator-kush"
     ]
   },
   "cultivars": [
@@ -51850,6 +51851,129 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "violator-kush",
+      "status": "review",
+      "name": "Violator Kush",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-violator-kush-official-profile"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Malana Charas × Hindu Kush。親個体IDは未確認。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-violator-kush-official-profile"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元は親材料の探索と交配を記録。親材料の地域を育種地に置き換えず、発売年は未確認。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-violator-kush-official-profile"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "育種元は、低めの体つき、大きめの葉と茎、側枝、密なトリコームと説明しています。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Malana Charas × Hindu Kush。親個体IDは未確認。",
+          "history": "育種元は親材料の探索と交配を記録。親材料の地域を育種地に置き換えず、発売年は未確認。",
+          "morphologyNote": "育種元は、低めの体つき、大きめの葉と茎、側枝、密なトリコームと説明しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/violator-kush/primary.webp",
+          "alt": "Violator Kushの植物参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -59026,6 +59150,27 @@
         "identity",
         "cannabinoids",
         "ratio"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-violator-kush-official-profile": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-violator-kush-official-profile",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm: Violator Kush",
+      "url": "https://www.barneysfarm.com/violator-kush-29",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "morphology",
+        "history",
+        "flavor",
+        "aroma",
+        "cannabinoids"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
