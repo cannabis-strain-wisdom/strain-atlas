@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 209,
-    "sources": 379,
+    "cultivars": 210,
+    "sources": 381,
     "entities": 49
   },
   "explore": {
@@ -219,7 +219,8 @@
       "think-fast",
       "trainwreck-s1",
       "tropicanna-banana",
-      "utopia-haze"
+      "utopia-haze",
+      "vanilla-kush"
     ]
   },
   "cultivars": [
@@ -51593,6 +51594,262 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "vanilla-kush",
+      "status": "review",
+      "name": "Vanilla Kush",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "barneys-farm-vanilla-kush-25-catalogue-glob"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 20,
+            "indica": 80,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 20,
+              "indica": 80,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-vanilla-kush-25-catalogue-glob"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元の遺伝情報欄は Afghani Kush × Kashmir。紹介文では、1980年代半ばに採集したカシミール由来の種子を使ったと記載されています。親の個体IDや品種の発表年は未確認です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "barneys-farm-vanilla-kush-25-catalogue-glob"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "バニラ",
+          "糖蜜",
+          "フローラル",
+          "ラベンダー",
+          "野生のバニラ",
+          "パイン"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "バニラ",
+            "糖蜜",
+            "フローラル",
+            "ラベンダー",
+            "野生のバニラ",
+            "パイン"
+          ],
+          "details": [
+            {
+              "rawMatch": "vanilla",
+              "reviewLabelJa": "バニラ",
+              "plainMeaningJa": "バニラのような甘い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "甘い香り"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "molasses",
+              "reviewLabelJa": "糖蜜",
+              "plainMeaningJa": "糖蜜を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "糖蜜"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "floral",
+              "reviewLabelJa": "フローラル",
+              "plainMeaningJa": "花のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "花"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "lavender",
+              "reviewLabelJa": "ラベンダー",
+              "plainMeaningJa": "ラベンダーの花や葉を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ラベンダー",
+                "花"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "wild vanilla",
+              "reviewLabelJa": "野生のバニラ",
+              "plainMeaningJa": "野生のバニラを思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "バニラ"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "pine",
+              "reviewLabelJa": "パイン",
+              "plainMeaningJa": "松を思わせる樹木香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "松"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元はバニラ、糖蜜、花、ラベンダーの香りを挙げ、本文では野生のバニラと松を思わせる香りも記載しています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "barneys-farm-vanilla-kush-25-catalogue-glob",
+          "barneys-farm-vanilla-kush-25-catalogue-turk"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 22,
+              "unit": "%",
+              "valueText": "22%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-vanilla-kush-25-catalogue-glob"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 1,
+              "unit": "%",
+              "valueText": "1%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-vanilla-kush-25-catalogue-turk"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-vanilla-kush-25-catalogue-glob"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元の遺伝情報欄は Afghani Kush × Kashmir。紹介文では、1980年代半ばに採集したカシミール由来の種子を使ったと記載されています。親の個体IDや品種の発表年は未確認です。",
+          "aromaNote": "育種元はバニラ、糖蜜、花、ラベンダーの香りを挙げ、本文では野生のバニラと松を思わせる香りも記載しています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/vanilla-kush/primary.webp",
+          "alt": "Vanilla Kushの育種元の形態記述をもとにしたAI参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -58727,6 +58984,43 @@
       "publisher": "Barney's Farm",
       "title": "Barney's Farm Turkish originator catalogue, Utopia Haze 32, p. 25, top entry",
       "url": "https://www.barneysfarm.com/brochures/turkish-catalogue.pdf#page=25&search=Utopia%20Haze",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "cannabinoids",
+        "ratio"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-vanilla-kush-25-catalogue-glob": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-vanilla-kush-25-catalogue-glob",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm Global official page, Vanilla Kush 25, strain profile",
+      "url": "https://www.barneysfarm.com/vanilla-kush-25",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "aroma",
+        "morphology",
+        "visual",
+        "cannabinoids",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-vanilla-kush-25-catalogue-turk": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-vanilla-kush-25-catalogue-turk",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm Turkish originator catalogue, Vanilla Kush 25, p. 25 lower entry",
+      "url": "https://www.barneysfarm.com/brochures/turkish-catalogue.pdf#page=25",
       "sourceType": "breederOfficial",
       "supports": [
         "identity",
