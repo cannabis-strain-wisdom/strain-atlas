@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 208,
-    "sources": 377,
+    "cultivars": 209,
+    "sources": 379,
     "entities": 49
   },
   "explore": {
@@ -218,7 +218,8 @@
       "the-church",
       "think-fast",
       "trainwreck-s1",
-      "tropicanna-banana"
+      "tropicanna-banana",
+      "utopia-haze"
     ]
   },
   "cultivars": [
@@ -51348,6 +51349,250 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "utopia-haze",
+      "status": "review",
+      "name": "Utopia Haze",
+      "jp": null,
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "A",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "barneys-farm-utopia-haze-32-catalogue-glob"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 90,
+            "indica": 10,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 90,
+              "indica": 10,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-utopia-haze-32-catalogue-glob"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元は、ブラジル由来のランドレースを選抜し、戻し交配を重ねた系統と記載しています。元の系統の品種名や個体IDは未確認です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "barneys-farm-utopia-haze-32-catalogue-glob"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "フルーティー",
+          "ウッディ",
+          "パングェント",
+          "アーシー"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "フルーティー",
+            "ウッディ",
+            "パングェント",
+            "アーシー"
+          ],
+          "details": [
+            {
+              "rawMatch": "fruity",
+              "reviewLabelJa": "フルーティー",
+              "plainMeaningJa": "果実全般を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "果実"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "woody",
+              "reviewLabelJa": "ウッディ",
+              "plainMeaningJa": "木のような香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "木"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "pungent",
+              "reviewLabelJa": "パングェント",
+              "plainMeaningJa": "ツンと強い香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "刺激"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "earthy",
+              "reviewLabelJa": "アーシー",
+              "plainMeaningJa": "土っぽい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "土"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元の香り欄では、果実香、木質香、鼻に残るような強い香り、土を思わせる香りが挙げられています。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "barneys-farm-utopia-haze-32-catalogue-glob",
+          "barneys-farm-utopia-haze-32-catalogue-turk"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 22,
+              "unit": "%",
+              "valueText": "22%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-utopia-haze-32-catalogue-glob"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.8,
+              "unit": "%",
+              "valueText": "0.8%",
+              "confidence": "B",
+              "sourceRefs": [
+                "barneys-farm-utopia-haze-32-catalogue-turk"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-utopia-haze-32-catalogue-glob"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元によると、初出場のCannabis Cupで総合とサティバ部門の賞を受けています。品種ページでは開催年を確認できません。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "barneys-farm-utopia-haze-32-catalogue-glob"
+        ],
+        "scope": "cultivar"
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元は、ブラジル由来のランドレースを選抜し、戻し交配を重ねた系統と記載しています。元の系統の品種名や個体IDは未確認です。",
+          "history": "育種元によると、初出場のCannabis Cupで総合とサティバ部門の賞を受けています。品種ページでは開催年を確認できません。",
+          "aromaNote": "育種元の香り欄では、果実香、木質香、鼻に残るような強い香り、土を思わせる香りが挙げられています。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/utopia-haze/primary.webp",
+          "alt": "Utopia Hazeの育種元資料をもとにしたAI参考画像",
+          "rights": "Original AI reference; no source image redistribution.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "HELD_FIELDS",
+        "heldFields": [
+          {
+            "field": "morphologyNote",
+            "state": "MISSING_APPROVED_PUBLIC_PROSE"
+          }
+        ]
+      }
     }
   ],
   "sources": {
@@ -58450,6 +58695,43 @@
         "morphology",
         "visual",
         "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-utopia-haze-32-catalogue-glob": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-utopia-haze-32-catalogue-glob",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm Global official page, Utopia Haze 32, strain profile",
+      "url": "https://www.barneysfarm.com/utopia-haze-32",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "ratio",
+        "aroma",
+        "morphology",
+        "visual",
+        "cannabinoids",
+        "history"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-03"
+    },
+    "barneys-farm-utopia-haze-32-catalogue-turk": {
+      "schemaVersion": 1,
+      "id": "barneys-farm-utopia-haze-32-catalogue-turk",
+      "publisher": "Barney's Farm",
+      "title": "Barney's Farm Turkish originator catalogue, Utopia Haze 32, p. 25, top entry",
+      "url": "https://www.barneysfarm.com/brochures/turkish-catalogue.pdf#page=25&search=Utopia%20Haze",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "cannabinoids",
+        "ratio"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
