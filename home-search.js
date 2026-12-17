@@ -37,7 +37,8 @@
       ...(item.aromas?.items || []).map(value => typeof value === 'string' ? value : value?.label || value?.display || ''),
       ...(item.terpenes?.items || []), item.origin?.text, item.history?.text,
       ...(item.relations || []).map(relation => entities[relation.entityId]?.name || relation.entityId)
-    ].join(' ')).includes(query));
+    ].join(' ')).includes(query) || Number.isFinite(window.CSWSearchNameRank(item, query)))
+      .sort((left, right) => window.CSWSearchNameRank(left, query) - window.CSWSearchNameRank(right, query));
     status.textContent = `${matches.length}件の品種`;
     for (const item of matches.slice(0, 24)) {
       const link = document.createElement('a');

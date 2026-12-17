@@ -862,3 +862,24 @@ let scheduled=false;const schedule=()=>{if(scheduled)return;scheduled=true;queue
   };
   window.__CSWPresentationObserverHubV1?.register(queue);
 })();
+
+// Search-only spellings do not alter public aliases or cultivar identities.
+window.CSWSearchNameRank = (() => {
+  const normalize = value => String(value ?? '').normalize('NFKC').toLowerCase().trim()
+    .replace(/[ぁ-ゖ]/g, letter => String.fromCharCode(letter.charCodeAt(0) + 96));
+  const compact = value => normalize(value).replace(/[^\p{L}\p{N}]/gu, '');
+  const readings = {'ak-47': ['エーケー47', 'エーケーフォーティーセブン'],
+    'bubble-gum': ['バブルガム'], 'og-kush': ['オージークッシュ'],
+    'northern-lights': ['ノーザンライツ']};
+  return (cultivar, query) => {
+    const key = normalize(query);
+    const shortKey = compact(key);
+    if (!key) return Infinity;
+    if (normalize(cultivar.name) === key) return 0;
+    const labels = [cultivar.name, cultivar.id, cultivar.jp, ...(cultivar.aliases || []),
+      ...(readings[cultivar.id] || [])].filter(Boolean);
+    if (labels.some(label => normalize(label) === key || (shortKey && compact(label) === shortKey))) return 1;
+    if (labels.some(label => normalize(label).startsWith(key))) return 2;
+    return labels.some(label => normalize(label).includes(key)) ? 3 : Infinity;
+  };
+})();
