@@ -86,6 +86,11 @@
       .sort(latestOrder);
     document.getElementById('home-cultivar-count').textContent = new Set(published.map(({ entry }) => entry.strainId)).size;
     document.getElementById('home-count-metric').hidden = false;
+    const latestDated = published.find(({ entry }) => Number.isFinite(timeOf(entry)));
+    if (latestDated) {
+      document.getElementById('home-last-published').textContent =
+        '最終追加 ' + dateFormat.format(timeOf(latestDated.entry));
+    }
     published.slice(0, 3).forEach(({ entry }, index) => {
       const item = byId.get(entry.strainId);
       const li = el('li');
