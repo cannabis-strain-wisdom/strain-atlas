@@ -282,7 +282,10 @@ function pageFor(cultivar) {
   const canonical = `${siteRoot}cultivars/${encodeURIComponent(id)}/`;
   const interactive = `${siteRoot}all/?strain=${encodeURIComponent(id)}`;
   const prose = publicProse(cultivar);
-  const description = `${name}：${(prose[0]?.[1] || `${name}の公開情報と出典を掲載しています。`).slice(0, 145)}`;
+  const headings = prose.map(([label]) => label);
+  const description = name + '：品種記録。' + (headings.length
+    ? '掲載項目は' + headings.join('・') + 'です。出典を掲載しています。'
+    : '図鑑に掲載された情報と出典を確認できます。');
   const robots = indexing === 'open' ? 'index,follow,max-image-preview:large' : 'noindex,nofollow,noarchive';
   const visual = visualFor(cultivar);
   if (!visual) throw new Error(`cultivar image missing: ${id}`);
