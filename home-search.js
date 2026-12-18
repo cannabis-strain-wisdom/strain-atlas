@@ -37,7 +37,8 @@
       ...(item.aromas?.items || []).map(value => typeof value === 'string' ? value : value?.label || value?.display || ''),
       ...(item.terpenes?.items || []), item.origin?.text, item.history?.text,
       ...(item.relations || []).map(relation => entities[relation.entityId]?.name || relation.entityId)
-    ].join(' ')).includes(query));
+    ].join(' ')).includes(query) || Number.isFinite(window.CSWSearchNameRank(item, query)))
+      .sort((left, right) => window.CSWSearchNameRank(left, query) - window.CSWSearchNameRank(right, query));
     status.textContent = `${matches.length}件の品種`;
     for (const item of matches.slice(0, 24)) {
       const link = document.createElement('a');
@@ -85,6 +86,11 @@
       .sort(latestOrder);
     document.getElementById('home-cultivar-count').textContent = new Set(published.map(({ entry }) => entry.strainId)).size;
     document.getElementById('home-count-metric').hidden = false;
+    const latestDated = published.find(({ entry }) => Number.isFinite(timeOf(entry)));
+    if (latestDated) {
+      document.getElementById('home-last-published').textContent =
+        '最終追加 ' + dateFormat.format(timeOf(latestDated.entry));
+    }
     published.slice(0, 3).forEach(({ entry }, index) => {
       const item = byId.get(entry.strainId);
       const li = el('li');

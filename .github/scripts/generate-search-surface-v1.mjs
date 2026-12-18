@@ -266,11 +266,58 @@ function sourceRows(cultivar) {
   });
 }
 
-const cultivarLineageArticles = new Map([
-  ['ak-47', 'ak-47-lineage-2026'],
-  ['super-silver-haze', 'super-silver-haze-lineage-2026'],
-  ['skunk-1', 'skunk-cheese-lineage-2026'],
+// Match the published cultivar links in these articles' related sections.
+const lineageArticles = new Map([
+  ['ak-47-lineage-2026', ['AK-47の系統記事', ['ak-47', 'white-russian', 'white-widow']]],
+  ['super-silver-haze-lineage-2026', ['Super Silver Hazeの系統記事', ['super-silver-haze', 'skunk-1', 'northern-lights', 'nevilles-haze']]],
+  ['skunk-cheese-lineage-2026', ['Skunk #1とCheeseの系統記事', ['skunk-1']]],
 ]);
+const relatedArticles = new Map([
+  ['high-times-sensi-seeds', ['High TimesとSensi Seedsの記事', ['sensi-skunk', 'durban-poison', 'skunk-1', 'jack-herer']]],
+  ['leafly-strain-of-the-year-2026', ['Leaflyの年間候補品種の記事', ['blue-lobster', 'zoap']]],
+]);
+
+// Explicit matches to published records. The child's confirmed source-backed
+// lineage must name the parent. An unrecorded or ambiguous parent is omitted.
+const directParents = new Map([
+  ['white-russian', ['ak-47', 'white-widow']],
+  ['sensi-skunk', ['skunk-1']],
+]);
+const publicCultivars = new Map(catalog.cultivars.map(item => [item.id, item]));
+const parentChildLinks = new Map();
+
+function addCultivarLink(from, to, label) {
+  const links = parentChildLinks.get(from) || [];
+  links.push([`../${to.id}/`, `${label} ${to.name}`]);
+  parentChildLinks.set(from, links);
+}
+
+for (const [childId, parentIds] of directParents) {
+  const child = publicCultivars.get(childId);
+  if (child?.lineage?.status !== 'confirmed' ||
+      !child.lineage.sourceRefs?.length || !Array.isArray(child.lineage.parents)) continue;
+  for (const parentId of parentIds) {
+    const parent = publicCultivars.get(parentId);
+    if (!parent || !child.lineage.parents.includes(parent.name)) continue;
+    addCultivarLink(childId, parent, '親品種');
+    addCultivarLink(parentId, child, '子品種');
+  }
+}
+
+function relatedNavigation(id) {
+  const links = [...(parentChildLinks.get(id) || [])];
+  let hasLineageArticle = false;
+  for (const articles of [lineageArticles, relatedArticles]) {
+    for (const [slug, [label, ids]] of articles) {
+      if (!ids.includes(id) || !fs.existsSync(path.join('news', slug, 'index.html'))) continue;
+      links.push([`../../news/${slug}/`, label]);
+      hasLineageArticle ||= articles === lineageArticles;
+    }
+  }
+  if (hasLineageArticle || parentChildLinks.has(id)) links.push(['../../family-tree/', '家系図で探す']);
+  return links.map(([href, label]) =>
+    `\n      <a href="${escapeHtml(href)}">${escapeHtml(label)}</a>`).join('');
+}
 
 function pageFor(cultivar) {
   const id = cleanText(cultivar?.id);
@@ -282,7 +329,10 @@ function pageFor(cultivar) {
   const canonical = `${siteRoot}cultivars/${encodeURIComponent(id)}/`;
   const interactive = `${siteRoot}all/?strain=${encodeURIComponent(id)}`;
   const prose = publicProse(cultivar);
-  const description = `${name}：${(prose[0]?.[1] || `${name}の公開情報と出典を掲載しています。`).slice(0, 145)}`;
+  const headings = prose.map(([label]) => label);
+  const description = name + '：品種記録。' + (headings.length
+    ? '掲載項目は' + headings.join('・') + 'です。出典を掲載しています。'
+    : '図鑑に掲載された情報と出典を確認できます。');
   const robots = indexing === 'open' ? 'index,follow,max-image-preview:large' : 'noindex,nofollow,noarchive';
   const visual = visualFor(cultivar);
   if (!visual) throw new Error(`cultivar image missing: ${id}`);
@@ -344,7 +394,7 @@ function pageFor(cultivar) {
     <section class="sources"><h2>出典</h2><ol>${sourcesHtml}</ol></section>
     <nav class="actions" aria-label="関連リンク">
       <a href="${escapeHtml(interactive)}">図鑑の詳細表示で見る</a>
-      <a href="../../cultivars/">品種一覧へ</a>${cultivarLineageArticles.has(id) ? `\n      <a href="../../news/${cultivarLineageArticles.get(id)}/">系統記事を読む</a>` : ''}
+      <a href="../../cultivars/">品種一覧へ</a>${relatedNavigation(id)}
       <a href="../../">ホームへ</a>
     </nav>
     <p class="muted">本サイトは品種・歴史・系譜等の情報アーカイブです。違法な所持・施用・栽培・輸入・購入を推奨するものではありません。 <a href="../../">法規・注意喚起の詳細</a></p>

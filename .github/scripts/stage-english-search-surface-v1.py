@@ -116,7 +116,15 @@ def stage(source, output):
                     raise ValueError(f'unexpected English metadata input: {name}')
                 route = name.removesuffix('index.html')
                 head = head.replace(ROBOTS_ORIGINAL, ROBOTS_INDEXABLE + search_metadata(name, route), 1)
-                data = add_analytics(head + closing + rest)
+                preview = b'<span class="flag">Private English preview</span>'
+                if rest.count(preview) != 1:
+                    raise ValueError(f'unexpected English header: {name}')
+                if not (output / name).is_file():
+                    raise ValueError(f'missing Japanese return destination: {name}')
+                back = '../' * len(Path(name).parts) + route
+                edition = ('<span class="flag">English edition · <a lang="ja" href="' +
+                           escape(back, quote=True) + '">日本語版</a></span>').encode('utf-8')
+                data = add_analytics(head + closing + rest.replace(preview, edition, 1))
                 pages.append(SITE_ROOT + 'en/' + route)
             target = staging / name
             target.parent.mkdir(parents=True, exist_ok=True)
