@@ -6,6 +6,7 @@ from hashlib import sha256
 from html import escape
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from public_analytics_v1 import add_analytics
 
 # Exact en/ from strain-atlas-core@4d9e953411df6abf400899dfecdb83afbd0001d7.
 # No runtime credentials, network access, or shared generator.
@@ -115,7 +116,7 @@ def stage(source, output):
                     raise ValueError(f'unexpected English metadata input: {name}')
                 route = name.removesuffix('index.html')
                 head = head.replace(ROBOTS_ORIGINAL, ROBOTS_INDEXABLE + search_metadata(name, route), 1)
-                data = head + closing + rest
+                data = add_analytics(head + closing + rest)
                 pages.append(SITE_ROOT + 'en/' + route)
             target = staging / name
             target.parent.mkdir(parents=True, exist_ok=True)

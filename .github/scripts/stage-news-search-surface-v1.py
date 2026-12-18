@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import shutil
 import xml.etree.ElementTree as ET
+from public_analytics_v1 import add_analytics
 
 SITE_ROOT = 'https://cannabis-strain-wisdom.github.io/strain-atlas/'
 SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*', re.ASCII)
@@ -49,7 +50,7 @@ def stage(source, output):
     for route, source_page in pages.items():
         destination = output / route / 'index.html'
         destination.parent.mkdir(exist_ok=True)
-        shutil.copyfile(source_page, destination)
+        destination.write_bytes(add_analytics(source_page.read_bytes()))
 
     for slug, filename in NEWS_IMAGES:
         image = source / slug / filename

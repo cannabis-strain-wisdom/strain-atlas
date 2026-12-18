@@ -26,6 +26,13 @@ if (indexing === 'open' && activationToken !== 'SEARCH_INDEXING_OPEN_V1') {
 if (!/^https:\/\/[^/]+\/.+\/$/.test(siteRoot)) throw new Error(`unexpected site root: ${siteRoot}`);
 if (!fs.existsSync(catalogPath)) throw new Error(`catalog missing: ${catalogPath}`);
 
+const analytics = fs.readFileSync('index.html', 'utf8').match(
+  /<script\b[^>]*\bsrc="https:\/\/cloud\.umami\.is\/script\.js"[^>]*><\/script>/g
+);
+if (analytics?.length !== 1 || !analytics[0].includes('data-do-not-track="true"')) {
+  throw new Error('Expected one DNT-aware homepage Umami tag');
+}
+
 const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
 if (!Array.isArray(catalog?.cultivars)) throw new Error('catalog cultivars missing');
 
@@ -152,6 +159,7 @@ function topicPage(title, urlPath, rows, { index = false } = {}) {
   return `<!doctype html>
 <html lang="ja">
 <head>
+  ${analytics[0]}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="${robots}">
@@ -297,6 +305,7 @@ function pageFor(cultivar) {
   return `<!doctype html>
 <html lang="ja">
 <head>
+  ${analytics[0]}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="${robots}">
@@ -524,6 +533,7 @@ ${verticalCardStyles}
 fs.writeFileSync(path.join(cultivarRoot, 'index.html'), `<!doctype html>
 <html lang="ja">
 <head>
+  ${analytics[0]}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="${indexRobots}">
