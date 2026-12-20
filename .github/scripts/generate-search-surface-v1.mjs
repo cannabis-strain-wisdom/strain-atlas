@@ -40,6 +40,8 @@ if (!Array.isArray(catalog?.cultivars)) throw new Error('catalog cultivars missi
 const englishCultivars = new Set([
   'ak-47', 'do-si-dos', 'green-poison', 'jack-herer', 'northern-lights',
   'panama-x-bangi-haze', 'super-lemon-haze',
+  'white-widow', 'og-kush', 'amnesia-haze', 'blueberry',
+  'super-silver-haze', 'sour-diesel', 'durban-poison',
 ]);
 function languageLinks(route) {
   const ja = siteRoot + route;
