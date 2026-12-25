@@ -1041,6 +1041,11 @@
       "strainId": "violator-kush",
       "state": "published",
       "publishedAt": "2026-12-12T11:06:51Z"
+    },
+    {
+      "strainId": "afghani-1",
+      "state": "published",
+      "publishedAt": "2026-12-25T01:22:59Z"
     }
   ]
 }

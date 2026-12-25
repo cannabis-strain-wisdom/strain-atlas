@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 211,
-    "sources": 382,
+    "cultivars": 212,
+    "sources": 384,
     "entities": 49
   },
   "explore": {
@@ -146,6 +146,7 @@
       "zoap"
     ],
     "unclassified": [
+      "afghani-1",
       "amnesia-lemon",
       "big-bud",
       "big-foot",
@@ -51974,6 +51975,152 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "afghani-1",
+      "status": "review",
+      "name": "Afghani #1 Feminized",
+      "jp": "アフガニ #1",
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "display": "",
+        "parents": []
+      },
+      "relations": [
+        {
+          "entityId": "sensi-seeds",
+          "roles": [
+            "breeder",
+            "seedCompany"
+          ],
+          "status": "confirmed",
+          "confidence": "B",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sensi-seeds-afghani-1-feminized-20261212",
+            "sensi-seeds-classic-redux-2017"
+          ]
+        }
+      ],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "origin": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sensi-seeds-afghani-1-feminized-20261212",
+          "sensi-seeds-classic-redux-2017",
+          "sensi-northern-lights-history"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sensi Seedsによると、ベン・ドロンカースはアフガニスタンの農家に種子を持ち帰るよう勧められ、ヒンドゥークシュからオランダに持ち帰った種子が旧Afghani #1の基礎になりました。Feminized版は、同社がこの旧系統をもとに展開した版です。具体的な親個体や交配式は確認できていません。"
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sensi-northern-lights-history",
+          "sensi-seeds-classic-redux-2017"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sensi Seedsの40周年史によると、旧Regular版は1985年の同社最初のカタログに掲載され、以来、継続して販売されています。同社はこの旧系統が少なくとも51の登録品種の直接の祖先として名指しされていると紹介しています。Feminized版は2017年のClassic Reduxに含まれます。この版の個別発売日と受賞歴は確認できていません。"
+        }
+      },
+      "morphology": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sensi-seeds-afghani-1-feminized-20261212",
+          "sensi-seeds-classic-redux-2017"
+        ],
+        "scope": "cultivar",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "summary",
+          "textJa": "Sensi Seedsは、草丈が低めで、密な花房が厚いトリコームの層に覆われると説明しています。開花は短めとされています。草丈や開花期間の具体的な数値は確認できていません。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "origin": "Sensi Seedsによると、ベン・ドロンカースはアフガニスタンの農家に種子を持ち帰るよう勧められ、ヒンドゥークシュからオランダに持ち帰った種子が旧Afghani #1の基礎になりました。Feminized版は、同社がこの旧系統をもとに展開した版です。具体的な親個体や交配式は確認できていません。",
+          "history": "Sensi Seedsの40周年史によると、旧Regular版は1985年の同社最初のカタログに掲載され、以来、継続して販売されています。同社はこの旧系統が少なくとも51の登録品種の直接の祖先として名指しされていると紹介しています。Feminized版は2017年のClassic Reduxに含まれます。この版の個別発売日と受賞歴は確認できていません。",
+          "morphologyNote": "Sensi Seedsは、草丈が低めで、密な花房が厚いトリコームの層に覆われると説明しています。開花は短めとされています。草丈や開花期間の具体的な数値は確認できていません。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/afghani-1/primary.webp",
+          "alt": "Afghani #1 Feminizedの公式形態記述に基づくAI参考画像",
+          "rights": "Original AI reference based on written morphology only.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -59174,6 +59321,44 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-03"
+    },
+    "sensi-seeds-afghani-1-feminized-20261212": {
+      "schemaVersion": 1,
+      "id": "sensi-seeds-afghani-1-feminized-20261212",
+      "publisher": "Sensi Seeds",
+      "title": "Afghani #1 Feminized Seeds",
+      "url": "https://sensiseeds.com/en/feminized-seeds/sensi-seeds/afghani-1-feminized",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "morphology",
+        "visual",
+        "flavor",
+        "origin"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-24"
+    },
+    "sensi-seeds-classic-redux-2017": {
+      "schemaVersion": 1,
+      "id": "sensi-seeds-classic-redux-2017",
+      "publisher": "Sensi Seeds",
+      "title": "Sensi Seeds Launches Classic Redux: 14 New Strains!",
+      "url": "https://sensiseeds.com/en/blog/sensi-seeds-launches-classic-redux-14-new-strains/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "lineage",
+        "breeder",
+        "origin",
+        "history",
+        "morphology"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-24"
     }
   },
   "entities": {
