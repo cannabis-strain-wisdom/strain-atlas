@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 212,
-    "sources": 384,
+    "cultivars": 213,
+    "sources": 385,
     "entities": 49
   },
   "explore": {
@@ -152,6 +152,7 @@
       "big-foot",
       "black-jack",
       "black-maple",
+      "blue-dream-nirvana",
       "bubba-kush-s1",
       "bubblegum-s1",
       "chemdog-d-s1",
@@ -52121,6 +52122,168 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "blue-dream-nirvana",
+      "status": "review",
+      "name": "Blue Dream Feminized (Nirvana Seeds)",
+      "jp": "ブルー・ドリーム（Nirvana Seeds）",
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "nirvana-blue-dream-feminized-20261212"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Nirvana Seeds公式資料が示す系譜は Blueberry × Haze #1。親個体と交配方向は未確認。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "nirvana-blue-dream-feminized-20261212"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "スイート",
+          "ベリー",
+          "フルーティー"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "スイート",
+            "ベリー",
+            "フルーティー"
+          ],
+          "details": [
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "berries",
+              "reviewLabelJa": "ベリー",
+              "plainMeaningJa": "ベリー類の果実を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ベリー",
+                "果実"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "fruity",
+              "reviewLabelJa": "フルーティー",
+              "plainMeaningJa": "果実全般を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "果実"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は甘いベリーと果実を思わせる香りを記載。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "nirvana-blue-dream-feminized-20261212"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 16,
+              "maxValue": 20,
+              "unit": "%",
+              "valueText": "16〜20%",
+              "confidence": "B",
+              "sourceRefs": [
+                "nirvana-blue-dream-feminized-20261212"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Nirvana Seeds公式資料が示す系譜は Blueberry × Haze #1。親個体と交配方向は未確認。",
+          "aromaNote": "育種元は甘いベリーと果実を思わせる香りを記載。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/blue-dream-nirvana/primary.webp",
+          "alt": "Blue Dream Feminized (Nirvana Seeds)の公式形態記述に基づくAI参考画像",
+          "rights": "Original AI reference based on written morphology only.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-12",
+      "updatedAt": "2026-12-12",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -59359,6 +59522,26 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-24"
+    },
+    "nirvana-blue-dream-feminized-20261212": {
+      "schemaVersion": 1,
+      "id": "nirvana-blue-dream-feminized-20261212",
+      "publisher": "Nirvana Seeds",
+      "title": "Blue Dream Feminized",
+      "url": "https://nirvanashop.com/products/blue-dream-feminized",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "morphology",
+        "visual",
+        "aroma",
+        "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-12"
     }
   },
   "entities": {

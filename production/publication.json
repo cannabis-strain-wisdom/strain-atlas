@@ -1046,6 +1046,11 @@
       "strainId": "afghani-1",
       "state": "published",
       "publishedAt": "2026-12-25T01:22:59Z"
+    },
+    {
+      "strainId": "blue-dream-nirvana",
+      "state": "published",
+      "publishedAt": "2026-12-26T01:13:44Z"
     }
   ]
 }
