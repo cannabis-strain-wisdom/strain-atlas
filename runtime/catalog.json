@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 213,
-    "sources": 385,
+    "cultivars": 214,
+    "sources": 386,
     "entities": 49
   },
   "explore": {
@@ -174,6 +174,7 @@
       "four-way",
       "freakshow",
       "frisian-dew",
+      "gh-cheese",
       "gorilla-girl",
       "gorilla-glue-4-s1",
       "granny-candy",
@@ -52284,6 +52285,217 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gh-cheese",
+      "status": "review",
+      "name": "GH Cheese Feminised (Green House)",
+      "jp": "GH チーズ（Green House版）",
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "B",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "ghsc-gh-cheese-feminised-20261213"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 40,
+            "indica": 60,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 40,
+              "indica": 60,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ghsc-gh-cheese-feminised-20261213"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Green Houseの公式説明では、英国で選抜されたSkunk表現型に由来する。親個体・交配式と原クローンとの同一性は未確認。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "ghsc-gh-cheese-feminised-20261213"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "パングェント"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "パングェント"
+          ],
+          "details": [
+            {
+              "rawMatch": "pungent",
+              "reviewLabelJa": "パングェント",
+              "plainMeaningJa": "ツンと強い香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "刺激"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は刺激的な香りを特徴と説明。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "ghsc-gh-cheese-feminised-20261213"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 24.58,
+              "unit": "%",
+              "valueText": "24.58%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ghsc-gh-cheese-feminised-20261213"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "exact",
+              "value": 0.6,
+              "unit": "%",
+              "valueText": "0.6%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ghsc-gh-cheese-feminised-20261213"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBN",
+              "label": "CBN",
+              "valueKind": "exact",
+              "value": 0.19,
+              "unit": "%",
+              "valueText": "0.19%",
+              "confidence": "B",
+              "sourceRefs": [
+                "ghsc-gh-cheese-feminised-20261213"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "ghsc-gh-cheese-feminised-20261213"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元は、英国からアムステルダムへ広まった来歴と、2006年HTCC Seeds Company・2013年Spannabisの1位を記載。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Green Houseの公式説明では、英国で選抜されたSkunk表現型に由来する。親個体・交配式と原クローンとの同一性は未確認。",
+          "history": "育種元は、英国からアムステルダムへ広まった来歴と、2006年HTCC Seeds Company・2013年Spannabisの1位を記載。",
+          "aromaNote": "育種元は刺激的な香りを特徴と説明。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/gh-cheese/primary.webp",
+          "alt": "GH Cheeseの公式形態記述に基づくAI参考画像",
+          "rights": "Original AI reference based on written morphology only.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "updatedAt": "2026-12-13",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -59542,6 +59754,27 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-12"
+    },
+    "ghsc-gh-cheese-feminised-20261213": {
+      "schemaVersion": 1,
+      "id": "ghsc-gh-cheese-feminised-20261213",
+      "publisher": "Green House Seed Company",
+      "title": "GH Cheese (Feminised)",
+      "url": "https://shop.greenhouseseeds.nl/award-winning-seeds/spannabis/cheese/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "aroma",
+        "cannabinoids",
+        "history",
+        "morphology",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-13"
     }
   },
   "entities": {

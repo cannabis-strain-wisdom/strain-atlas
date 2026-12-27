@@ -1051,6 +1051,11 @@
       "strainId": "blue-dream-nirvana",
       "state": "published",
       "publishedAt": "2026-12-26T01:13:44Z"
+    },
+    {
+      "strainId": "gh-cheese",
+      "state": "published",
+      "publishedAt": "2026-12-27T00:48:40Z"
     }
   ]
 }
