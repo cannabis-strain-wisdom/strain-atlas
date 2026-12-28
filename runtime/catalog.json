@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 214,
-    "sources": 386,
+    "cultivars": 215,
+    "sources": 388,
     "entities": 49
   },
   "explore": {
@@ -181,6 +181,7 @@
       "green-poison",
       "hawaiian-snow",
       "honduras-x-panama",
+      "humboldt-dream",
       "ice-cheeks",
       "jack-47",
       "jager-s1",
@@ -52496,6 +52497,221 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "humboldt-dream",
+      "status": "review",
+      "name": "Humboldt Dream",
+      "jp": "ハンボルト・ドリーム",
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "B",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "hsc-humboldt-dream-eu"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 30,
+            "indica": 70,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 30,
+              "indica": 70,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "hsc-humboldt-dream-photoperiod"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元はPurple Panty Dropper（PPD）とBlue Dreamに由来するフォトピリオド版と記載しています。世代表記はBx4です。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "hsc-humboldt-dream-photoperiod"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "スイート"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "スイート"
+          ],
+          "details": [
+            {
+              "rawMatch": "sweet",
+              "reviewLabelJa": "スイート",
+              "plainMeaningJa": "甘さを感じる香り",
+              "presentationRole": "CHARACTER",
+              "searchAliasesJa": [
+                "甘い"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は甘いブルーベリーとブドウを思わせる香りを記載しています。"
+        }
+      },
+      "terpenes": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "hsc-humboldt-dream-photoperiod"
+        ],
+        "items": [
+          "linalool",
+          "beta-myrcene",
+          "pinene",
+          "limonene",
+          "beta-caryophyllene"
+        ],
+        "evidenceMode": "QUALITATIVE",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "qualitative-profile",
+          "items": [
+            {
+              "id": "linalool",
+              "labelJa": "リナロール",
+              "qualitativeLevel": "dominant",
+              "levelJa": "主要",
+              "visualRole": "lead-primary",
+              "badge": "MAIN"
+            },
+            {
+              "id": "beta-myrcene",
+              "labelJa": "β-ミルセン",
+              "qualitativeLevel": "dominant",
+              "levelJa": "主要",
+              "visualRole": "lead-primary",
+              "badge": "MAIN"
+            },
+            {
+              "id": "pinene",
+              "labelJa": "ピネン",
+              "qualitativeLevel": "dominant",
+              "levelJa": "主要",
+              "visualRole": "lead-primary",
+              "badge": "MAIN"
+            },
+            {
+              "id": "limonene",
+              "labelJa": "リモネン",
+              "qualitativeLevel": "dominant",
+              "levelJa": "主要",
+              "visualRole": "lead-primary",
+              "badge": "MAIN"
+            },
+            {
+              "id": "beta-caryophyllene",
+              "labelJa": "β-カリオフィレン",
+              "qualitativeLevel": "dominant",
+              "levelJa": "主要",
+              "visualRole": "lead-primary",
+              "badge": "MAIN"
+            }
+          ],
+          "noteJa": "育種元はリナロール、ミルセン、ピネン、リモネン、カリオフィレンが優勢と記載しています。定量値は未確認です。"
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "hsc-humboldt-dream-photoperiod"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "exact",
+              "value": 27.02,
+              "unit": "%",
+              "valueText": "27.02%",
+              "confidence": "B",
+              "sourceRefs": [
+                "hsc-humboldt-dream-photoperiod"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "育種元はPurple Panty Dropper（PPD）とBlue Dreamに由来するフォトピリオド版と記載しています。世代表記はBx4です。",
+          "aromaNote": "育種元は甘いブルーベリーとブドウを思わせる香りを記載しています。",
+          "terpeneNote": "育種元はリナロール、ミルセン、ピネン、リモネン、カリオフィレンが優勢と記載しています。定量値は未確認です。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/humboldt-dream/primary.webp",
+          "alt": "Humboldt Dreamの公式形態記述に基づく花房の参考画像",
+          "rights": "Original AI reference based on written morphology only.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -59775,6 +59991,40 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-13"
+    },
+    "hsc-humboldt-dream-eu": {
+      "schemaVersion": 1,
+      "id": "hsc-humboldt-dream-eu",
+      "publisher": "Humboldt Seed Company",
+      "title": "Humboldt Dream Feminized Seeds",
+      "url": "https://humboldtseedcompany.es/product/semillas-humboldt-dream/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "classification"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-08"
+    },
+    "hsc-humboldt-dream-photoperiod": {
+      "schemaVersion": 1,
+      "id": "hsc-humboldt-dream-photoperiod",
+      "publisher": "Humboldt Seed Company",
+      "title": "HUMBOLDT DREAM CANNABIS STRAIN",
+      "url": "https://humboldtseedcompany.com/humboldt-dream/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "cannabinoids",
+        "aroma",
+        "terpenes",
+        "morphology",
+        "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-07"
     }
   },
   "entities": {
