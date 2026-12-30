@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 215,
-    "sources": 388,
+    "cultivars": 216,
+    "sources": 389,
     "entities": 49
   },
   "explore": {
@@ -186,6 +186,7 @@
       "jack-47",
       "jager-s1",
       "jelly-donutz",
+      "jock-horror",
       "kings-kush",
       "liberty-haze",
       "lsd",
@@ -52712,6 +52713,189 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "jock-horror",
+      "status": "review",
+      "name": "Jock Horror Feminized",
+      "jp": "ジョック・ホラー",
+      "aliases": [],
+      "classification": {
+        "type": "unknown"
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "nirvana-jock-horror-feminized-20261212"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Nirvana Seeds公式資料が示す系譜は Mexican Haze × Northern Lights × Skunk #1。親個体と交配方向は未確認。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "nirvana-jock-horror-feminized-20261212"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "甘い香り",
+          "アーシー",
+          "ベリー",
+          "ガス",
+          "チェリー"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "甘い香り",
+            "アーシー",
+            "ベリー",
+            "ガス",
+            "チェリー"
+          ],
+          "details": [
+            {
+              "rawMatch": "sweetness",
+              "reviewLabelJa": "甘い香り",
+              "plainMeaningJa": "甘い香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "earthy",
+              "reviewLabelJa": "アーシー",
+              "plainMeaningJa": "土っぽい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "土"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "berry",
+              "reviewLabelJa": "ベリー",
+              "plainMeaningJa": "ベリー類を思わせる甘酸っぱい果実香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "ベリー"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "gas",
+              "reviewLabelJa": "ガス",
+              "plainMeaningJa": "ガス燃料を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "燃料"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "cherry",
+              "reviewLabelJa": "チェリー",
+              "plainMeaningJa": "チェリーを思わせる果実の香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "チェリー"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は甘さ、土、ベリーを中心に、ガスとチェリーを思わせる香りも記載。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "nirvana-jock-horror-feminized-20261212"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 15,
+              "maxValue": 19,
+              "unit": "%",
+              "valueText": "15〜19%",
+              "confidence": "B",
+              "sourceRefs": [
+                "nirvana-jock-horror-feminized-20261212"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Nirvana Seeds公式資料が示す系譜は Mexican Haze × Northern Lights × Skunk #1。親個体と交配方向は未確認。",
+          "aromaNote": "育種元は甘さ、土、ベリーを中心に、ガスとチェリーを思わせる香りも記載。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/jock-horror/primary.webp",
+          "alt": "Jock Horror Feminizedの公式形態記述に基づくAI参考画像",
+          "rights": "Original AI reference based on written morphology only.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-12",
+      "updatedAt": "2026-12-12",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -60025,6 +60209,26 @@
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-07"
+    },
+    "nirvana-jock-horror-feminized-20261212": {
+      "schemaVersion": 1,
+      "id": "nirvana-jock-horror-feminized-20261212",
+      "publisher": "Nirvana Seeds",
+      "title": "Jock Horror Feminized",
+      "url": "https://nirvanashop.com/us/products/jock-horror-feminized",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "morphology",
+        "visual",
+        "aroma",
+        "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-12"
     }
   },
   "entities": {

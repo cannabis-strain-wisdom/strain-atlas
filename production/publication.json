@@ -1061,6 +1061,11 @@
       "strainId": "humboldt-dream",
       "state": "published",
       "publishedAt": "2026-12-28T01:07:39Z"
+    },
+    {
+      "strainId": "jock-horror",
+      "state": "published",
+      "publishedAt": "2026-12-30T01:56:01Z"
     }
   ]
 }
