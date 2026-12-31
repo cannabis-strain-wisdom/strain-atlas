@@ -1066,6 +1066,11 @@
       "strainId": "jock-horror",
       "state": "published",
       "publishedAt": "2026-12-30T01:56:01Z"
+    },
+    {
+      "strainId": "moby-dick",
+      "state": "published",
+      "publishedAt": "2026-12-31T01:46:19Z"
     }
   ]
 }

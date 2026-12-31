@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 216,
-    "sources": 389,
+    "cultivars": 217,
+    "sources": 390,
     "entities": 49
   },
   "explore": {
@@ -194,6 +194,7 @@
       "mango-smile",
       "master-kush",
       "mimosa-x-orange-punch",
+      "moby-dick",
       "mohan-ram",
       "moroccan-peaches",
       "motavation",
@@ -52896,6 +52897,181 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "moby-dick",
+      "status": "review",
+      "name": "Moby Dick",
+      "jp": "モビー・ディック",
+      "aliases": [],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "B",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "dinafem-moby-dick-feminized-20261212"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 60,
+            "indica": 40,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 60,
+              "indica": 40,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dinafem-moby-dick-feminized-20261212"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Dinafem公式の交配欄では Haze × White Widow。個体IDと交配方向は未確認。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "evidenceMode": "UNKNOWN",
+        "items": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": [],
+          "reviewStatus": "NOT_APPLICABLE",
+          "unresolvedCount": 0
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [
+          "dinafem-moby-dick-feminized-20261212"
+        ],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "values",
+          "items": [
+            {
+              "targetType": "ANALYTE",
+              "targetId": "THC_UNSPECIFIED",
+              "label": "THC",
+              "valueKind": "range",
+              "minValue": 17,
+              "maxValue": 22,
+              "unit": "%",
+              "valueText": "17〜22%",
+              "confidence": "B",
+              "sourceRefs": [
+                "dinafem-moby-dick-feminized-20261212"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            },
+            {
+              "targetType": "ANALYTE",
+              "targetId": "CBD",
+              "label": "CBD",
+              "valueKind": "range",
+              "minValue": 0.01,
+              "maxValue": 0.2,
+              "unit": "%",
+              "valueText": "0.01〜0.2%",
+              "confidence": "B",
+              "sourceRefs": [
+                "dinafem-moby-dick-feminized-20261212"
+              ],
+              "evidenceType": "SOURCE_DECLARED_NUMERIC",
+              "contextLabel": "公式掲載値（分析未確認）",
+              "analysisVerified": false,
+              "verificationLabel": "分析確認 未確認",
+              "evidenceScope": "cultivar"
+            }
+          ]
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "dinafem-moby-dick-feminized-20261212"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元は2008年Copa del Plataでの1位、2017年Copa Weedkendでの2位を記載。発売年は未確認。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Dinafem公式の交配欄では Haze × White Widow。個体IDと交配方向は未確認。",
+          "history": "育種元は2008年Copa del Plataでの1位、2017年Copa Weedkendでの2位を記載。発売年は未確認。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/moby-dick/primary.webp",
+          "alt": "Moby Dickの公式形態記述に基づくAI参考画像",
+          "rights": "Original AI reference based on written morphology only.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-12",
+      "updatedAt": "2026-12-12",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -60226,6 +60402,27 @@
         "visual",
         "aroma",
         "cannabinoids"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-12"
+    },
+    "dinafem-moby-dick-feminized-20261212": {
+      "schemaVersion": 1,
+      "id": "dinafem-moby-dick-feminized-20261212",
+      "publisher": "Dinafem Seeds",
+      "title": "Moby Dick",
+      "url": "https://www.dinafem.org/en/moby-dick/",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "aroma",
+        "cannabinoids",
+        "history",
+        "morphology",
+        "visual"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-12"
