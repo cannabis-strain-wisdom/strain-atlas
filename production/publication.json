@@ -1071,6 +1071,11 @@
       "strainId": "moby-dick",
       "state": "published",
       "publishedAt": "2026-12-31T01:46:19Z"
+    },
+    {
+      "strainId": "northern-lights-5-x-haze",
+      "state": "published",
+      "publishedAt": "2027-01-01T01:57:59Z"
     }
   ]
 }

@@ -7,8 +7,8 @@
     "entities": "entities/*.json"
   },
   "counts": {
-    "cultivars": 217,
-    "sources": 390,
+    "cultivars": 218,
+    "sources": 391,
     "entities": 49
   },
   "explore": {
@@ -201,6 +201,7 @@
       "mothers-finest",
       "nepal-mist",
       "night-queen",
+      "northern-lights-5-x-haze",
       "oldtimers-haze",
       "orange-bud",
       "orange-hill-special",
@@ -53072,6 +53073,186 @@
         "state": "CURRENT",
         "heldFields": []
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "northern-lights-5-x-haze",
+      "status": "review",
+      "name": "Northern Lights #5 x Haze Feminized",
+      "jp": "ノーザンライツ #5 × ヘイズ",
+      "aliases": [
+        "NL5 x Haze"
+      ],
+      "classification": {
+        "type": "unknown",
+        "ratio": {
+          "status": "confirmed",
+          "confidence": "B",
+          "basis": "breederOfficial",
+          "sourceRefs": [
+            "sensi-seeds-northern-lights-5-x-haze-feminized-20261212"
+          ],
+          "measurement": {
+            "kind": "pair",
+            "unit": "%",
+            "sativa": 70,
+            "indica": 30,
+            "approximate": false
+          },
+          "presentation": {
+            "schemaVersion": 1,
+            "mode": "exact-pair",
+            "measurement": {
+              "kind": "pair",
+              "unit": "%",
+              "sativa": 70,
+              "indica": 30,
+              "approximate": false
+            }
+          }
+        }
+      },
+      "breeding": {
+        "generation": "unknown"
+      },
+      "lineage": {
+        "status": "confirmed",
+        "confidence": "A",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sensi-seeds-northern-lights-5-x-haze-feminized-20261212"
+        ],
+        "display": "系譜情報",
+        "parents": [],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "Sensi Seeds公式資料が示す系譜は Northern Lights #5 × Haze。親個体と交配方向は未確認。"
+        }
+      },
+      "relations": [],
+      "aromas": {
+        "status": "confirmed",
+        "confidence": "B",
+        "sourceRefs": [
+          "sensi-seeds-northern-lights-5-x-haze-feminized-20261212"
+        ],
+        "evidenceMode": "PROFILE",
+        "items": [
+          "アーシー",
+          "パイン",
+          "シトラス"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "profile",
+          "items": [
+            "アーシー",
+            "パイン",
+            "シトラス"
+          ],
+          "details": [
+            {
+              "rawMatch": "earthy",
+              "reviewLabelJa": "アーシー",
+              "plainMeaningJa": "土っぽい香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "土"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "pine",
+              "reviewLabelJa": "パイン",
+              "plainMeaningJa": "松を思わせる樹木香",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "松"
+              ],
+              "registryVersion": 1
+            },
+            {
+              "rawMatch": "citrus",
+              "reviewLabelJa": "シトラス",
+              "plainMeaningJa": "柑橘類を思わせる香り",
+              "presentationRole": "NOTE",
+              "searchAliasesJa": [
+                "柑橘"
+              ],
+              "registryVersion": 1
+            }
+          ],
+          "reviewStatus": "APPROVED",
+          "registryVersion": 1,
+          "noteJa": "育種元は土を思わせる香りに松と柑橘のニュアンスを記載。"
+        }
+      },
+      "terpenes": {
+        "status": "unknown",
+        "sourceRefs": [],
+        "items": [],
+        "evidenceMode": "UNKNOWN",
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "cannabinoids": {
+        "status": "unknown",
+        "confidence": "unknown",
+        "sourceRefs": [],
+        "thc": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "cbd": {
+          "status": "unknown",
+          "sourceRefs": []
+        },
+        "presentation": {
+          "schemaVersion": 1,
+          "mode": "hidden",
+          "items": []
+        }
+      },
+      "history": {
+        "status": "confirmed",
+        "confidence": "B",
+        "basis": "breederOfficial",
+        "sourceRefs": [
+          "sensi-seeds-northern-lights-5-x-haze-feminized-20261212"
+        ],
+        "presentation": {
+          "schemaVersion": 1,
+          "textJa": "育種元はHigh Life CupとHigh Times Cannabis Cupでの受賞に言及。年・部門は未確認。"
+        }
+      },
+      "publicContent": {
+        "ja": {
+          "lineageNote": "Sensi Seeds公式資料が示す系譜は Northern Lights #5 × Haze。親個体と交配方向は未確認。",
+          "history": "育種元はHigh Life CupとHigh Times Cannabis Cupでの受賞に言及。年・部門は未確認。",
+          "aromaNote": "育種元は土を思わせる香りに松と柑橘のニュアンスを記載。"
+        }
+      },
+      "visuals": [
+        {
+          "role": "primary",
+          "src": "assets/cultivars/northern-lights-5-x-haze/primary.webp",
+          "alt": "Northern Lights #5 x Haze Feminizedの公式形態記述に基づくAI参考画像",
+          "rights": "Original AI reference based on written morphology only.",
+          "scope": "cultivar",
+          "aiGenerated": true,
+          "sourceType": "aiGenerated"
+        }
+      ],
+      "checkedAt": "2026-12-12",
+      "updatedAt": "2026-12-12",
+      "publicPresentation": {
+        "contractVersion": "UNIVERSAL_PUBLIC_PRESENTATION_CONTRACT_V1",
+        "state": "CURRENT",
+        "heldFields": []
+      }
     }
   ],
   "sources": {
@@ -60423,6 +60604,27 @@
         "history",
         "morphology",
         "visual"
+      ],
+      "publishedAt": null,
+      "checkedAt": "2026-12-12"
+    },
+    "sensi-seeds-northern-lights-5-x-haze-feminized-20261212": {
+      "schemaVersion": 1,
+      "id": "sensi-seeds-northern-lights-5-x-haze-feminized-20261212",
+      "publisher": "Sensi Seeds",
+      "title": "Northern Lights #5 x Haze Feminized Seeds",
+      "url": "https://sensiseeds.com/en/feminized-seeds/sensi-seeds/northern-lights-5-x-haze-feminised",
+      "sourceType": "breederOfficial",
+      "supports": [
+        "identity",
+        "breeder",
+        "lineage",
+        "classification",
+        "morphology",
+        "visual",
+        "aroma",
+        "history",
+        "aliases"
       ],
       "publishedAt": null,
       "checkedAt": "2026-12-12"
